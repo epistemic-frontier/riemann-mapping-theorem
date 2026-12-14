@@ -1,0 +1,38 @@
+[
+  {
+    "worker": "/root/mobius",
+    "target": "rmmob",
+    "request": "12c62e37d9098319764af4c0ac30bb8783740c8099c29939a48c2074a4156a64",
+    "response": "ee6afd2a73fcd09b5331553188b96c5db209f7c7fea7e6d5a432d0eade0d3ed8"
+  },
+  {
+    "worker": "/root/roots",
+    "target": "rmrate",
+    "request": "f0a4d8438ed100f48ff8dfab6c2a2ec54a463e41f59f3b1a72d775e3b93a5d03",
+    "response": "27a0ccfe36436676dc33cecad934fdfb5ea6c53af1fac1bd875dbb9561f80277"
+  },
+  {
+    "worker": "/root/extremal",
+    "target": "rmext",
+    "request": "087144059d3e1b5ba59cb1e50ed6ae566d8e988e0a7e25d231aaeead7a94273c",
+    "response": "caa727554ad9a2f1afddeba155309ce40a60713db58109b22a54ea5725d5bc61"
+  },
+  {
+    "worker": "/root/scan",
+    "target": "rmscan",
+    "request": "617e8c88b23844a4e85ef27f3208b2169e32bf091a8c42f8cacd0c1f3a93490f",
+    "response": "11b8a414c098ff3c2e1b936e2a2894c39fa22933d86d8f62e7fc3f213669072f"
+  },
+  {
+    "worker": "/root/blaschke",
+    "target": "rmblas",
+    "request": "c2118fca89ddc962cbacad5b7fb53c84d9132d6ce1e72c3e736e3de7e82051a7",
+    "response": "f1bc9ebe58bf9791ffa0aa239869e2c1bc3b6656e3c7a26e429da98d5a77ec32"
+  },
+  {
+    "worker": "/root/analytic",
+    "target": "rmhol",
+    "request": "61b3d693ce9651a25327a8b6963d31189d03e8906e86b9f1326b5f5bf69556a1",
+    "response": "5d5bdfb757774ed2da96069948723aeaa58221f5de629ac5833d023a7f4c5f09"
+  }
+]

@@ -1,0 +1,1 @@
+|- ( ( ( A e. ( TopOpen ` CCfld ) /\ A C. CC ) /\ ( A =/= (/) /\ ( ( TopOpen ` CCfld ) |`t A ) e. SConn ) ) -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\ A C_ dom ( CC _D f ) /\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )
