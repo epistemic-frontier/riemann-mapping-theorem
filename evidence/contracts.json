@@ -1,0 +1,515 @@
+{
+  "rmanbhtr": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> E. f ( f : A -1-1-onto-> B /\\ A C_ dom ( CC _D f ) /\\ B C_ dom ( CC _D `' f ) ) )",
+      "|- ( ph -> E. f ( f : B -1-1-onto-> C /\\ B C_ dom ( CC _D f ) /\\ C C_ dom ( CC _D `' f ) ) )"
+    ],
+    "disjoint": [
+      "A f",
+      "B f",
+      "C f"
+    ],
+    "statement": "|- ( ph -> E. f ( f : A -1-1-onto-> C /\\ A C_ dom ( CC _D f ) /\\ C C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmballfull": {
+    "assumptions": [],
+    "disjoint": [
+      "A f",
+      "A z",
+      "R f",
+      "R z",
+      "f z"
+    ],
+    "statement": "|- ( ( A e. CC /\\ R e. RR+ ) -> ( ( ( ( A ( ball ` ( abs o. - ) ) R ) e. ( TopOpen ` CCfld ) /\\ ( A ( ball ` ( abs o. - ) ) R ) C. CC ) /\\ ( ( A ( ball ` ( abs o. - ) ) R ) =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t ( A ( ball ` ( abs o. - ) ) R ) ) e. SConn ) ) /\\ E. f ( f : ( A ( ball ` ( abs o. - ) ) R ) -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ ( A ( ball ` ( abs o. - ) ) R ) C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) ) )"
+  },
+  "rmbldvb": {
+    "assumptions": [
+      "|- ( ph -> R e. RR )",
+      "|- ( ph -> 0 < R )",
+      "|- ( ph -> R < 1 )",
+      "|- ( ph -> C e. CC )",
+      "|- ( ph -> ( abs ` C ) = 1 )"
+    ],
+    "disjoint": [
+      "C x",
+      "R x",
+      "ph x"
+    ],
+    "statement": "|- ( ph -> ( ( CC _D ( x e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( x x. ( ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) - ( C x. x ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) x. ( C x. x ) ) ) ) ) ) ) ` 0 ) = ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) )"
+  },
+  "rmblfactor": {
+    "assumptions": [
+      "|- ( ph -> R e. RR )",
+      "|- ( ph -> 0 < R )",
+      "|- ( ph -> R < 1 )",
+      "|- ( ph -> C e. CC )",
+      "|- ( ph -> ( abs ` C ) = 1 )",
+      "|- ( ph -> F : A --> ( 0 ( ball ` ( abs o. - ) ) 1 ) )",
+      "|- ( ph -> A C_ dom ( CC _D F ) )",
+      "|- ( ph -> 0 e. A )",
+      "|- ( ph -> ( F ` 0 ) = 0 )",
+      "|- ( ph -> -. ( R / C ) e. ran F )",
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> ( ( TopOpen ` CCfld ) |`t A ) e. SConn )",
+      "|- ( ph -> ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) ) )"
+    ],
+    "disjoint": [
+      "A q",
+      "A t",
+      "C q",
+      "C t",
+      "F q",
+      "F t",
+      "R q",
+      "R t",
+      "R z",
+      "ph t",
+      "q t"
+    ],
+    "statement": "|- ( ph -> E. q e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) ( ( q ` 0 ) = 0 /\\ A C_ dom ( CC _D q ) /\\ ( ( t e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( t x. ( ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) - ( C x. t ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) x. ( C x. t ) ) ) ) ) ) o. q ) = F ) )"
+  },
+  "rmblqri": {
+    "assumptions": [
+      "|- ( ph -> R e. RR )",
+      "|- ( ph -> 0 < R )",
+      "|- ( ph -> R < 1 )",
+      "|- ( ph -> C e. CC )",
+      "|- ( ph -> ( abs ` C ) = 1 )",
+      "|- ( ph -> A C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) )",
+      "|- ( ph -> H : A --> CC )",
+      "|- ( ( ph /\\ x e. A ) -> ( ( H ` x ) ^ 2 ) = ( ( R - ( C x. x ) ) / ( 1 - ( R x. ( C x. x ) ) ) ) )"
+    ],
+    "disjoint": [
+      "A x",
+      "A y",
+      "C x",
+      "C y",
+      "H x",
+      "H y",
+      "R x",
+      "R y",
+      "ph x",
+      "ph y",
+      "x y"
+    ],
+    "statement": "|- ( ph -> ( ( y e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( y x. ( ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) - ( C x. y ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) x. ( C x. y ) ) ) ) ) ) o. ( ( y e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( ( * ` C ) x. ( ( ( sqrt ` R ) - y ) / ( 1 - ( ( sqrt ` R ) x. y ) ) ) ) ) o. H ) ) = ( _I |` A ) )"
+  },
+  "rmbounded": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> ( ( TopOpen ` CCfld ) |`t A ) e. SConn )",
+      "|- ( ph -> A C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) )",
+      "|- ( ph -> 0 e. A )",
+      "|- ( ph -> ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) ) )",
+      "|- ( ph -> A. x e. A ran ( h e. { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) } |-> ( abs ` ( h ` x ) ) ) e. ( Clsd ` ( topGen ` ran (,) ) ) )"
+    ],
+    "disjoint": [
+      "A d",
+      "A f",
+      "A h",
+      "A l",
+      "A x",
+      "A z",
+      "d f",
+      "d h",
+      "d l",
+      "d x",
+      "d z",
+      "f h",
+      "f l",
+      "f ph",
+      "f x",
+      "f z",
+      "h l",
+      "h ph",
+      "h x",
+      "h z",
+      "l x",
+      "l z",
+      "ph x",
+      "x z"
+    ],
+    "statement": "|- ( ph -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmbridge": {
+    "assumptions": [
+      "|- ( ( ( A e. ( TopOpen ` CCfld ) /\\ A C. CC ) /\\ ( A =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t A ) e. SConn ) ) -> E. v e. ( TopOpen ` CCfld ) ( v C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) /\\ 0 e. v /\\ E. f ( f : A -1-1-onto-> v /\\ A C_ dom ( CC _D f ) /\\ v C_ dom ( CC _D `' f ) ) ) )",
+      "|- A. v e. ( TopOpen ` CCfld ) ( ( v C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) /\\ 0 e. v /\\ ( ( TopOpen ` CCfld ) |`t v ) e. SConn ) -> A. x e. v ran ( h e. { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m v ) | ( ( d ` 0 ) = 0 /\\ v C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` v ) ) ) } |-> ( abs ` ( h ` x ) ) ) e. ( Clsd ` ( topGen ` ran (,) ) ) )"
+    ],
+    "disjoint": [
+      "A d",
+      "A f",
+      "A h",
+      "A l",
+      "A v",
+      "A x",
+      "A z",
+      "d f",
+      "d h",
+      "d l",
+      "d v",
+      "d x",
+      "d z",
+      "f h",
+      "f l",
+      "f v",
+      "f x",
+      "f z",
+      "h l",
+      "h v",
+      "h x",
+      "h z",
+      "l v",
+      "l x",
+      "l z",
+      "v x",
+      "v z",
+      "x z"
+    ],
+    "statement": "|- ( ( ( A e. ( TopOpen ` CCfld ) /\\ A C. CC ) /\\ ( A =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t A ) e. SConn ) ) -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmcorrect": {
+    "assumptions": [
+      "|- C = { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) }",
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> ( ( TopOpen ` CCfld ) |`t A ) e. SConn )",
+      "|- ( ph -> 0 e. A )",
+      "|- ( ph -> X e. A )",
+      "|- ( ph -> ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) ) )",
+      "|- ( ph -> F e. C )",
+      "|- ( ph -> Y e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ ran F ) )"
+    ],
+    "disjoint": [
+      "A d",
+      "A g",
+      "A l",
+      "C g",
+      "F d",
+      "F g",
+      "F l",
+      "X g",
+      "Y d",
+      "Y g",
+      "Y l",
+      "Y z",
+      "d g",
+      "d l",
+      "g l",
+      "g ph"
+    ],
+    "statement": "|- ( ph -> E. g e. C ( F ` X ) = ( ( g ` X ) x. ( ( ( ( 2 x. ( sqrt ` ( abs ` Y ) ) ) / ( 1 + ( abs ` Y ) ) ) - ( ( * ` ( Y / ( abs ` Y ) ) ) x. ( g ` X ) ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` ( abs ` Y ) ) ) / ( 1 + ( abs ` Y ) ) ) x. ( ( * ` ( Y / ( abs ` Y ) ) ) x. ( g ` X ) ) ) ) ) ) )"
+  },
+  "rmdiskfull": {
+    "assumptions": [],
+    "disjoint": [
+      "f z"
+    ],
+    "statement": "|- ( ( ( { z e. CC | ( abs ` z ) < 1 } e. ( TopOpen ` CCfld ) /\\ { z e. CC | ( abs ` z ) < 1 } C. CC ) /\\ ( { z e. CC | ( abs ` z ) < 1 } =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t { z e. CC | ( abs ` z ) < 1 } ) e. SConn ) ) /\\ E. f ( f : { z e. CC | ( abs ` z ) < 1 } -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmex2cl": {
+    "assumptions": [
+      "|- B = { z e. CC | ( abs ` z ) < 1 }",
+      "|- M = ( h e. C |-> ( abs ` ( h ` X ) ) )",
+      "|- ( ph -> ran M e. ( Clsd ` ( topGen ` ran (,) ) ) )",
+      "|- ( ph -> H e. C )",
+      "|- ( ph -> ( H ` X ) =/= 0 )",
+      "|- ( ph -> A. g e. C ( g ` X ) e. B )",
+      "|- ( ( ( ph /\\ f e. C ) /\\ 0 < ( M ` f ) ) -> f : A -1-1-> B )",
+      "|- ( ( ( ph /\\ f e. C ) /\\ 0 < ( M ` f ) ) -> 0 e. ran f )",
+      "|- ( ( ( ( ph /\\ f e. C ) /\\ 0 < ( M ` f ) ) /\\ y e. ( B \\ ran f ) ) -> E. g e. C ( f ` X ) = ( ( g ` X ) x. ( ( ( ( 2 x. ( sqrt ` ( abs ` y ) ) ) / ( 1 + ( abs ` y ) ) ) - ( ( * ` ( y / ( abs ` y ) ) ) x. ( g ` X ) ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` ( abs ` y ) ) ) / ( 1 + ( abs ` y ) ) ) x. ( ( * ` ( y / ( abs ` y ) ) ) x. ( g ` X ) ) ) ) ) ) )"
+    ],
+    "disjoint": [
+      "B g",
+      "B y",
+      "C f",
+      "C g",
+      "C h",
+      "C y",
+      "H g",
+      "H h",
+      "H z",
+      "M f",
+      "M g",
+      "M y",
+      "X g",
+      "X h",
+      "X z",
+      "f g",
+      "f h",
+      "f ph",
+      "f y",
+      "g h",
+      "g ph",
+      "g y",
+      "g z",
+      "h ph",
+      "h z",
+      "ph y",
+      "y z"
+    ],
+    "statement": "|- ( ph -> E. f e. C ( f : A -1-1-onto-> B /\\ 0 < ( M ` f ) ) )"
+  },
+  "rmexrootp": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> ( ( TopOpen ` CCfld ) |`t A ) e. SConn )",
+      "|- ( ph -> O e. A )",
+      "|- ( ph -> G e. ( A -cn-> CC ) )",
+      "|- ( ph -> -. 0 e. ran G )",
+      "|- ( ph -> ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) ) )",
+      "|- ( ph -> P e. CC )",
+      "|- ( ph -> ( P ^ 2 ) = ( G ` O ) )"
+    ],
+    "disjoint": [
+      "A f",
+      "A x",
+      "G f",
+      "G x",
+      "O f",
+      "O x",
+      "P f",
+      "P x",
+      "P z",
+      "f ph",
+      "f x",
+      "f z",
+      "ph x",
+      "x z"
+    ],
+    "statement": "|- ( ph -> E. f e. ( A -cn-> CC ) ( ( f : A --> ( CC \\ { 0 } ) /\\ A. x e. A ( ( f ` x ) ^ 2 ) = ( G ` x ) ) /\\ ( f ` O ) = P ) )"
+  },
+  "rmexsqcov": {
+    "assumptions": [],
+    "disjoint": [],
+    "statement": "|- ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) )"
+  },
+  "rmfinish": {
+    "assumptions": [
+      "|- C = { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) }",
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> E. f e. C ( f : A -1-1-onto-> ( 0 ( ball ` ( abs o. - ) ) 1 ) /\\ 0 < ( M ` f ) ) )"
+    ],
+    "disjoint": [
+      "A d",
+      "A f",
+      "A l",
+      "d f",
+      "d l",
+      "f l",
+      "f ph"
+    ],
+    "statement": "|- ( ph -> E. f ( f : A -1-1-onto-> ( 0 ( ball ` ( abs o. - ) ) 1 ) /\\ A C_ dom ( CC _D f ) /\\ ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmglobal": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> ( ( TopOpen ` CCfld ) |`t A ) e. SConn )",
+      "|- ( ph -> E. v e. ( TopOpen ` CCfld ) ( v C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) /\\ 0 e. v /\\ E. f ( f : A -1-1-onto-> v /\\ A C_ dom ( CC _D f ) /\\ v C_ dom ( CC _D `' f ) ) ) )",
+      "|- ( ph -> ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) ) )",
+      "|- ( ph -> A. v e. ( TopOpen ` CCfld ) ( ( v C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) /\\ 0 e. v /\\ ( ( TopOpen ` CCfld ) |`t v ) e. SConn ) -> A. x e. v ran ( h e. { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m v ) | ( ( d ` 0 ) = 0 /\\ v C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` v ) ) ) } |-> ( abs ` ( h ` x ) ) ) e. ( Clsd ` ( topGen ` ran (,) ) ) ) )"
+    ],
+    "disjoint": [
+      "A d",
+      "A f",
+      "A h",
+      "A l",
+      "A v",
+      "A x",
+      "A z",
+      "d f",
+      "d h",
+      "d l",
+      "d v",
+      "d x",
+      "d z",
+      "f h",
+      "f l",
+      "f v",
+      "f x",
+      "f z",
+      "h l",
+      "h ph",
+      "h v",
+      "h x",
+      "h z",
+      "l v",
+      "l x",
+      "l z",
+      "ph v",
+      "ph x",
+      "v x",
+      "v z",
+      "x z"
+    ],
+    "statement": "|- ( ph -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmgoalform": {
+    "assumptions": [],
+    "disjoint": [
+      "A f",
+      "A z",
+      "f z"
+    ],
+    "statement": "wff ( ( ( A e. ( TopOpen ` CCfld ) /\\ A C. CC ) /\\ ( A =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t A ) e. SConn ) ) -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmmbhgain": {
+    "assumptions": [
+      "|- ( ph -> R e. RR )",
+      "|- ( ph -> 0 < R )",
+      "|- ( ph -> R < 1 )",
+      "|- ( ph -> C e. CC )",
+      "|- ( ph -> ( abs ` C ) = 1 )",
+      "|- ( ph -> W e. CC )",
+      "|- ( ph -> ( abs ` W ) < 1 )",
+      "|- ( ph -> Y e. CC )",
+      "|- ( ph -> ( Y ^ 2 ) = ( ( R - ( C x. W ) ) / ( 1 - ( R x. ( C x. W ) ) ) ) )",
+      "|- ( ph -> V e. CC )",
+      "|- ( ph -> ( abs ` V ) < 1 )",
+      "|- ( ph -> X e. CC )",
+      "|- ( ph -> ( X ^ 2 ) = ( ( R - ( C x. V ) ) / ( 1 - ( R x. ( C x. V ) ) ) ) )",
+      "|- ( ph -> W =/= V )"
+    ],
+    "disjoint": [],
+    "statement": "|- ( ph -> ( abs ` ( ( W - V ) / ( 1 - ( ( * ` W ) x. V ) ) ) ) < ( abs ` ( ( ( ( * ` C ) x. ( ( ( sqrt ` R ) - Y ) / ( 1 - ( ( sqrt ` R ) x. Y ) ) ) ) - ( ( * ` C ) x. ( ( ( sqrt ` R ) - X ) / ( 1 - ( ( sqrt ` R ) x. X ) ) ) ) ) / ( 1 - ( ( * ` ( ( * ` C ) x. ( ( ( sqrt ` R ) - Y ) / ( 1 - ( ( sqrt ` R ) x. Y ) ) ) ) ) x. ( ( * ` C ) x. ( ( ( sqrt ` R ) - X ) / ( 1 - ( ( sqrt ` R ) x. X ) ) ) ) ) ) ) ) )"
+  },
+  "rmpaired": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> ( ( TopOpen ` CCfld ) |`t A ) e. SConn )",
+      "|- ( ph -> A C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) )",
+      "|- ( ph -> 0 e. A )",
+      "|- ( ph -> A. x e. A ran ( h e. { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) } |-> ( abs ` ( h ` x ) ) ) e. ( Clsd ` ( topGen ` ran (,) ) ) )"
+    ],
+    "disjoint": [
+      "A d",
+      "A f",
+      "A h",
+      "A l",
+      "A x",
+      "A z",
+      "d f",
+      "d h",
+      "d l",
+      "d x",
+      "d z",
+      "f h",
+      "f l",
+      "f ph",
+      "f x",
+      "f z",
+      "h l",
+      "h ph",
+      "h x",
+      "h z",
+      "l x",
+      "l z",
+      "ph x",
+      "x z"
+    ],
+    "statement": "|- ( ph -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmpairinv": {
+    "assumptions": [
+      "|- C = { d e. ( B ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( B ^m B ) ( B C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) }",
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> B e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> F e. C )",
+      "|- ( ph -> B C_ CC )",
+      "|- ( ph -> F : A -1-1-onto-> B )"
+    ],
+    "disjoint": [
+      "A d",
+      "A l",
+      "B d",
+      "B l",
+      "F d",
+      "F l",
+      "d l"
+    ],
+    "statement": "|- ( ph -> B C_ dom ( CC _D `' F ) )"
+  },
+  "rmpairup": {
+    "assumptions": [
+      "|- C = { d e. ( B ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( B ^m B ) ( B C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) }",
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> B e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> F e. C )",
+      "|- ( ph -> T : B --> B )",
+      "|- ( ph -> B C_ dom ( CC _D T ) )",
+      "|- ( ph -> Q : A --> B )",
+      "|- ( ph -> A C_ dom ( CC _D Q ) )",
+      "|- ( ph -> ( Q ` 0 ) = 0 )",
+      "|- ( ph -> ( T o. Q ) = F )"
+    ],
+    "disjoint": [
+      "A d",
+      "A l",
+      "B d",
+      "B l",
+      "F d",
+      "F l",
+      "Q d",
+      "Q l",
+      "T d",
+      "T l",
+      "d l"
+    ],
+    "statement": "|- ( ph -> Q e. C )"
+  },
+  "rmscexall": {
+    "assumptions": [
+      "|- ( ph -> R e. RR )",
+      "|- ( ph -> R < 1 )"
+    ],
+    "disjoint": [
+      "R k",
+      "R n",
+      "R u",
+      "R z",
+      "k n",
+      "k ph",
+      "k u",
+      "k z",
+      "n ph",
+      "n u",
+      "n z",
+      "ph u",
+      "ph z",
+      "u z"
+    ],
+    "statement": "|- ( ph -> E. k e. NN A. n e. NN ( k <_ n -> A. z e. CC A. u e. CC ( ( ( abs ` z ) <_ R /\\ ( abs ` u ) = 1 ) -> ( ( ( abs ` ( u - z ) ) ^ 2 ) / ( 1 - ( ( abs ` z ) ^ 2 ) ) ) < ( 5 x. ( 2 ^ n ) ) ) ) )"
+  },
+  "rmsckcmp": {
+    "assumptions": [
+      "|- ( ph -> X = ( ( { z e. CC | ( ( 1 / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } i^i { z e. CC | ( ( -u 1 / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } ) i^i ( { z e. CC | ( ( _i / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } i^i { z e. CC | ( ( -u _i / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } ) ) )",
+      "|- ( ph -> L e. RR )",
+      "|- ( ph -> 1 < L )"
+    ],
+    "disjoint": [
+      "L z"
+    ],
+    "statement": "|- ( ph -> ( ( TopOpen ` CCfld ) |`t X ) e. Comp )"
+  },
+  "rmscstop": {
+    "assumptions": [
+      "|- ( ph -> X = ( ( { z e. CC | ( ( 1 / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } i^i { z e. CC | ( ( -u 1 / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } ) i^i ( { z e. CC | ( ( _i / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } i^i { z e. CC | ( ( -u _i / ( L + 1 ) ) ( abs o. - ) z ) <_ ( L / ( L + 1 ) ) } ) ) )",
+      "|- ( ph -> F : NN0 --> RR+ )",
+      "|- ( ph -> D e. RR+ )",
+      "|- ( ( ph /\\ k e. NN0 ) -> D <_ ( F ` k ) )",
+      "|- ( ph -> L e. RR )",
+      "|- ( ph -> 1 < L )",
+      "|- ( ( ( ph /\\ k e. NN0 ) /\\ -. ps ) -> Z e. ( X \\ ( ( int ` ( TopOpen ` CCfld ) ) ` X ) ) )",
+      "|- ( ( ( ph /\\ k e. NN0 ) /\\ -. ps ) -> ( F ` ( k + 1 ) ) = ( ( F ` k ) x. ( ( 2 x. ( sqrt ` ( abs ` Z ) ) ) / ( 1 + ( abs ` Z ) ) ) ) )"
+    ],
+    "disjoint": [
+      "D k",
+      "F k",
+      "L k",
+      "L z",
+      "Z z",
+      "k ph"
+    ],
+    "statement": "|- ( ph -> E. k e. NN0 ( k <_ ( ( ( log ` ( F ` 0 ) ) - ( log ` D ) ) / ( ( ( 1 / ( 2 x. L ) ) ^ 2 ) / 2 ) ) /\\ ps ) )"
+  }
+}
