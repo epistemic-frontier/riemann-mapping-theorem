@@ -12,6 +12,145 @@
     ],
     "statement": "|- ( ph -> E. f ( f : A -1-1-onto-> C /\\ A C_ dom ( CC _D f ) /\\ C C_ dom ( CC _D `' f ) ) )"
   },
+  "rmanestA": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> A. h e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D h ) -> ( abs ` ( ( CC _D h ) ` 0 ) ) <_ 8 ) )"
+    ],
+    "disjoint": [
+      "A b",
+      "A c",
+      "A d",
+      "A h",
+      "A r",
+      "A t",
+      "A u",
+      "A v",
+      "A y",
+      "A z",
+      "b c",
+      "b d",
+      "b h",
+      "b r",
+      "b t",
+      "b u",
+      "b v",
+      "b y",
+      "b z",
+      "c d",
+      "c h",
+      "c r",
+      "c t",
+      "c u",
+      "c v",
+      "c y",
+      "c z",
+      "d h",
+      "d r",
+      "d t",
+      "d u",
+      "d v",
+      "d y",
+      "d z",
+      "h r",
+      "h t",
+      "h u",
+      "h v",
+      "h y",
+      "h z",
+      "r t",
+      "r u",
+      "r v",
+      "r y",
+      "r z",
+      "t u",
+      "t v",
+      "t y",
+      "t z",
+      "u v",
+      "u y",
+      "u z",
+      "v y",
+      "v z",
+      "y z"
+    ],
+    "statement": "|- ( ph -> A. b e. ~P A ( ( ( TopOpen ` CCfld ) |`t b ) e. Comp -> E. d e. ~P A ( ( ( TopOpen ` CCfld ) |`t d ) e. Comp /\\ E. c e. RR+ A. t e. RR+ A. u e. { r e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( r ` 0 ) = 0 /\\ A C_ dom ( CC _D r ) ) } A. v e. { r e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( r ` 0 ) = 0 /\\ A C_ dom ( CC _D r ) ) } ( A. y e. d ( abs ` ( ( u ` y ) - ( v ` y ) ) ) < t -> A. z e. b ( abs ` ( ( ( CC _D u ) ` z ) - ( ( CC _D v ) ` z ) ) ) < ( c x. t ) ) ) ) )"
+  },
+  "rmanlocal": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> F : A --> CC )",
+      "|- ( ph -> A C_ dom ( CC _D F ) )",
+      "|- ( ph -> P e. A )",
+      "|- ( ph -> T e. RR+ )"
+    ],
+    "disjoint": [
+      "A e",
+      "A r",
+      "A t",
+      "A x",
+      "A y",
+      "A z",
+      "F e",
+      "F r",
+      "F t",
+      "F x",
+      "F y",
+      "F z",
+      "P e",
+      "P r",
+      "P t",
+      "P x",
+      "P y",
+      "P z",
+      "T e",
+      "T r",
+      "T t",
+      "T x",
+      "T y",
+      "T z",
+      "e r",
+      "e t",
+      "e x",
+      "e y",
+      "e z",
+      "r t",
+      "r x",
+      "r y",
+      "r z",
+      "t x",
+      "t y",
+      "t z",
+      "x y",
+      "x z",
+      "y z"
+    ],
+    "statement": "|- ( ph -> E. e e. RR+ A. x e. RR A. y e. RR A. r e. RR+ ( ( { z e. CC | ( ( Re ` z ) e. ( x [,] ( x + r ) ) /\\ ( Im ` z ) e. ( y [,] ( y + r ) ) ) } C_ A /\\ P e. { z e. CC | ( ( Re ` z ) e. ( x [,] ( x + r ) ) /\\ ( Im ` z ) e. ( y [,] ( y + r ) ) ) } /\\ r < e ) -> ( abs ` ( ( S. ( x [,] ( x + r ) ) ( F ` ( t + ( _i x. y ) ) ) _d t - S. ( x [,] ( x + r ) ) ( F ` ( t + ( _i x. ( y + r ) ) ) ) _d t ) + ( _i x. ( S. ( y [,] ( y + r ) ) ( F ` ( ( x + r ) + ( _i x. t ) ) ) _d t - S. ( y [,] ( y + r ) ) ( F ` ( x + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( r ^ 2 ) ) ) )"
+  },
+  "rmanwcirc": {
+    "assumptions": [
+      "|- ( ph -> F : ( 0 ( ball ` ( abs o. - ) ) 1 ) --> CC )",
+      "|- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D F ) )",
+      "|- ( ph -> T e. RR+ )"
+    ],
+    "disjoint": [
+      "F e",
+      "F r",
+      "F t",
+      "F x",
+      "T e",
+      "T r",
+      "T t",
+      "T x",
+      "e r",
+      "e t",
+      "e x",
+      "r t",
+      "r x",
+      "t x"
+    ],
+    "statement": "|- ( ph -> E. e e. RR+ A. r e. RR+ ( r < e -> ( abs ` ( ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. -u r ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. ( -u r + ( 2 x. r ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( ( -u r + ( 2 x. r ) ) + ( _i x. t ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( -u r + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( 8 x. T ) ) )"
+  },
   "rmballfull": {
     "assumptions": [],
     "disjoint": [
@@ -22,6 +161,63 @@
       "f z"
     ],
     "statement": "|- ( ( A e. CC /\\ R e. RR+ ) -> ( ( ( ( A ( ball ` ( abs o. - ) ) R ) e. ( TopOpen ` CCfld ) /\\ ( A ( ball ` ( abs o. - ) ) R ) C. CC ) /\\ ( ( A ( ball ` ( abs o. - ) ) R ) =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t ( A ( ball ` ( abs o. - ) ) R ) ) e. SConn ) ) /\\ E. f ( f : ( A ( ball ` ( abs o. - ) ) R ) -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ ( A ( ball ` ( abs o. - ) ) R ) C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) ) )"
+  },
+  "rmblann": {
+    "assumptions": [
+      "|- ( ph -> R e. RR+ )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) /\\ ( Im ` z ) e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ) } C_ A )",
+      "|- ( ph -> F e. ( ( A \\ { 0 } ) -cn-> CC ) )",
+      "|- ( ph -> ( A \\ { 0 } ) C_ dom ( CC _D F ) )"
+    ],
+    "disjoint": [
+      "A t",
+      "A z",
+      "F t",
+      "F z",
+      "R t",
+      "R z",
+      "t z"
+    ],
+    "statement": "|- ( ph -> ( ( S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( F ` ( t + ( _i x. -u R ) ) ) _d t - S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( F ` ( t + ( _i x. ( -u R + ( 2 x. R ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( F ` ( ( -u R + ( 2 x. R ) ) + ( _i x. t ) ) ) _d t - S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( F ` ( -u R + ( _i x. t ) ) ) _d t ) ) ) = ( ( S. ( -u ( R / 3 ) [,] ( -u ( R / 3 ) + ( 2 x. ( R / 3 ) ) ) ) ( F ` ( t + ( _i x. -u ( R / 3 ) ) ) ) _d t - S. ( -u ( R / 3 ) [,] ( -u ( R / 3 ) + ( 2 x. ( R / 3 ) ) ) ) ( F ` ( t + ( _i x. ( -u ( R / 3 ) + ( 2 x. ( R / 3 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( R / 3 ) [,] ( -u ( R / 3 ) + ( 2 x. ( R / 3 ) ) ) ) ( F ` ( ( -u ( R / 3 ) + ( 2 x. ( R / 3 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( R / 3 ) [,] ( -u ( R / 3 ) + ( 2 x. ( R / 3 ) ) ) ) ( F ` ( -u ( R / 3 ) + ( _i x. t ) ) ) _d t ) ) ) )"
+  },
+  "rmblannall": {
+    "assumptions": [
+      "|- ( ph -> F : ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) --> CC )",
+      "|- ( ph -> ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) C_ dom ( CC _D F ) )",
+      "|- ( ph -> F e. ( ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) -cn-> CC ) )"
+    ],
+    "disjoint": [
+      "F r",
+      "F t",
+      "r t"
+    ],
+    "statement": "|- ( ph -> A. r e. RR+ ( r <_ ( 1 / 2 ) -> ( ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. -u r ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. ( -u r + ( 2 x. r ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( ( -u r + ( 2 x. r ) ) + ( _i x. t ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( -u r + ( _i x. t ) ) ) _d t ) ) ) = ( ( S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( t + ( _i x. -u ( r / 3 ) ) ) ) _d t - S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( t + ( _i x. ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( -u ( r / 3 ) + ( _i x. t ) ) ) _d t ) ) ) ) )"
+  },
+  "rmblbnd": {
+    "assumptions": [
+      "|- ( ph -> X e. RR )",
+      "|- ( ph -> Y e. RR )",
+      "|- ( ph -> R e. RR+ )",
+      "|- ( ph -> F e. ( A -cn-> CC ) )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + R ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + R ) ) ) } C_ A )",
+      "|- ( ph -> T e. RR+ )",
+      "|- ( ph -> ( abs ` ( ( S. ( X [,] ( X + ( R / 2 ) ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + ( R / 2 ) ) ) ( F ` ( t + ( _i x. ( Y + ( R / 2 ) ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + ( R / 2 ) ) ) ( F ` ( ( X + ( R / 2 ) ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + ( R / 2 ) ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( ( R / 2 ) ^ 2 ) ) )",
+      "|- ( ph -> ( abs ` ( ( S. ( ( X + ( R / 2 ) ) [,] ( ( X + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( ( X + ( R / 2 ) ) [,] ( ( X + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( t + ( _i x. ( Y + ( R / 2 ) ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + ( R / 2 ) ) ) ( F ` ( ( ( X + ( R / 2 ) ) + ( R / 2 ) ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + ( R / 2 ) ) ) ( F ` ( ( X + ( R / 2 ) ) + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( ( R / 2 ) ^ 2 ) ) )",
+      "|- ( ph -> ( abs ` ( ( S. ( X [,] ( X + ( R / 2 ) ) ) ( F ` ( t + ( _i x. ( Y + ( R / 2 ) ) ) ) ) _d t - S. ( X [,] ( X + ( R / 2 ) ) ) ( F ` ( t + ( _i x. ( ( Y + ( R / 2 ) ) + ( R / 2 ) ) ) ) ) _d t ) + ( _i x. ( S. ( ( Y + ( R / 2 ) ) [,] ( ( Y + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( ( X + ( R / 2 ) ) + ( _i x. t ) ) ) _d t - S. ( ( Y + ( R / 2 ) ) [,] ( ( Y + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( ( R / 2 ) ^ 2 ) ) )",
+      "|- ( ph -> ( abs ` ( ( S. ( ( X + ( R / 2 ) ) [,] ( ( X + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( t + ( _i x. ( Y + ( R / 2 ) ) ) ) ) _d t - S. ( ( X + ( R / 2 ) ) [,] ( ( X + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( t + ( _i x. ( ( Y + ( R / 2 ) ) + ( R / 2 ) ) ) ) ) _d t ) + ( _i x. ( S. ( ( Y + ( R / 2 ) ) [,] ( ( Y + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( ( ( X + ( R / 2 ) ) + ( R / 2 ) ) + ( _i x. t ) ) ) _d t - S. ( ( Y + ( R / 2 ) ) [,] ( ( Y + ( R / 2 ) ) + ( R / 2 ) ) ) ( F ` ( ( X + ( R / 2 ) ) + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( ( R / 2 ) ^ 2 ) ) )"
+    ],
+    "disjoint": [
+      "A t",
+      "F t",
+      "R t",
+      "R z",
+      "X t",
+      "X z",
+      "Y t",
+      "Y z",
+      "t z"
+    ],
+    "statement": "|- ( ph -> ( abs ` ( ( S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. ( Y + R ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + R ) ) ( F ` ( ( X + R ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + R ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( R ^ 2 ) ) )"
   },
   "rmbldvb": {
     "assumptions": [
@@ -202,6 +398,44 @@
       "x y"
     ],
     "statement": "|- ( ph -> ( ( y e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( y x. ( ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) - ( C x. y ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` R ) ) / ( 1 + R ) ) x. ( C x. y ) ) ) ) ) ) o. ( ( y e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( ( * ` C ) x. ( ( ( sqrt ` R ) - y ) / ( 1 - ( ( sqrt ` R ) x. y ) ) ) ) ) o. H ) ) = ( _I |` A ) )"
+  },
+  "rmblring": {
+    "assumptions": [
+      "|- ( ph -> X e. RR )",
+      "|- ( ph -> Y e. RR )",
+      "|- ( ph -> H e. RR+ )",
+      "|- ( ph -> ( ( H + H ) + H ) = T )",
+      "|- ( ph -> F e. ( A -cn-> CC ) )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + H ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( ( X + H ) [,] ( ( X + H ) + H ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + H ) ) /\\ ( Im ` z ) e. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) /\\ ( Im ` z ) e. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + H ) ) /\\ ( Im ` z ) e. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( ( X + H ) [,] ( ( X + H ) + H ) ) /\\ ( Im ` z ) e. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ) } C_ A )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) /\\ ( Im ` z ) e. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ) } C_ A )",
+      "|- ( ph -> ( ( S. ( X [,] ( X + H ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + H ) ) ( F ` ( t + ( _i x. ( Y + H ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + H ) ) ( F ` ( ( X + H ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + H ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( ( X + H ) [,] ( ( X + H ) + H ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( ( X + H ) [,] ( ( X + H ) + H ) ) ( F ` ( t + ( _i x. ( Y + H ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + H ) ) ( F ` ( ( ( X + H ) + H ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + H ) ) ( F ` ( ( X + H ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) ( F ` ( t + ( _i x. ( Y + H ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + H ) ) ( F ` ( ( ( ( X + H ) + H ) + H ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + H ) ) ( F ` ( ( ( X + H ) + H ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( X [,] ( X + H ) ) ( F ` ( t + ( _i x. ( Y + H ) ) ) ) _d t - S. ( X [,] ( X + H ) ) ( F ` ( t + ( _i x. ( ( Y + H ) + H ) ) ) ) _d t ) + ( _i x. ( S. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ( F ` ( ( X + H ) + ( _i x. t ) ) ) _d t - S. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) ( F ` ( t + ( _i x. ( Y + H ) ) ) ) _d t - S. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) ( F ` ( t + ( _i x. ( ( Y + H ) + H ) ) ) ) _d t ) + ( _i x. ( S. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ( F ` ( ( ( ( X + H ) + H ) + H ) + ( _i x. t ) ) ) _d t - S. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ( F ` ( ( ( X + H ) + H ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( X [,] ( X + H ) ) ( F ` ( t + ( _i x. ( ( Y + H ) + H ) ) ) ) _d t - S. ( X [,] ( X + H ) ) ( F ` ( t + ( _i x. ( ( ( Y + H ) + H ) + H ) ) ) ) _d t ) + ( _i x. ( S. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ( F ` ( ( X + H ) + ( _i x. t ) ) ) _d t - S. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( ( X + H ) [,] ( ( X + H ) + H ) ) ( F ` ( t + ( _i x. ( ( Y + H ) + H ) ) ) ) _d t - S. ( ( X + H ) [,] ( ( X + H ) + H ) ) ( F ` ( t + ( _i x. ( ( ( Y + H ) + H ) + H ) ) ) ) _d t ) + ( _i x. ( S. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ( F ` ( ( ( X + H ) + H ) + ( _i x. t ) ) ) _d t - S. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ( F ` ( ( X + H ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )",
+      "|- ( ph -> ( ( S. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) ( F ` ( t + ( _i x. ( ( Y + H ) + H ) ) ) ) _d t - S. ( ( ( X + H ) + H ) [,] ( ( ( X + H ) + H ) + H ) ) ( F ` ( t + ( _i x. ( ( ( Y + H ) + H ) + H ) ) ) ) _d t ) + ( _i x. ( S. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ( F ` ( ( ( ( X + H ) + H ) + H ) + ( _i x. t ) ) ) _d t - S. ( ( ( Y + H ) + H ) [,] ( ( ( Y + H ) + H ) + H ) ) ( F ` ( ( ( X + H ) + H ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )"
+    ],
+    "disjoint": [
+      "A t",
+      "F t",
+      "H t",
+      "H z",
+      "T t",
+      "X t",
+      "X z",
+      "Y t",
+      "Y z",
+      "t z"
+    ],
+    "statement": "|- ( ph -> ( ( S. ( X [,] ( X + T ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + T ) ) ( F ` ( t + ( _i x. ( Y + T ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + T ) ) ( F ` ( ( X + T ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + T ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) = ( ( S. ( ( X + H ) [,] ( ( X + H ) + H ) ) ( F ` ( t + ( _i x. ( Y + H ) ) ) ) _d t - S. ( ( X + H ) [,] ( ( X + H ) + H ) ) ( F ` ( t + ( _i x. ( ( Y + H ) + H ) ) ) ) _d t ) + ( _i x. ( S. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ( F ` ( ( ( X + H ) + H ) + ( _i x. t ) ) ) _d t - S. ( ( Y + H ) [,] ( ( Y + H ) + H ) ) ( F ` ( ( X + H ) + ( _i x. t ) ) ) _d t ) ) ) )"
   },
   "rmbounded": {
     "assumptions": [
@@ -698,6 +932,33 @@
     ],
     "statement": "|- ( ph -> E. f e. C ( f : A -1-1-onto-> B /\\ 0 < ( M ` f ) ) )"
   },
+  "rmexdiskdv": {
+    "assumptions": [
+      "|- ( ph -> F : ( 0 ( ball ` ( abs o. - ) ) 1 ) --> CC )",
+      "|- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D F ) )",
+      "|- ( ph -> ran F C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) )",
+      "|- ( ph -> ( ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. -u ( 1 / 2 ) ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( -u ( 1 / 2 ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )"
+    ],
+    "disjoint": [
+      "F t",
+      "F x",
+      "t x"
+    ],
+    "statement": "|- ( ph -> ( abs ` ( ( CC _D F ) ` 0 ) ) <_ 8 )"
+  },
+  "rmexdiskself": {
+    "assumptions": [
+      "|- ( ph -> F : ( 0 ( ball ` ( abs o. - ) ) 1 ) --> ( 0 ( ball ` ( abs o. - ) ) 1 ) )",
+      "|- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D F ) )",
+      "|- ( ph -> ( ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. -u ( 1 / 2 ) ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( -u ( 1 / 2 ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )"
+    ],
+    "disjoint": [
+      "F t",
+      "F x",
+      "t x"
+    ],
+    "statement": "|- ( ph -> ( abs ` ( ( CC _D F ) ` 0 ) ) <_ 8 )"
+  },
   "rmexrootp": {
     "assumptions": [
       "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
@@ -731,6 +992,15 @@
     "assumptions": [],
     "disjoint": [],
     "statement": "|- ( z e. ( CC \\ { 0 } ) |-> ( z ^ 2 ) ) e. ( ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) CovMap ( ( TopOpen ` CCfld ) |`t ( CC \\ { 0 } ) ) )"
+  },
+  "rmfinal": {
+    "assumptions": [],
+    "disjoint": [
+      "A f",
+      "A z",
+      "f z"
+    ],
+    "statement": "|- ( ( ( A e. ( TopOpen ` CCfld ) /\\ A C. CC ) /\\ ( A =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t A ) e. SConn ) ) -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
   },
   "rmfinish": {
     "assumptions": [
@@ -888,6 +1158,67 @@
       "f z"
     ],
     "statement": "wff ( ( ( A e. ( TopOpen ` CCfld ) /\\ A C. CC ) /\\ ( A =/= (/) /\\ ( ( TopOpen ` CCfld ) |`t A ) e. SConn ) ) -> E. f ( f : A -1-1-onto-> { z e. CC | ( abs ` z ) < 1 } /\\ A C_ dom ( CC _D f ) /\\ { z e. CC | ( abs ` z ) < 1 } C_ dom ( CC _D `' f ) ) )"
+  },
+  "rmgoursat": {
+    "assumptions": [
+      "|- ( ph -> X e. RR )",
+      "|- ( ph -> Y e. RR )",
+      "|- ( ph -> R e. RR+ )",
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> F : A --> CC )",
+      "|- ( ph -> A C_ dom ( CC _D F ) )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + R ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + R ) ) ) } C_ A )"
+    ],
+    "disjoint": [
+      "A t",
+      "A z",
+      "F t",
+      "F z",
+      "R t",
+      "R z",
+      "X t",
+      "X z",
+      "Y t",
+      "Y z",
+      "t z"
+    ],
+    "statement": "|- ( ph -> ( ( S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. ( Y + R ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + R ) ) ( F ` ( ( X + R ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + R ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) = 0 )"
+  },
+  "rmgoursnest": {
+    "assumptions": [
+      "|- ( ph -> E. x e. RR E. y e. RR E. r e. RR+ <. x , y , r >. e. W )",
+      "|- ( ( ph /\\ ( x e. RR /\\ y e. RR /\\ r e. RR+ ) ) -> ( <. x , y , r >. e. W -> ( ( <. x , y , ( r / 2 ) >. e. W \\/ <. ( x + ( r / 2 ) ) , y , ( r / 2 ) >. e. W ) \\/ ( <. x , ( y + ( r / 2 ) ) , ( r / 2 ) >. e. W \\/ <. ( x + ( r / 2 ) ) , ( y + ( r / 2 ) ) , ( r / 2 ) >. e. W ) ) ) )"
+    ],
+    "disjoint": [
+      "W a",
+      "W b",
+      "W e",
+      "W r",
+      "W x",
+      "W y",
+      "a b",
+      "a e",
+      "a ph",
+      "a r",
+      "a x",
+      "a y",
+      "b e",
+      "b ph",
+      "b r",
+      "b x",
+      "b y",
+      "e ph",
+      "e r",
+      "e x",
+      "e y",
+      "ph r",
+      "ph x",
+      "ph y",
+      "r x",
+      "r y",
+      "x y"
+    ],
+    "statement": "|- ( ph -> E. a e. RR E. b e. RR A. e e. RR+ E. x e. RR E. y e. RR E. r e. RR+ ( <. x , y , r >. e. W /\\ r < e /\\ ( a e. ( x [,] ( x + r ) ) /\\ b e. ( y [,] ( y + r ) ) ) ) )"
   },
   "rmjointall": {
     "assumptions": [
@@ -1099,6 +1430,90 @@
     ],
     "statement": "|- ( ph -> A. x e. A ran ( h e. { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) } |-> ( abs ` ( h ` x ) ) ) e. ( Clsd ` ( topGen ` ran (,) ) ) )"
   },
+  "rmlinearbound": {
+    "assumptions": [
+      "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
+      "|- ( ph -> F : A --> CC )",
+      "|- ( ph -> A C_ dom ( CC _D F ) )",
+      "|- ( ph -> P e. A )",
+      "|- ( ph -> T e. RR+ )",
+      "|- ( ph -> X e. RR )",
+      "|- ( ph -> Y e. RR )",
+      "|- ( ph -> R e. RR+ )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + R ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + R ) ) ) } C_ A )",
+      "|- ( ( ph /\\ j e. { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + R ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + R ) ) ) } ) -> ( abs ` ( ( F ` j ) - ( ( F ` P ) + ( ( ( CC _D F ) ` P ) x. ( j - P ) ) ) ) ) <_ ( ( T / 4 ) x. R ) )"
+    ],
+    "disjoint": [
+      "A j",
+      "A t",
+      "A z",
+      "F j",
+      "F t",
+      "F z",
+      "P j",
+      "P t",
+      "P z",
+      "R j",
+      "R t",
+      "R z",
+      "T j",
+      "T t",
+      "T z",
+      "X j",
+      "X t",
+      "X z",
+      "Y j",
+      "Y t",
+      "Y z",
+      "j ph",
+      "j t",
+      "j z",
+      "ph t",
+      "t z"
+    ],
+    "statement": "|- ( ph -> ( abs ` ( ( S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. ( Y + R ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + R ) ) ( F ` ( ( X + R ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + R ) ) ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( R ^ 2 ) ) )"
+  },
+  "rmlinzero": {
+    "assumptions": [
+      "|- ( ph -> A C_ CC )",
+      "|- ( ph -> B e. CC )",
+      "|- ( ph -> D e. CC )",
+      "|- ( ph -> P e. CC )",
+      "|- ( ph -> X e. RR )",
+      "|- ( ph -> Y e. RR )",
+      "|- ( ph -> R e. RR+ )",
+      "|- ( ph -> { z e. CC | ( ( Re ` z ) e. ( X [,] ( X + R ) ) /\\ ( Im ` z ) e. ( Y [,] ( Y + R ) ) ) } C_ A )"
+    ],
+    "disjoint": [
+      "A k",
+      "A t",
+      "A z",
+      "B k",
+      "B t",
+      "B z",
+      "D k",
+      "D t",
+      "D z",
+      "P k",
+      "P t",
+      "P z",
+      "R k",
+      "R t",
+      "R z",
+      "X k",
+      "X t",
+      "X z",
+      "Y k",
+      "Y t",
+      "Y z",
+      "k ph",
+      "k t",
+      "k z",
+      "ph t",
+      "t z"
+    ],
+    "statement": "|- ( ph -> ( ( S. ( X [,] ( X + R ) ) ( ( k e. A |-> ( B + ( D x. ( k - P ) ) ) ) ` ( t + ( _i x. Y ) ) ) _d t - S. ( X [,] ( X + R ) ) ( ( k e. A |-> ( B + ( D x. ( k - P ) ) ) ) ` ( t + ( _i x. ( Y + R ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y + R ) ) ( ( k e. A |-> ( B + ( D x. ( k - P ) ) ) ) ` ( ( X + R ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + R ) ) ( ( k e. A |-> ( B + ( D x. ( k - P ) ) ) ) ` ( X + ( _i x. t ) ) ) _d t ) ) ) = 0 )"
+  },
   "rmmbcond": {
     "assumptions": [
       "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
@@ -1234,6 +1649,17 @@
     ],
     "disjoint": [],
     "statement": "|- ( ph -> ( abs ` ( ( W - V ) / ( 1 - ( ( * ` W ) x. V ) ) ) ) < ( abs ` ( ( ( ( * ` C ) x. ( ( ( sqrt ` R ) - Y ) / ( 1 - ( ( sqrt ` R ) x. Y ) ) ) ) - ( ( * ` C ) x. ( ( ( sqrt ` R ) - X ) / ( 1 - ( ( sqrt ` R ) x. X ) ) ) ) ) / ( 1 - ( ( * ` ( ( * ` C ) x. ( ( ( sqrt ` R ) - Y ) / ( 1 - ( ( sqrt ` R ) x. Y ) ) ) ) ) x. ( ( * ` C ) x. ( ( ( sqrt ` R ) - X ) / ( 1 - ( ( sqrt ` R ) x. X ) ) ) ) ) ) ) ) )"
+  },
+  "rmmbksq": {
+    "assumptions": [
+      "|- ( ph -> R e. RR+ )"
+    ],
+    "disjoint": [
+      "R t",
+      "R x",
+      "t x"
+    ],
+    "statement": "|- ( ph -> 4 <_ ( abs ` ( ( S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( ( x e. ( CC \\ { 0 } ) |-> ( 1 / x ) ) ` ( t + ( _i x. -u R ) ) ) _d t - S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( ( x e. ( CC \\ { 0 } ) |-> ( 1 / x ) ) ` ( t + ( _i x. ( -u R + ( 2 x. R ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( ( x e. ( CC \\ { 0 } ) |-> ( 1 / x ) ) ` ( ( -u R + ( 2 x. R ) ) + ( _i x. t ) ) ) _d t - S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( ( x e. ( CC \\ { 0 } ) |-> ( 1 / x ) ) ` ( -u R + ( _i x. t ) ) ) _d t ) ) ) ) )"
   },
   "rmmbmont": {
     "assumptions": [
@@ -1441,6 +1867,11 @@
     ],
     "statement": "|- ( ph -> A. x e. A ran ( h e. { d e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m A ) | ( ( d ` 0 ) = 0 /\\ A C_ dom ( CC _D d ) /\\ E. l e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D l ) /\\ ( l o. d ) = ( _I |` A ) ) ) } |-> ( abs ` ( h ` x ) ) ) e. ( Clsd ` ( topGen ` ran (,) ) ) )"
   },
+  "rmorigin8": {
+    "assumptions": [],
+    "disjoint": [],
+    "statement": "|- A. h e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) ) ( ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D h ) -> ( abs ` ( ( CC _D h ) ` 0 ) ) <_ 8 )"
+  },
   "rmpaired": {
     "assumptions": [
       "|- ( ph -> A e. ( TopOpen ` CCfld ) )",
@@ -1524,6 +1955,49 @@
       "d l"
     ],
     "statement": "|- ( ph -> Q e. C )"
+  },
+  "rmradcap": {
+    "assumptions": [
+      "|- ( ph -> A. r e. RR+ ( r <_ ( 1 / 2 ) -> ( ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. -u r ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. ( -u r + ( 2 x. r ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( ( -u r + ( 2 x. r ) ) + ( _i x. t ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( -u r + ( _i x. t ) ) ) _d t ) ) ) = ( ( S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( t + ( _i x. -u ( r / 3 ) ) ) ) _d t - S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( t + ( _i x. ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( -u ( r / 3 ) + ( _i x. t ) ) ) _d t ) ) ) ) )",
+      "|- ( ph -> E. e e. RR+ A. r e. RR+ ( r < e -> ( abs ` ( ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. -u r ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. ( -u r + ( 2 x. r ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( ( -u r + ( 2 x. r ) ) + ( _i x. t ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( -u r + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( 8 x. T ) ) )"
+    ],
+    "disjoint": [
+      "F e",
+      "F r",
+      "F t",
+      "T e",
+      "T r",
+      "T t",
+      "e ph",
+      "e r",
+      "e t",
+      "r t"
+    ],
+    "statement": "|- ( ph -> ( abs ` ( ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( t + ( _i x. -u ( 1 / 2 ) ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( t + ( _i x. ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( -u ( 1 / 2 ) + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( 8 x. T ) )"
+  },
+  "rmradind": {
+    "assumptions": [
+      "|- ( ph -> A. r e. RR+ ( r <_ ( 1 / 2 ) -> ( ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. -u r ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( t + ( _i x. ( -u r + ( 2 x. r ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( ( -u r + ( 2 x. r ) ) + ( _i x. t ) ) ) _d t - S. ( -u r [,] ( -u r + ( 2 x. r ) ) ) ( F ` ( -u r + ( _i x. t ) ) ) _d t ) ) ) = ( ( S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( t + ( _i x. -u ( r / 3 ) ) ) ) _d t - S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( t + ( _i x. ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( r / 3 ) [,] ( -u ( r / 3 ) + ( 2 x. ( r / 3 ) ) ) ) ( F ` ( -u ( r / 3 ) + ( _i x. t ) ) ) _d t ) ) ) ) )"
+    ],
+    "disjoint": [
+      "F r",
+      "F t",
+      "N r",
+      "N t",
+      "r t"
+    ],
+    "statement": "|- ( ( ph /\\ N e. NN ) -> ( ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( t + ( _i x. -u ( 1 / 2 ) ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( t + ( _i x. ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( F ` ( -u ( 1 / 2 ) + ( _i x. t ) ) ) _d t ) ) ) = ( ( S. ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) [,] ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( 2 x. ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) ) ( F ` ( t + ( _i x. -u ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) ) _d t - S. ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) [,] ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( 2 x. ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) ) ( F ` ( t + ( _i x. ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( 2 x. ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) [,] ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( 2 x. ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) ) ( F ` ( ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( 2 x. ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) [,] ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( 2 x. ( ( 1 / 2 ) / ( 3 ^ N ) ) ) ) ) ( F ` ( -u ( ( 1 / 2 ) / ( 3 ^ N ) ) + ( _i x. t ) ) ) _d t ) ) ) )"
+  },
+  "rmradzero": {
+    "assumptions": [
+      "|- ( ph -> A e. CC )",
+      "|- ( ph -> A. u e. RR+ ( abs ` A ) <_ ( 8 x. u ) )"
+    ],
+    "disjoint": [
+      "A u",
+      "ph u"
+    ],
+    "statement": "|- ( ph -> A = 0 )"
   },
   "rmreduction": {
     "assumptions": [
@@ -1661,6 +2135,18 @@
       "k ph"
     ],
     "statement": "|- ( ph -> E. k e. NN0 ( k <_ ( ( ( log ` ( F ` 0 ) ) - ( log ` D ) ) / ( ( ( 1 / ( 2 x. L ) ) ^ 2 ) / 2 ) ) /\\ ps ) )"
+  },
+  "rmvanish": {
+    "assumptions": [
+      "|- ( ph -> F : ( 0 ( ball ` ( abs o. - ) ) 1 ) --> CC )",
+      "|- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D F ) )"
+    ],
+    "disjoint": [
+      "F t",
+      "F x",
+      "t x"
+    ],
+    "statement": "|- ( ph -> ( ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. -u ( 1 / 2 ) ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( t + ( _i x. ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ) ) _d t ) + ( _i x. ( S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) + ( _i x. t ) ) ) _d t - S. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) ) ) ) ( ( x e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \\ { 0 } ) |-> ( ( ( ( F ` x ) - ( F ` 0 ) ) / ( x ^ 2 ) ) - ( ( ( CC _D F ) ` 0 ) x. ( 1 / x ) ) ) ) ` ( -u ( 1 / 2 ) + ( _i x. t ) ) ) _d t ) ) ) = 0 )"
   },
   "rmweakconditional": {
     "assumptions": [],

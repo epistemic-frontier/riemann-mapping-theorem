@@ -1,37 +1,52 @@
-# Riemann mapping theorem
+# Riemann mapping theorem in Metamath
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [Proof guide](docs/proof.md) · [Exact assertion](docs/target.txt)
 
-This is a Metamath formalization in progress. The [precise target](docs/target.txt) asks for a bijection from every nonempty simply connected proper open subset of the complex plane to the open unit disk, with a complex derivative everywhere on the source and an inverse with a complex derivative everywhere on the disk. The general theorem is **open** here. [rmgoalform](proofs/syntax.mm) checks the syntax of the target only.
+[**rmfinal**](proofs/final.mm) proves the following statement over the pinned `set.mm` database.
 
-**Current reduction.** [rmdiskbound](proofs/diskbound.mm) derives the exact goal from one estimate. Every holomorphic self-map of the unit disk should have derivative of modulus at most 8 at zero, even if it moves zero. The implication has no essential hypotheses. Its antecedent remains to be proved. [rmfromdisk](proofs/diskbound.mm) records that antecedent as its sole essential hypothesis. The recorded run covers 962 new proof statements including the syntax check.
+> Every nonempty simply connected proper open subset of the complex plane admits a bijection onto the open unit disk. The bijection and its inverse are complex differentiable at every point of their respective domains.
 
-## Verified mathematics
+The final assertion has **no essential hypotheses** (`$e`). Its three mandatory typing hypotheses declare a class `A` and the bound variables `f` and `z`. The required distinct-variable pairs are `A f`, `A z` and `f z`. The domain conditions occur inside the theorem. The result asserts existence. A prescribed base point, a derivative normalization, uniqueness and a convergence rate lie outside its statement.
 
-| Result | Scope |
+## How the proof works
+
+From Mingli Yuan's Cayley notes we retain a pair of maps. After embedding the domain in the disk, write $0\in\Omega\subseteq\mathbb D$. Maintain holomorphic maps $f:\Omega\to\mathbb D$ and $g:\mathbb D\to\mathbb D$ with $f(0)=0$ and $g\circ f=\mathrm{id}_{\Omega}$. Fix any $x\in\Omega$ distinct from zero. Compactness gives a pair maximizing $|f(x)|$. If $f$ omits a point, a quadratic Blaschke product yields a factorization $f=B\circ q$. The updated pair $(q,g\circ B)$ has a strictly larger value at $x$. Hence $f$ is onto, and the stored left inverse becomes the holomorphic inverse.
+
+| Landmark | What is checked |
 |---|---|
-| [rmballfull](proofs/balls.mm) | All positive-radius complex balls satisfy the hypotheses and conclusion. The explicit maps and derivatives are in [ball.mm](proofs/ball.mm). |
-| [rmexsqcov](proofs/square.mm) | Squaring on the punctured plane is a covering map. This permits a normalized continuous square root via `cvmlift3`. [rmmbhol](proofs/rmmbhol.mm) proves complex differentiability for a continuous root of a nonvanishing holomorphic function. |
-| [rmblfactor](proofs/rmblfactor.mm) | For a missing point one can factor the given map through a quadratic Blaschke product. The covering premise is discharged in [reduce.mm](proofs/reduce.mm). |
-| [rmpairup](proofs/pair.mm) | The factorization preserves the existence of a holomorphic left inverse on the entire disk. |
-| [rmpaired and rmbridge](proofs/reduce.mm) | A bounded reduction followed by transfer to the general domain. The two essential premises of `rmbridge` are the initial embedding and closedness of the scalar ranges. |
-| [rmembed](proofs/embedjoin.mm) | The initial embedding into a simply connected subdomain of the disk containing zero is proved under the original domain hypotheses. |
-| [rmconditional](proofs/conditional.mm) | A normalized normal-family statement implies the general conclusion. Successive extractions for the two maps preserve the left inverse identity in the limit. |
-| [rmestconditional](proofs/estfull.mm) | Compactness reduces to a local derivative estimate. Translation and scaling then reduce that estimate to the bound at the origin. |
-| [rmsckboundary](proofs/boundary.mm), [rmscstop](proofs/scanstop.mm) | The four Cayley readings detect boundary points. A quantitative stopping result requires a positive lower bound and an explicit update law. |
+| [rmexsqcov](proofs/square.mm), [rmembed](proofs/embedjoin.mm) | A covering-space lift supplies the square root needed for a bounded embedding. |
+| [rmblfactor](proofs/rmblfactor.mm), [rmpairup](proofs/pair.mm), [rmmaxbh](proofs/bounded.mm) | A missing point allows an improvement in the paired family. |
+| [rmgoursat](proofs/goursat.mm), [rmblannall](proofs/rmblann.mm) | Zero square integrals on ordinary domains and invariance across a punctured square annulus. |
+| [rmvanish and rmorigin8](proofs/final.mm) | The contour remainder vanishes. Every holomorphic disk self-map satisfies $\lvert h'(0)\rvert\leq 8$. |
+| [rmdiag](proofs/diag.mm), [rmestnormal](proofs/arzela.mm), [rmjointcl](proofs/seqnormal.mm) | Subsequence extraction, locally uniform convergence and attainment in the paired family. |
+| [rmdiskbound](proofs/diskbound.mm), [rmfinal](proofs/final.mm) | The origin estimate discharges the last analytic premise of the general mapping theorem. |
 
-The project follows Mingli Yuan's Cayley and Riemann mapping notes. The paired argument simplifies the last stage. Start from an open, simply connected $A\subseteq\mathbb D$ containing zero. Keep holomorphic pairs $f:A\to\mathbb D$ and $g:\mathbb D\to\mathbb D$ with $f(0)=0$ and $g\circ f=\mathrm{id}_A$. The inclusions give an initial pair. At an omitted point, a factorization $f=B\circ q$ yields the pair $(q,g\circ B)$. The new value at a fixed nonzero $x\in A$ has strictly larger modulus. A maximizing pair therefore solves the bounded problem. Under the normal-family hypothesis the attainable moduli form a closed set, so a maximizer exists.
+The [four-reading levels](proofs/levels.mm) and [conditional stopping estimate](proofs/scanstop.mm) are auxiliary results. The proof of existence does not use the convergence of an iterative scanning procedure. It uses choice principles from the base library.
 
 ## Reproduce
 
-Use Python 3.11 or later, Git, Bash and a C compiler. From the repository root run
+Use Git, Bash, Python 3.11 or later and a C compiler. From this repository run
 
 ```sh
 bash tools/replay.sh
 ```
 
-The script fetches [pinned sources](sources.json), appends the modules in [proof order](proofs/order), and checks the full database with both Metamath and ProofScaffold's `mmverify`. ProofSession separately replays every new statement. The [checkpoint contracts](evidence/contracts.json) record statements, essential hypotheses and distinct-variable constraints. [The report](evidence/report.json) records direct dependencies and verifier results. The database includes upstream mathboxes. The extension contains no new axioms or definitions.
+The first run fetches the three [pinned dependencies](sources.json). Subsequent runs reuse the checkouts. To inspect the assertion with the native verifier after replay, run
 
-Six workers used ProofScaffold's host transport. [Receipts](evidence/handoff/receipts.json) bind the returned proof streams to their submitted goals. Verification compares them with the assembled streams and also requires rejection of six truncated proofs. These receipts concern the six assigned lemmas. The full verification covers all modules.
+```sh
+build/metamath 'set scroll continuous' 'read build/riemann.mm' \
+  'show statement rmfinal /full' 'show trace_back rmfinal /axioms' 'exit'
+```
 
-Research branch. No submission to `set.mm` or journal is implied.
+| Check | Recorded result |
+|---|---|
+| [Complete database](evidence/report.json) | 48,618 upstream proofs plus 1,205 project statements in 171 modules. Native Metamath and ProofScaffold `mmverify` check all 49,823. |
+| [Project replay](tools/check.py) | ProofSession checks all 1,205, including one syntax judgement, [rmgoalform](proofs/syntax.mm). Seven truncated proofs are rejected. |
+| [Endpoint extraction](evidence/core.json) | 966 reachable statements including the endpoint, from 151 modules. Splitting scopes, renaming hypotheses and sorting again gives 49,584 proofs including the upstream database. Native Metamath verifies them independently. |
+| [Interfaces](evidence/contracts.json) | The final assertion agrees with the target token for token. All 3,090 upstream `$a` frames, including definitions and syntax, are unchanged. No new `$a`, declarations or incomplete proofs are allowed. |
+
+The build produces `build/riemann.mm` (full database), `build/required.mm` (reachable extension only) and `build/core.mm` (upstream plus that extension). [The proof order](proofs/order) fixes the full assembly. [The extraction program](tools/core.py) computes reachability again from ordinary RPN tokens. The branch includes the upstream mathboxes through the pinned database and has its own project section. It is a separate extension, with no upstream submission implied.
+
+## Collaboration
+
+Six workers exchanged initial tasks and replies through ProofScaffold's host transport. [Receipts](evidence/handoff/receipts.json) bind those six proof streams to their assigned goals. The rest of the project used shared theorem interfaces and ProofSession checks. The complete replay covers all modules. The [proof guide](docs/proof.md) distinguishes the two kinds of evidence and gives mathematical references.

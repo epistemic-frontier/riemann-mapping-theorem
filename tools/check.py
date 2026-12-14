@@ -167,7 +167,19 @@ def inspect(data, labels, replies):
         if label == "rmgoalform":
             require(not essentials and env.conclusion[0] == "wff", "formation judgement only")
             require(("|-", *env.conclusion[1:]) == tuple(TARGET.split()), "target differs")
-    require(list(entries) == list(labels) and rejected.keys() == replies.keys(), "incomplete replay")
+        if label == "rmfinal":
+            require(not essentials and env.conclusion == tuple(TARGET.split()),
+                    "the final assertion must have the exact target and no essential hypotheses")
+            require(set(reviewed[label]["disjoint"]) == {"A f", "A z", "f z"},
+                    "changed endpoint variable conditions")
+            bad = attempt(env, env.proof[:-1])
+            require(bad.status == "rejected", "accepted a truncated final proof")
+            rejected[label] = bad.diagnostic.code
+    require("rmfinal" in reviewed and "rmorigin8" in reviewed, "missing endpoint")
+    require(not reviewed["rmorigin8"]["assumptions"] and
+            [reviewed["rmorigin8"]["statement"]] == reviewed["rmfromdisk"]["assumptions"],
+            "origin estimate failed to discharge the analytic premise")
+    require(list(entries) == list(labels) and rejected.keys() == (replies.keys() | {"rmfinal"}), "incomplete replay")
     require(reviewed.keys() == CONTRACTS.keys() and "rmgoalform" in entries, "missing checkpoint")
     return entries, rejected
 
@@ -201,6 +213,10 @@ def audit(base, data, entries):
             "axiom_and_definition_count": len(used & joined.axioms.keys()),
             "ax_labels": sorted(k for k in used & joined.axioms.keys() if k.startswith("ax-")),
         }
+    closure = reachable("rmfinal", edges)
+    require({"rmorigin8", "rmdiskbound", "rmgoursat", "rmembed", "rmblfactor",
+             "rmradind", "rmexsqcov", "rmvanish"}.issubset(closure), "unexpected proof route")
+    require(not closure.intersection({"rmgoalform", "rmscstop"}), "unexpected auxiliary dependency")
     return reports
 
 
@@ -230,7 +246,7 @@ def main():
              "rpn_steps": sum(e["steps"] for e in entries.values()),
              "mmverify": "pass", "metamath_exe": "pass", "proof_session": "pass",
              "rejected_truncations": controls,
-             "goal": TARGET, "goal_status": "open", "formation_only": "rmgoalform",
+             "goal": TARGET, "goal_status": "proved", "endpoint": "rmfinal", "formation_only": "rmgoalform",
              "unchanged_axiom_frames": PIN["set.mm"]["axioms"],
              "checkpoints": reports, "theorems": entries}
     result = json.dumps(stats, indent=2, sort_keys=True) + "\n"

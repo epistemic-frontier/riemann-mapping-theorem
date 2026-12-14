@@ -22,3 +22,5 @@ for key in set.mm proof-scaffold metamath-exe; do checkout_rmt_source "$key"; do
 cc -O2 build/deps/metamath-exe/src/*.c -lm -o build/metamath
 PYTHONPATH="$PWD/build/deps/proof-scaffold/src" python3 tools/check.py \
   --base build/deps/set.mm/set.mm --metamath build/metamath "$@"
+PYTHONPATH="$PWD/build/deps/proof-scaffold/src" python3 tools/core.py \
+  --base build/deps/set.mm/set.mm --metamath build/metamath "$@"

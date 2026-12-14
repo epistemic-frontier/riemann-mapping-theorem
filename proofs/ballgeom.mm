@@ -1,3 +1,12 @@
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Mathbox for the Riemann mapping project
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Standalone extension by the Epistemic Frontier project.
+  This section is outside the upstream set.mm distribution.
+  See the repository for proof provenance and replay instructions.
+$)
+
 ${
   rmanb.a $e |- ( ph -> A e. CC ) $.
   rmanb.r $e |- ( ph -> R e. RR+ ) $.
