@@ -1,3 +1,8 @@
 /build/
 __pycache__/
 *.py[cod]
+/.skfd-packages/
+/target/
+/dist/
+/*.egg-info/
+/.venv/

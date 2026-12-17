@@ -23,6 +23,26 @@
 
 [四读数层](proofs/levels.mm)与[带条件的停止估计](proofs/scanstop.mm)是另行机检的结果。主证明不依赖逐层扫描算法的收敛性。证明用到了基础库中的选择原理。
 
+## ProofScaffold 证明包
+
+本包与[平行公设包](https://github.com/epistemic-frontier/parallel-postulate)共用一份固定的 `setmm`，并调用其中的 `ppf1fd`，在给定假设下从单射推出映射。四个调用者 `rmrtnormal`、`rmmbembed`、`rmmbembbh`、`rmext` 都在 `rmfinal` 的依赖链上。每处从 15 步减到 6 步。这条引用没有用到 Tarski 几何的结论。
+
+使用 ProofScaffold 0.1.0，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。平行公设包应放在同级目录。
+
+```sh
+export SKFD_PATH="$PWD/.skfd-packages"
+skfd install ../set.mm --name setmm --foundation
+skfd install ../parallel-postulate
+python3 tools/package.py
+skfd install .
+skfd lint riemann-mapping-theorem
+skfd format --check .
+skfd verify riemann-mapping-theorem --level 1 --compressed
+skfd index build riemann-mapping-theorem
+```
+
+[pyproject.toml](pyproject.toml) 声明[入口](package.mm)、直接依赖和所需的内容摘要。`uv build` 可生成供 `skfd install` 使用的 wheel。`linked/` 下的三个包版本由原文件生成。生成器反向恢复四处推导，要求逐词一致。[compare_packages.py](tools/compare_packages.py) 比较原始合卷与包链接结果的索引，核对所有断言的必要假设、互异条件以及 `rmfinal` 的实际引用路径。 修改后可用 `python3 tools/package.py --write` 重新生成入口及包文件。原始证明和验收记录另行保留，仍可按下节独立重放。
+
 ## 复核
 
 准备 Git、Bash、Python 3.11 或更高版本及 C 编译器，在本仓库运行
