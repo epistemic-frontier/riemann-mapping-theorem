@@ -1,3 +1,12 @@
+
+${
+  rmctrl243.1 $e |- ( ph -> ( C : A -1-1-onto-> B /\ A C_ dom ( CC _D C ) /\ B
+    C_ dom ( CC _D `' C ) ) ) $.
+  $( Shared derivation using syl, simp1d, f1of. $)
+  rmctrl243 $p |- ( ph -> C : A --> B ) $=
+    wph cA cB cC wf1o cA cB cC wf wph cA cB cC wf1o cA cc cC cdv co cdm wss cB
+      cc cC ccnv cdv co cdm wss rmctrl243.1 simp1d cA cB cC f1of syl $.
+$}
 ${
   rmanbh.f $e |- ( ph -> ( F : A -1-1-onto-> B /\ A C_ dom ( CC _D F ) /\ B C_
     dom ( CC _D `' F ) ) ) $.
@@ -32,34 +41,32 @@ ${
       crest co ccn co wcel cF ccnv ccnfld ctopn cfv cB crest co ccnfld ctopn
       cfv cA crest co ccn co wcel wph cF cA cB ccncf co ccnfld ctopn cfv cA
       crest co ccnfld ctopn cfv cB crest co ccn co wph cA cB cF wph cA cB cF
-      wf1o cA cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv
-      cdv co cdm wss rmanbh.f simp1d cA cB cF f1of syl wph cA cB cF wf1o cA cc
-      cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f simp2d wph cB cF
-      ccnv wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm
-      wss rmanbh.f simp3d rmanss rmancnb wph cA cc wss cB cc wss cA cB ccncf
-      co ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cB crest co ccn co wceq
-      wph cA cF wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co
-      cdm wss rmanbh.f simp2d rmanss wph cB cF ccnv wph cA cB cF wf1o cA cc cF
-      cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f simp3d rmanss cA cB
-      ccnfld ctopn cfv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cB crest
-      co ccnfld ctopn cfv eqid ccnfld ctopn cfv cA crest co eqid ccnfld ctopn
-      cfv cB crest co eqid cncfcn syl2anc eleqtrd wph cF ccnv cB cA ccncf co
-      ccnfld ctopn cfv cB crest co ccnfld ctopn cfv cA crest co ccn co wph cB
-      cA cF ccnv wph cB cA cF ccnv wf1o cB cA cF ccnv wf wph cA cB cF wf1o cB
-      cA cF ccnv wf1o wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv
-      cdv co cdm wss rmanbh.f simp1d cA cB cF f1ocnv syl cB cA cF ccnv f1of
-      syl wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm
-      wss rmanbh.f simp3d wph cA cF wph cA cB cF wf1o cA cc cF cdv co cdm wss
-      cB cc cF ccnv cdv co cdm wss rmanbh.f simp2d rmanss rmancnb wph cB cc
-      wss cA cc wss cB cA ccncf co ccnfld ctopn cfv cB crest co ccnfld ctopn
-      cfv cA crest co ccn co wceq wph cB cF ccnv wph cA cB cF wf1o cA cc cF
-      cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f simp3d rmanss wph
-      cA cF wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm
-      wss rmanbh.f simp2d rmanss cB cA ccnfld ctopn cfv ccnfld ctopn cfv cB
-      crest co ccnfld ctopn cfv cA crest co ccnfld ctopn cfv eqid ccnfld ctopn
-      cfv cB crest co eqid ccnfld ctopn cfv cA crest co eqid cncfcn syl2anc
-      eleqtrd jca cF ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cB crest co
-      ishmeo sylibr $.
+      rmanbh.f rmctrl243 wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF
+      ccnv cdv co cdm wss rmanbh.f simp2d wph cB cF ccnv wph cA cB cF wf1o cA
+      cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f simp3d rmanss
+      rmancnb wph cA cc wss cB cc wss cA cB ccncf co ccnfld ctopn cfv cA crest
+      co ccnfld ctopn cfv cB crest co ccn co wceq wph cA cF wph cA cB cF wf1o
+      cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f simp2d
+      rmanss wph cB cF ccnv wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF
+      ccnv cdv co cdm wss rmanbh.f simp3d rmanss cA cB ccnfld ctopn cfv ccnfld
+      ctopn cfv cA crest co ccnfld ctopn cfv cB crest co ccnfld ctopn cfv eqid
+      ccnfld ctopn cfv cA crest co eqid ccnfld ctopn cfv cB crest co eqid
+      cncfcn syl2anc eleqtrd wph cF ccnv cB cA ccncf co ccnfld ctopn cfv cB
+      crest co ccnfld ctopn cfv cA crest co ccn co wph cB cA cF ccnv wph cB cA
+      cF ccnv wf1o cB cA cF ccnv wf wph cA cB cF wf1o cB cA cF ccnv wf1o wph
+      cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss
+      rmanbh.f simp1d cA cB cF f1ocnv syl cB cA cF ccnv f1of syl wph cA cB cF
+      wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f
+      simp3d wph cA cF wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv
+      cdv co cdm wss rmanbh.f simp2d rmanss rmancnb wph cB cc wss cA cc wss cB
+      cA ccncf co ccnfld ctopn cfv cB crest co ccnfld ctopn cfv cA crest co
+      ccn co wceq wph cB cF ccnv wph cA cB cF wf1o cA cc cF cdv co cdm wss cB
+      cc cF ccnv cdv co cdm wss rmanbh.f simp3d rmanss wph cA cF wph cA cB cF
+      wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f
+      simp2d rmanss cB cA ccnfld ctopn cfv ccnfld ctopn cfv cB crest co ccnfld
+      ctopn cfv cA crest co ccnfld ctopn cfv eqid ccnfld ctopn cfv cB crest co
+      eqid ccnfld ctopn cfv cA crest co eqid cncfcn syl2anc eleqtrd jca cF
+      ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cB crest co ishmeo sylibr $.
   rmanbh.g $e |- ( ph -> ( G : B -1-1-onto-> C /\ B C_ dom ( CC _D G ) /\ C C_
     dom ( CC _D `' G ) ) ) $.
   $( Compose biholomorphisms and use the reversed composition for the inverse.
@@ -71,21 +78,18 @@ ${
       wf1o wph cB cC cG wf1o cB cc cG cdv co cdm wss cC cc cG ccnv cdv co cdm
       wss rmanbh.g simp1d wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF
       ccnv cdv co cdm wss rmanbh.f simp1d cA cB cC cG cF f1oco syl2anc wph cA
-      cB cC cF cG wph cA cB cF wf1o cA cB cF wf wph cA cB cF wf1o cA cc cF cdv
-      co cdm wss cB cc cF ccnv cdv co cdm wss rmanbh.f simp1d cA cB cF f1of
-      syl wph cB cC cG wf1o cB cC cG wf wph cB cC cG wf1o cB cc cG cdv co cdm
-      wss cC cc cG ccnv cdv co cdm wss rmanbh.g simp1d cB cC cG f1of syl wph
-      cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss
-      rmanbh.f simp2d wph cB cC cG wf1o cB cc cG cdv co cdm wss cC cc cG ccnv
-      cdv co cdm wss rmanbh.g simp2d rmancomp wph cC cc cF ccnv cG ccnv ccom
-      cdv co cdm cc cG cF ccom ccnv cdv co cdm wph cC cB cA cG ccnv cF ccnv
-      wph cC cB cG ccnv wf1o cC cB cG ccnv wf wph cB cC cG wf1o cC cB cG ccnv
-      wf1o wph cB cC cG wf1o cB cc cG cdv co cdm wss cC cc cG ccnv cdv co cdm
-      wss rmanbh.g simp1d cB cC cG f1ocnv syl cC cB cG ccnv f1of syl wph cB cA
-      cF ccnv wf1o cB cA cF ccnv wf wph cA cB cF wf1o cB cA cF ccnv wf1o wph
-      cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss
-      rmanbh.f simp1d cA cB cF f1ocnv syl cB cA cF ccnv f1of syl wph cB cC cG
-      wf1o cB cc cG cdv co cdm wss cC cc cG ccnv cdv co cdm wss rmanbh.g
+      cB cC cF cG wph cA cB cF rmanbh.f rmctrl243 wph cB cC cG rmanbh.g
+      rmctrl243 wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co
+      cdm wss rmanbh.f simp2d wph cB cC cG wf1o cB cc cG cdv co cdm wss cC cc
+      cG ccnv cdv co cdm wss rmanbh.g simp2d rmancomp wph cC cc cF ccnv cG
+      ccnv ccom cdv co cdm cc cG cF ccom ccnv cdv co cdm wph cC cB cA cG ccnv
+      cF ccnv wph cC cB cG ccnv wf1o cC cB cG ccnv wf wph cB cC cG wf1o cC cB
+      cG ccnv wf1o wph cB cC cG wf1o cB cc cG cdv co cdm wss cC cc cG ccnv cdv
+      co cdm wss rmanbh.g simp1d cB cC cG f1ocnv syl cC cB cG ccnv f1of syl
+      wph cB cA cF ccnv wf1o cB cA cF ccnv wf wph cA cB cF wf1o cB cA cF ccnv
+      wf1o wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm
+      wss rmanbh.f simp1d cA cB cF f1ocnv syl cB cA cF ccnv f1of syl wph cB cC
+      cG wf1o cB cc cG cdv co cdm wss cC cc cG ccnv cdv co cdm wss rmanbh.g
       simp3d wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co
       cdm wss rmanbh.f simp3d rmancomp cc cG cF ccom ccnv cdv co cc cF ccnv cG
       ccnv ccom cdv co cG cF ccom ccnv cF ccnv cG ccnv ccom cc cdv cG cF cnvco

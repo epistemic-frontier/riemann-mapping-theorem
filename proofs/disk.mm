@@ -36,13 +36,25 @@
       cc0 c1 clt wbr 0lt1 cc0 cabs cfv cc0 c1 clt abs0 breq1i mpbir pm3.2i cc0
       rmdkbel mpbir $.
 ${
+  $( Shared derivation using fveq2d, id. $)
+  rmfsx038 $p |- ( x = A -> ( B ` x ) = ( B ` A ) ) $=
+    vx cv cA wceq vx cv cA cB vx cv cA wceq id fveq2d $.
+$}
+
+${
+  rmfsx095.1 $e |- ( ph -> A = C ) $.
+  $( Shared derivation using breq1d, fveq2d. $)
+  rmfsx095 $p |- ( ph -> ( ( B ` A ) D .|| <-> ( B ` C ) D .|| ) ) $=
+    wph cA cB cfv cC cB cfv c.pa cD wph cA cC cB rmfsx095.1 fveq2d breq1d $.
+$}
+
+${
   $d z Z $.
   $( Membership in the modulus presentation of the unit disk. $)
   rmdkel $p |- ( Z e. { z e. CC | ( abs ` z ) < 1 } <-> ( Z e. CC /\ ( abs ` Z
     ) < 1 ) ) $=
     vz cv cabs cfv c1 clt wbr cZ cabs cfv c1 clt wbr vz cZ cc vz cv cZ wceq vz
-      cv cabs cfv cZ cabs cfv c1 clt vz cv cZ wceq vz cv cZ cabs vz cv cZ wceq
-      id fveq2d breq1d elrab $.
+      cv cabs cZ c1 clt vz cv cZ wceq id rmfsx095 elrab $.
 $}
 
 ${

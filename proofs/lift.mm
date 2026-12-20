@@ -89,6 +89,15 @@ $}
       cfv cA crest co cpconn cnlly wcel rmexlpc cpconn cA ccnfld ctopn cfv
       nllyrest mpan $.
 ${
+  rmts379.1 $e |- ( ph -> A C_ B ) $.
+  rmts379.2 $e |- ( ph -> -. 0 e. A ) $.
+  $( Shared derivation using sylibr, jca, ssdifsn. $)
+  rmts379 $p |- ( ph -> A C_ ( B \ { 0 } ) ) $=
+    wph cA cB wss cc0 cA wcel wn wa cA cB cc0 csn cdif wss wph cA cB wss cc0
+      cA wcel wn rmts379.1 rmts379.2 jca cA cB cc0 ssdifsn sylibr $.
+$}
+
+${
   rmexnz.ss $e |- ( ph -> A C_ CC ) $.
   rmexnz.cn $e |- ( ph -> G e. ( A -cn-> CC ) ) $.
   rmexnz.nz $e |- ( ph -> -. 0 e. ran G ) $.
@@ -109,19 +118,16 @@ ${
       cc wss cG ccnfld ctopn cfv cA crest co ccnfld ctopn cfv ccn co wcel cG
       ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co
       ccn co wcel wb ccnfld ctopn cfv cc ctopon cfv wcel wph ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtopon a1i wph cG crn cc wss cc0 cG crn wcel
-      wn wa cG crn cc cc0 csn cdif wss wph cG crn cc wss cc0 cG crn wcel wn
-      wph cA cc cG wph cG cA cc ccncf co wcel cA cc cG wf rmexnz.cn cA cc cG
-      cncff syl frnd rmexnz.nz jca cG crn cc cc0 ssdifsn sylibr cc cc0 csn
-      cdif cc wss wph cc cc0 csn difss a1i cc cc0 csn cdif cG ccnfld ctopn cfv
-      cA crest co ccnfld ctopn cfv cc cnrest2 syl3anc mpbid wph cA cc wss cc
-      cc0 csn cdif cc wss cA cc cc0 csn cdif ccncf co ccnfld ctopn cfv cA
-      crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wceq rmexnz.ss
-      cc cc0 csn cdif cc wss wph cc cc0 csn difss a1i cA cc cc0 csn cdif
-      ccnfld ctopn cfv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0
-      csn cdif crest co ccnfld ctopn cfv eqid ccnfld ctopn cfv cA crest co
-      eqid ccnfld ctopn cfv cc cc0 csn cdif crest co eqid cncfcn syl2anc
-      eleqtrrd $.
+      ccnfld ctopn cfv eqid cnfldtopon a1i wph cG crn cc wph cA cc cG wph cG
+      cA cc rmexnz.cn rmut148 frnd rmexnz.nz rmts379 cc cc0 csn cdif cc wss
+      wph cc cc0 csn difss a1i cc cc0 csn cdif cG ccnfld ctopn cfv cA crest co
+      ccnfld ctopn cfv cc cnrest2 syl3anc mpbid wph cA cc wss cc cc0 csn cdif
+      cc wss cA cc cc0 csn cdif ccncf co ccnfld ctopn cfv cA crest co ccnfld
+      ctopn cfv cc cc0 csn cdif crest co ccn co wceq rmexnz.ss cc cc0 csn cdif
+      cc wss wph cc cc0 csn difss a1i cA cc cc0 csn cdif ccnfld ctopn cfv
+      ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co
+      ccnfld ctopn cfv eqid ccnfld ctopn cfv cA crest co eqid ccnfld ctopn cfv
+      cc cc0 csn cdif crest co eqid cncfcn syl2anc eleqtrrd $.
 $}
 
 ${
@@ -136,6 +142,14 @@ ${
       cexp oveq1 vz cc cc0 csn cdif vz cv c2 cexp co cmpt eqid cP c2 cexp ovex
       fvmpt syl $.
 $}
+${
+  rmts034.1 $e |- ( ph -> C : A --> B ) $.
+  $( Shared derivation using ffvelcdmd, adantr, simpr. $)
+  rmts034 $p |- ( ( ph /\ x e. A ) -> ( C ` x ) e. B ) $=
+    wph vx cv cA wcel wa cA cB vx cv cC wph cA cB cC wf vx cv cA wcel
+      rmts034.1 adantr wph vx cv cA wcel simpr ffvelcdmd $.
+$}
+
 
 ${
   $d z F $.
@@ -153,12 +167,11 @@ ${
       cexp co cmpt cfv vx cv cF cfv c2 cexp co wph vx cv cA wcel wa cA cc cc0
       csn cdif vx cv vz cc cc0 csn cdif vz cv c2 cexp co cmpt cF wph cA cc cc0
       csn cdif cF wf vx cv cA wcel rmexsqco.fun adantr wph vx cv cA wcel simpr
-      fvco3d wph vx cv cA wcel wa vz vx cv cF cfv wph vx cv cA wcel wa cA cc
-      cc0 csn cdif vx cv cF wph cA cc cc0 csn cdif cF wf vx cv cA wcel
-      rmexsqco.fun adantr wph vx cv cA wcel simpr ffvelcdmd rmexsqval eqtrd
-      wph vx cv cA wcel wa vx cv vz cc cc0 csn cdif vz cv c2 cexp co cmpt cF
-      ccom cG wph vz cc cc0 csn cdif vz cv c2 cexp co cmpt cF ccom cG wceq vx
-      cv cA wcel rmexsqco.comp adantr fveq1d eqtr3d ralrimiva $.
+      fvco3d wph vx cv cA wcel wa vz vx cv cF cfv wph vx cA cc cc0 csn cdif cF
+      rmexsqco.fun rmts034 rmexsqval eqtrd wph vx cv cA wcel wa vx cv vz cc
+      cc0 csn cdif vz cv c2 cexp co cmpt cF ccom cG wph vz cc cc0 csn cdif vz
+      cv c2 cexp co cmpt cF ccom cG wceq vx cv cA wcel rmexsqco.comp adantr
+      fveq1d eqtr3d ralrimiva $.
 $}
 
 ${
@@ -221,27 +234,51 @@ ${
       ctopn cfv cc cc0 csn cdif crest co eqid cncfcn syl2anc eleqtrd wph cP cc
       cc0 rmexsqeu.root wph cP c2 cexp co cc0 wne cP cc0 wne wph cP c2 cexp co
       cO cG cfv cc0 rmexsqeu.val wph cO cG cfv cc cc0 csn cdif wcel cO cG cfv
-      cc0 wne wph cA cc cc0 csn cdif cO cG wph cG cA cc cc0 csn cdif ccncf co
-      wcel cA cc cc0 csn cdif cG wf wph cA cG wph ccnfld ctopn cfv cc ctopon
-      cfv wcel cA ccnfld ctopn cfv wcel cA cc wss ccnfld ctopn cfv cc ctopon
-      cfv wcel wph ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtopon a1i
-      rmexsqeu.open cA ccnfld ctopn cfv cc toponss syl2anc rmexsqeu.cn
-      rmexsqeu.nz rmexnz cA cc cc0 csn cdif cG cncff syl rmexsqeu.base
+      cc0 wne wph cA cc cc0 csn cdif cO cG wph cG cA cc cc0 csn cdif wph cA cG
+      wph ccnfld ctopn cfv cc ctopon cfv wcel cA ccnfld ctopn cfv wcel cA cc
+      wss ccnfld ctopn cfv cc ctopon cfv wcel wph ccnfld ctopn cfv ccnfld
+      ctopn cfv eqid cnfldtopon a1i rmexsqeu.open cA ccnfld ctopn cfv cc
+      toponss syl2anc rmexsqeu.cn rmexsqeu.nz rmexnz rmut148 rmexsqeu.base
       ffvelcdmd cO cG cfv cc cc0 eldifsni syl eqnetrd wph cP cc wcel cP c2
       cexp co cc0 wne cP cc0 wne wb rmexsqeu.root cP sqne0 syl mpbid eldifsnd
       wph cP vz cc cc0 csn cdif vz cv c2 cexp co cmpt cfv cP c2 cexp co cO cG
       cfv wph vz cP wph cP cc cc0 rmexsqeu.root wph cP c2 cexp co cc0 wne cP
       cc0 wne wph cP c2 cexp co cO cG cfv cc0 rmexsqeu.val wph cO cG cfv cc
       cc0 csn cdif wcel cO cG cfv cc0 wne wph cA cc cc0 csn cdif cO cG wph cG
-      cA cc cc0 csn cdif ccncf co wcel cA cc cc0 csn cdif cG wf wph cA cG wph
-      ccnfld ctopn cfv cc ctopon cfv wcel cA ccnfld ctopn cfv wcel cA cc wss
-      ccnfld ctopn cfv cc ctopon cfv wcel wph ccnfld ctopn cfv ccnfld ctopn
-      cfv eqid cnfldtopon a1i rmexsqeu.open cA ccnfld ctopn cfv cc toponss
-      syl2anc rmexsqeu.cn rmexsqeu.nz rmexnz cA cc cc0 csn cdif cG cncff syl
-      rmexsqeu.base ffvelcdmd cO cG cfv cc cc0 eldifsni syl eqnetrd wph cP cc
-      wcel cP c2 cexp co cc0 wne cP cc0 wne wb rmexsqeu.root cP sqne0 syl
-      mpbid eldifsnd rmexsqval rmexsqeu.val eqtrd cvmlift3 $.
+      cA cc cc0 csn cdif wph cA cG wph ccnfld ctopn cfv cc ctopon cfv wcel cA
+      ccnfld ctopn cfv wcel cA cc wss ccnfld ctopn cfv cc ctopon cfv wcel wph
+      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtopon a1i rmexsqeu.open cA
+      ccnfld ctopn cfv cc toponss syl2anc rmexsqeu.cn rmexsqeu.nz rmexnz
+      rmut148 rmexsqeu.base ffvelcdmd cO cG cfv cc cc0 eldifsni syl eqnetrd
+      wph cP cc wcel cP c2 cexp co cc0 wne cP cc0 wne wb rmexsqeu.root cP
+      sqne0 syl mpbid eldifsnd rmexsqval rmexsqeu.val eqtrd cvmlift3 $.
 $}
+${
+  rmgd035.1 $e |- ( ph -> A e. ( TopOpen ` CCfld ) ) $.
+  $( Shared derivation using eleqtrrd, simprl, syl2anc, adantr, syl2anc. $)
+  rmgd035 $p |- ( ( ph /\ ( x e. ( ( ( TopOpen ` CCfld ) |`t A ) Cn ( (
+    TopOpen ` CCfld ) |`t ( CC \ { 0 } ) ) ) /\ ps ) ) -> x e. ( A -cn-> ( CC
+    \ { 0 } ) ) ) $=
+    wph vx cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif
+      crest co ccn co wcel wps wa wa vx cv ccnfld ctopn cfv cA crest co ccnfld
+      ctopn cfv cc cc0 csn cdif crest co ccn co cA cc cc0 csn cdif ccncf co
+      wph vx cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif
+      crest co ccn co wcel wps simprl wph vx cv ccnfld ctopn cfv cA crest co
+      ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel wps wa wa cA cc
+      wss cc cc0 csn cdif cc wss cA cc cc0 csn cdif ccncf co ccnfld ctopn cfv
+      cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wceq wph cA
+      cc wss vx cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn
+      cdif crest co ccn co wcel wps wa wph ccnfld ctopn cfv cc ctopon cfv wcel
+      cA ccnfld ctopn cfv wcel cA cc wss ccnfld ctopn cfv cc ctopon cfv wcel
+      wph ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtopon a1i rmgd035.1 cA
+      ccnfld ctopn cfv cc toponss syl2anc adantr cc cc0 csn cdif cc wss wph vx
+      cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest
+      co ccn co wcel wps wa wa cc cc0 csn difss a1i cA cc cc0 csn cdif ccnfld
+      ctopn cfv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif
+      crest co ccnfld ctopn cfv eqid ccnfld ctopn cfv cA crest co eqid ccnfld
+      ctopn cfv cc cc0 csn cdif crest co eqid cncfcn syl2anc eleqtrrd $.
+$}
+
 
 ${
   $d f ph $.
@@ -289,106 +326,37 @@ ${
       crest co ccn co reurex syl wph vf cv ccnfld ctopn cfv cA crest co ccnfld
       ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv
       c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa vf cv
-      cA cc cc0 csn cdif ccncf co wcel vf cv cA cc ccncf co wcel wph vf cv
+      cA cc cc0 csn cdif ccncf co wcel vf cv cA cc ccncf co wcel wph vz cc cc0
+      csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq
+      wa vf cA rmexrootp.open rmgd035 cA cc cc0 csn cdif ccncf co cA cc ccncf
+      co vf cv cc cc0 csn cdif cc wss cc cc wss cA cc cc0 csn cdif ccncf co cA
+      cc ccncf co wss cc cc0 csn difss cc ssid cA cc cc0 csn cdif cc cncfss
+      mp2an sseli syl wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv
+      cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co
+      cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa cA cc cc0 csn cdif
+      vf cv wf vx cv vf cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa cO
+      vf cv cfv cP wceq wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn
+      cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2
+      cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa cA cc cc0
+      csn cdif vf cv wf vx cv vf cv cfv c2 cexp co vx cv cG cfv wceq vx cA
+      wral wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn
+      cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv
+      ccom cG wceq cO vf cv cfv cP wceq wa wa wa vf cv cA cc cc0 csn cdif wph
+      vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv
+      cP wceq wa vf cA rmexrootp.open rmgd035 rmut148 wph vf cv ccnfld ctopn
+      cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz
+      cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP
+      wceq wa wa wa vx vz cA vf cv cG wph vf cv ccnfld ctopn cfv cA crest co
+      ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif
+      vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa
+      vf cv cA cc cc0 csn cdif wph vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf
+      cv ccom cG wceq cO vf cv cfv cP wceq wa vf cA rmexrootp.open rmgd035
+      rmut148 wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0
+      csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt
+      vf cv ccom cG wceq cO vf cv cfv cP wceq simprrl rmexsqco jca wph vf cv
       ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co
       ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq
-      cO vf cv cfv cP wceq wa wa wa vf cv ccnfld ctopn cfv cA crest co ccnfld
-      ctopn cfv cc cc0 csn cdif crest co ccn co cA cc cc0 csn cdif ccncf co
-      wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif
-      crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom
-      cG wceq cO vf cv cfv cP wceq wa simprl wph vf cv ccnfld ctopn cfv cA
-      crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0
-      csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq
-      wa wa wa cA cc wss cc cc0 csn cdif cc wss cA cc cc0 csn cdif ccncf co
-      ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co
-      ccn co wceq wph cA cc wss vf cv ccnfld ctopn cfv cA crest co ccnfld
-      ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv
-      c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wph ccnfld
-      ctopn cfv cc ctopon cfv wcel cA ccnfld ctopn cfv wcel cA cc wss ccnfld
-      ctopn cfv cc ctopon cfv wcel wph ccnfld ctopn cfv ccnfld ctopn cfv eqid
-      cnfldtopon a1i rmexrootp.open cA ccnfld ctopn cfv cc toponss syl2anc
-      adantr cc cc0 csn cdif cc wss wph vf cv ccnfld ctopn cfv cA crest co
-      ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif
-      vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa
-      cc cc0 csn difss a1i cA cc cc0 csn cdif ccnfld ctopn cfv ccnfld ctopn
-      cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccnfld ctopn
-      cfv eqid ccnfld ctopn cfv cA crest co eqid ccnfld ctopn cfv cc cc0 csn
-      cdif crest co eqid cncfcn syl2anc eleqtrrd cA cc cc0 csn cdif ccncf co
-      cA cc ccncf co vf cv cc cc0 csn cdif cc wss cc cc wss cA cc cc0 csn cdif
-      ccncf co cA cc ccncf co wss cc cc0 csn difss cc ssid cA cc cc0 csn cdif
-      cc cncfss mp2an sseli syl wph vf cv ccnfld ctopn cfv cA crest co ccnfld
-      ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv
-      c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa cA cc
-      cc0 csn cdif vf cv wf vx cv vf cv cfv c2 cexp co vx cv cG cfv wceq vx cA
-      wral wa cO vf cv cfv cP wceq wph vf cv ccnfld ctopn cfv cA crest co
-      ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif
-      vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa
-      cA cc cc0 csn cdif vf cv wf vx cv vf cv cfv c2 cexp co vx cv cG cfv wceq
-      vx cA wral wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc
-      cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co
-      cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa vf cv cA cc cc0
-      csn cdif ccncf co wcel cA cc cc0 csn cdif vf cv wf wph vf cv ccnfld
-      ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co
-      wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf
-      cv cfv cP wceq wa wa wa vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn
-      cfv cc cc0 csn cdif crest co ccn co cA cc cc0 csn cdif ccncf co wph vf
-      cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest
-      co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG
-      wceq cO vf cv cfv cP wceq wa simprl wph vf cv ccnfld ctopn cfv cA crest
-      co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn
-      cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa
-      wa cA cc wss cc cc0 csn cdif cc wss cA cc cc0 csn cdif ccncf co ccnfld
-      ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co
-      wceq wph cA cc wss vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv
-      cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co
-      cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wph ccnfld ctopn cfv
-      cc ctopon cfv wcel cA ccnfld ctopn cfv wcel cA cc wss ccnfld ctopn cfv
-      cc ctopon cfv wcel wph ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtopon
-      a1i rmexrootp.open cA ccnfld ctopn cfv cc toponss syl2anc adantr cc cc0
-      csn cdif cc wss wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv
-      cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co
-      cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa cc cc0 csn difss
-      a1i cA cc cc0 csn cdif ccnfld ctopn cfv ccnfld ctopn cfv cA crest co
-      ccnfld ctopn cfv cc cc0 csn cdif crest co ccnfld ctopn cfv eqid ccnfld
-      ctopn cfv cA crest co eqid ccnfld ctopn cfv cc cc0 csn cdif crest co
-      eqid cncfcn syl2anc eleqtrrd cA cc cc0 csn cdif vf cv cncff syl wph vf
-      cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest
-      co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG
-      wceq cO vf cv cfv cP wceq wa wa wa vx vz cA vf cv cG wph vf cv ccnfld
-      ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co
-      wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf
-      cv cfv cP wceq wa wa wa vf cv cA cc cc0 csn cdif ccncf co wcel cA cc cc0
-      csn cdif vf cv wf wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn
-      cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2
-      cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa vf cv
-      ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co
-      ccn co cA cc cc0 csn cdif ccncf co wph vf cv ccnfld ctopn cfv cA crest
-      co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn
-      cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq wa
-      simprl wph vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0
-      csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt
-      vf cv ccom cG wceq cO vf cv cfv cP wceq wa wa wa cA cc wss cc cc0 csn
-      cdif cc wss cA cc cc0 csn cdif ccncf co ccnfld ctopn cfv cA crest co
-      ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wceq wph cA cc wss vf
-      cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest
-      co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG
-      wceq cO vf cv cfv cP wceq wa wa wph ccnfld ctopn cfv cc ctopon cfv wcel
-      cA ccnfld ctopn cfv wcel cA cc wss ccnfld ctopn cfv cc ctopon cfv wcel
-      wph ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtopon a1i rmexrootp.open
-      cA ccnfld ctopn cfv cc toponss syl2anc adantr cc cc0 csn cdif cc wss wph
-      vf cv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc cc0 csn cdif
-      crest co ccn co wcel vz cc cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom
-      cG wceq cO vf cv cfv cP wceq wa wa wa cc cc0 csn difss a1i cA cc cc0 csn
-      cdif ccnfld ctopn cfv ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cc
-      cc0 csn cdif crest co ccnfld ctopn cfv eqid ccnfld ctopn cfv cA crest co
-      eqid ccnfld ctopn cfv cc cc0 csn cdif crest co eqid cncfcn syl2anc
-      eleqtrrd cA cc cc0 csn cdif vf cv cncff syl wph vf cv ccnfld ctopn cfv
-      cA crest co ccnfld ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc
-      cc0 csn cdif vz cv c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP
-      wceq simprrl rmexsqco jca wph vf cv ccnfld ctopn cfv cA crest co ccnfld
-      ctopn cfv cc cc0 csn cdif crest co ccn co wcel vz cc cc0 csn cdif vz cv
-      c2 cexp co cmpt vf cv ccom cG wceq cO vf cv cfv cP wceq simprrr jca
-      reximssdv $.
+      cO vf cv cfv cP wceq simprrr jca reximssdv $.
 $}
 
 ${
@@ -424,14 +392,13 @@ ${
       cv cG cfv wceq vx cA wral wa vf cA cc ccncf co wrex wph vx vz cA cO cG
       cfv csqrt cfv vf cG cO rmexroot.open rmexroot.simple rmexroot.base
       rmexroot.cn rmexroot.nz rmexroot.cov wph cO cG cfv wph cA cc cO cG wph
-      cG cA cc ccncf co wcel cA cc cG wf rmexroot.cn cA cc cG cncff syl
-      rmexroot.base ffvelcdmd sqrtcld wph cO cG cfv cc wcel cO cG cfv csqrt
-      cfv c2 cexp co cO cG cfv wceq wph cA cc cO cG wph cG cA cc ccncf co wcel
-      cA cc cG wf rmexroot.cn cA cc cG cncff syl rmexroot.base ffvelcdmd cO cG
-      cfv sqrtth syl rmexrootp cA cc cc0 csn cdif vf cv wf vx cv vf cv cfv c2
-      cexp co vx cv cG cfv wceq vx cA wral wa cO vf cv cfv cO cG cfv csqrt cfv
-      wceq wa cA cc cc0 csn cdif vf cv wf vx cv vf cv cfv c2 cexp co vx cv cG
-      cfv wceq vx cA wral wa vf cA cc ccncf co cA cc cc0 csn cdif vf cv wf vx
-      cv vf cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa cO vf cv cfv cO
-      cG cfv csqrt cfv wceq simpl reximi syl $.
+      cG cA cc rmexroot.cn rmut148 rmexroot.base ffvelcdmd sqrtcld wph cO cG
+      cfv cc wcel cO cG cfv csqrt cfv c2 cexp co cO cG cfv wceq wph cA cc cO
+      cG wph cG cA cc rmexroot.cn rmut148 rmexroot.base ffvelcdmd cO cG cfv
+      sqrtth syl rmexrootp cA cc cc0 csn cdif vf cv wf vx cv vf cv cfv c2 cexp
+      co vx cv cG cfv wceq vx cA wral wa cO vf cv cfv cO cG cfv csqrt cfv wceq
+      wa cA cc cc0 csn cdif vf cv wf vx cv vf cv cfv c2 cexp co vx cv cG cfv
+      wceq vx cA wral wa vf cA cc ccncf co cA cc cc0 csn cdif vf cv wf vx cv
+      vf cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa cO vf cv cfv cO cG
+      cfv csqrt cfv wceq simpl reximi syl $.
 $}

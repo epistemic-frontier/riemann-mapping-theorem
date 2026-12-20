@@ -98,51 +98,44 @@ ${
     requirements on the antecedent. $)
   rmbllimall $p |- ( ph -> ( G o. F ) = ( _I |` A ) ) $=
     wph vx cA vk vv vi cF cG cH cL cN vr vu rmbllimall.1 rmbllimall.2
-      rmbllimall.3 rmbllimall.4 rmbllimall.5 wph vk cv cn wcel wa vn cv cL cfv
-      vn cv cH cfv ccom cid cA cres wceq vk cv cL cfv vk cv cH cfv ccom cid cA
+      rmbllimall.3 rmbllimall.4 rmbllimall.5 wph vk cv cn wcel vn cv cL cfv vn
+      cv cH cfv ccom cid cA cres wceq vk cv cL cfv vk cv cH cfv ccom cid cA
       cres wceq vn cn vk cv vn cv vk cv wceq vn cv cL cfv vn cv cH cfv ccom vk
       cv cL cfv vk cv cH cfv ccom cid cA cres vn cv vk cv wceq vn cv cL cfv vk
       cv cL cfv vn cv cH cfv vk cv cH cfv vn cv vk cv cL fveq2 vn cv vk cv cH
-      fveq2 coeq12d eqeq1d wph vn cv cL cfv vn cv cH cfv ccom cid cA cres wceq
-      vn cn wral vk cv cn wcel rmbllimall.6 adantr wph vk cv cn wcel simpr
-      rspcdva wph vx cv cA wcel wa vn cn vj cv vn cv cH cN ccom cfv cfv cmpt
-      vj cv cF cfv cli wbr vi cn vx cv vi cv cH cN ccom cfv cfv cmpt vx cv cF
-      cfv cli wbr vj cA vx cv vj cv vx cv wceq vn cn vj cv vn cv cH cN ccom
-      cfv cfv cmpt vi cn vx cv vi cv cH cN ccom cfv cfv cmpt vj cv cF cfv vx
-      cv cF cfv cli vj cv vx cv wceq vn cn vj cv vn cv cH cN ccom cfv cfv cmpt
-      vn cn vx cv vn cv cH cN ccom cfv cfv cmpt vi cn vx cv vi cv cH cN ccom
-      cfv cfv cmpt vj cv vx cv wceq vn cn vj cv vn cv cH cN ccom cfv cfv vx cv
-      vn cv cH cN ccom cfv cfv vj cv vx cv vn cv cH cN ccom cfv fveq2 mpteq2dv
-      vn vi cn vx cv vn cv cH cN ccom cfv cfv vx cv vi cv cH cN ccom cfv cfv
-      vn cv vi cv wceq vx cv vn cv cH cN ccom cfv vi cv cH cN ccom cfv vn cv
-      vi cv cH cN ccom fveq2 fveq1d cbvmptv eqtrdi vj cv vx cv cF fveq2
-      breq12d wph vn cn vj cv vn cv cH cN ccom cfv cfv cmpt vj cv cF cfv cli
-      wbr vj cA wral vx cv cA wcel rmbllimall.7 adantr wph vx cv cA wcel simpr
-      rspcdva wph ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cN
-      ccom cfv vb cv cres cmpt cG vb cv cres vb cv culm cfv wbr wi vb cc0 c1
-      cabs cmin ccom cbl cfv co cpw wral ccnfld ctopn cfv vu cv crest co ccmp
-      wcel vv cn vv cv cL cN ccom cfv vu cv cres cmpt cG vu cv cres vu cv culm
-      cfv wbr wi vu cc0 c1 cabs cmin ccom cbl cfv co cpw wral rmbllimall.8
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cN ccom cfv vb
-      cv cres cmpt cG vb cv cres vb cv culm cfv wbr wi ccnfld ctopn cfv vu cv
-      crest co ccmp wcel vv cn vv cv cL cN ccom cfv vu cv cres cmpt cG vu cv
-      cres vu cv culm cfv wbr wi vb vu cc0 c1 cabs cmin ccom cbl cfv co cpw vb
-      cv vu cv wceq ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv
-      vu cv crest co ccmp wcel vm cn vm cv cL cN ccom cfv vb cv cres cmpt cG
-      vb cv cres vb cv culm cfv wbr vv cn vv cv cL cN ccom cfv vu cv cres cmpt
-      cG vu cv cres vu cv culm cfv wbr vb cv vu cv wceq ccnfld ctopn cfv vb cv
-      crest co ccnfld ctopn cfv vu cv crest co ccmp vb cv vu cv ccnfld ctopn
-      cfv crest oveq2 eleq1d vb cv vu cv wceq vm cn vm cv cL cN ccom cfv vb cv
-      cres cmpt vv cn vv cv cL cN ccom cfv vu cv cres cmpt cG vb cv cres cG vu
-      cv cres vb cv culm cfv vu cv culm cfv vb cv vu cv wceq vm cn vm cv cL cN
-      ccom cfv vb cv cres cmpt vm cn vm cv cL cN ccom cfv vu cv cres cmpt vv
-      cn vv cv cL cN ccom cfv vu cv cres cmpt vb cv vu cv wceq vm cn vm cv cL
-      cN ccom cfv vb cv cres vm cv cL cN ccom cfv vu cv cres vb cv vu cv vm cv
-      cL cN ccom cfv reseq2 mpteq2dv vm vv cn vm cv cL cN ccom cfv vu cv cres
-      vv cv cL cN ccom cfv vu cv cres vm cv vv cv wceq vm cv cL cN ccom cfv vv
-      cv cL cN ccom cfv vu cv vm cv vv cv cL cN ccom fveq2 reseq1d cbvmptv
-      eqtrdi vb cv vu cv culm fveq2 vb cv vu cv cG reseq2 breq123d imbi12d
-      cbvralv sylib rmbllimsub $.
+      fveq2 coeq12d eqeq1d rmbllimall.6 wph vk cv cn wcel simpr rmcs084 wph vx
+      cv cA wcel vn cn vj cv vn cv cH cN ccom cfv cfv cmpt vj cv cF cfv cli
+      wbr vi cn vx cv vi cv cH cN ccom cfv cfv cmpt vx cv cF cfv cli wbr vj cA
+      vx cv vj cv vx cv wceq vn cn vj cv vn cv cH cN ccom cfv cfv cmpt vi cn
+      vx cv vi cv cH cN ccom cfv cfv cmpt vj cv cF cfv vx cv cF cfv cli vj cv
+      vx cv wceq vn cn vj cv vn cv cH cN ccom cfv cfv cmpt vn cn vx cv vn cv
+      cH cN ccom cfv cfv cmpt vi cn vx cv vi cv cH cN ccom cfv cfv cmpt vj cv
+      vx cv wceq vn cn vj cv vn cv cH cN ccom cfv cfv vx cv vn cv cH cN ccom
+      cfv cfv vj cv vx cv vn cv cH cN ccom cfv fveq2 mpteq2dv vn vi cn vx cv
+      vn cv cH cN ccom cfv cfv vx cv vi cv cH cN ccom cfv cfv vn cv vi cv wceq
+      vx cv vn cv cH cN ccom cfv vi cv cH cN ccom cfv vn cv vi cv cH cN ccom
+      fveq2 fveq1d cbvmptv eqtrdi vj cv vx cv cF fveq2 breq12d rmbllimall.7
+      wph vx cv cA wcel simpr rmcs084 wph ccnfld ctopn cfv vb cv crest co ccmp
+      wcel vm cn vm cv cL cN ccom cfv vb cv cres cmpt cG vb cv cres vb cv culm
+      cfv wbr wi ccnfld ctopn cfv vu cv crest co ccmp wcel vv cn vv cv cL cN
+      ccom cfv vu cv cres cmpt cG vu cv cres vu cv culm cfv wbr wi vb vu cc0
+      c1 cabs cmin ccom cbl cfv co cpw rmbllimall.8 vb cv vu cv wceq ccnfld
+      ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vu cv crest co ccmp
+      wcel vm cn vm cv cL cN ccom cfv vb cv cres cmpt cG vb cv cres vb cv culm
+      cfv wbr vv cn vv cv cL cN ccom cfv vu cv cres cmpt cG vu cv cres vu cv
+      culm cfv wbr vb cv vu cv wceq ccnfld ctopn cfv vb cv crest co ccnfld
+      ctopn cfv vu cv crest co ccmp vb cv vu cv ccnfld ctopn cfv crest oveq2
+      eleq1d vb cv vu cv wceq vm cn vm cv cL cN ccom cfv vb cv cres cmpt vv cn
+      vv cv cL cN ccom cfv vu cv cres cmpt cG vb cv cres cG vu cv cres vb cv
+      culm cfv vu cv culm cfv vb cv vu cv wceq vm cn vm cv cL cN ccom cfv vb
+      cv cres cmpt vm cn vm cv cL cN ccom cfv vu cv cres cmpt vv cn vv cv cL
+      cN ccom cfv vu cv cres cmpt vb cv vu cv wceq vm cn vm cv cL cN ccom cfv
+      vb cv cres vm cv cL cN ccom cfv vu cv cres vb cv vu cv vm cv cL cN ccom
+      cfv reseq2 mpteq2dv vm vv cn vm cv cL cN ccom cfv vu cv cres vv cv cL cN
+      ccom cfv vu cv cres vm cv vv cv wceq vm cv cL cN ccom cfv vv cv cL cN
+      ccom cfv vu cv vm cv vv cv cL cN ccom fveq2 reseq1d cbvmptv eqtrdi vb cv
+      vu cv culm fveq2 vb cv vu cv cG reseq2 breq123d imbi12d rmts195
+      rmbllimsub $.
 $}
 
 ${
@@ -200,12 +193,10 @@ ${
     supplies its holomorphic left inverse on the entire disk. $)
   rmbllimcand $p |- ( ph -> F e. C ) $=
     wph cA cc0 c1 cabs cmin ccom cbl cfv co cC cF cG vd vl rmbllimcand.def
-      rmbllimcand.op cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel
-      wph rmdkbop a1i wph cA cF vr rmbllimcand.1 rmbllmf wph cA cF vr
-      rmbllimcand.1 rmbllm0 wph cA cF vr rmbllimcand.1 rmbllmhol wph cc0 c1
+      rmbllimcand.op wph rmts206 wph cA cF vr rmbllimcand.1 rmbllmf wph cA cF
+      vr rmbllimcand.1 rmbllm0 wph cA cF vr rmbllimcand.1 rmbllmhol wph cc0 c1
       cabs cmin ccom cbl cfv co cG vr rmbllimcand.2 rmbllmf wph cc0 c1 cabs
       cmin ccom cbl cfv co cG vr rmbllimcand.2 rmbllmhol wph cA vj vm vn cF cG
       cH cL cN vr vb rmbllimcand.1 rmbllimcand.2 rmbllimcand.3 rmbllimcand.4
-      rmbllimcand.5 rmbllimcand.6 rmbllimcand.7 rmbllimcand.8 rmbllimall rmnew
-      $.
+      rmbllimcand.5 rmbllimcand.6 rmbllimcand.7 rmbllimcand.8 rmbllimall rmnew $.
 $}

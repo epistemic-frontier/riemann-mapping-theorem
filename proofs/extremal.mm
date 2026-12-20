@@ -37,6 +37,35 @@ ${
       cF crn cdif wcel cF cM cfv vg cv cM cfv clt wbr vg cC wrex rmext.step ex
       mtod eq0rdv cB cF crn ssdif0 sylibr eqssd jca cA cB cF dff1o5 sylibr $.
 $}
+${
+  $d A y $.
+  $d C y $.
+  $d D y $.
+  $d x y $.
+  rmgd098.1 $e |- ( ph -> C : A --> RR ) $.
+  rmgd098.2 $e |- ( ph -> D e. A ) $.
+  rmgd098.3 $e |- ( ph -> 0 < ( C ` D ) ) $.
+  rmgd098.4 $e |- ( y = D -> B = ( C ` D ) ) $.
+  $( Shared derivation using ltletrd, 0red, ffvelcdmd, ad2antrr, ad2antrr. $)
+  rmgd098 $p |- ( ( ( ph /\ x e. A ) /\ A. y e. A B <_ ( C ` x ) ) -> 0 < ( C
+    ` x ) ) $=
+    wph vx cv cA wcel wa cB vx cv cC cfv cle wbr vy cA wral wa cc0 cD cC cfv
+      vx cv cC cfv wph vx cv cA wcel wa cB vx cv cC cfv cle wbr vy cA wral wa
+      0red wph vx cv cA wcel wa cB vx cv cC cfv cle wbr vy cA wral wa cA cr cD
+      cC wph cA cr cC wf vx cv cA wcel cB vx cv cC cfv cle wbr vy cA wral
+      rmgd098.1 ad2antrr wph cD cA wcel vx cv cA wcel cB vx cv cC cfv cle wbr
+      vy cA wral rmgd098.2 ad2antrr ffvelcdmd wph vx cv cA wcel wa cB vx cv cC
+      cfv cle wbr vy cA wral wa cA cr vx cv cC wph cA cr cC wf vx cv cA wcel
+      cB vx cv cC cfv cle wbr vy cA wral rmgd098.1 ad2antrr wph vx cv cA wcel
+      cB vx cv cC cfv cle wbr vy cA wral simplr ffvelcdmd wph cc0 cD cC cfv
+      clt wbr vx cv cA wcel cB vx cv cC cfv cle wbr vy cA wral rmgd098.3
+      ad2antrr wph vx cv cA wcel wa cB vx cv cC cfv cle wbr vy cA wral wa cB
+      vx cv cC cfv cle wbr cD cC cfv vx cv cC cfv cle wbr vy cA cD vy cv cD
+      wceq cB cD cC cfv vx cv cC cfv cle rmgd098.4 breq1d wph vx cv cA wcel wa
+      cB vx cv cC cfv cle wbr vy cA wral simpr wph cD cA wcel vx cv cA wcel cB
+      vx cv cC cfv cle wbr vy cA wral rmgd098.2 ad2antrr rspcdva ltletrd $.
+$}
+
 
 ${
   $d f ph $.
@@ -73,68 +102,21 @@ ${
       vg cC wral wa wph vf cv cC wcel wa cc0 vf cv cM cfv clt wbr wa cA cB vf
       cv wf1 wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
       wa wph vf cv cC wcel wa cc0 vf cv cM cfv clt wbr wph vf cv cC wcel wa vg
-      cv cM cfv vf cv cM cfv cle wbr vg cC wral simpl wph vf cv cC wcel wa vg
-      cv cM cfv vf cv cM cfv cle wbr vg cC wral wa cc0 cH cM cfv vf cv cM cfv
-      wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral wa
-      0red wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
-      wa cC cr cH cM wph cC cr cM wf vf cv cC wcel vg cv cM cfv vf cv cM cfv
-      cle wbr vg cC wral rmexmax.eval ad2antrr wph cH cC wcel vf cv cC wcel vg
-      cv cM cfv vf cv cM cfv cle wbr vg cC wral rmexmax.mem ad2antrr ffvelcdmd
-      wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral wa cC
-      cr vf cv cM wph cC cr cM wf vf cv cC wcel vg cv cM cfv vf cv cM cfv cle
-      wbr vg cC wral rmexmax.eval ad2antrr wph vf cv cC wcel vg cv cM cfv vf
-      cv cM cfv cle wbr vg cC wral simplr ffvelcdmd wph cc0 cH cM cfv clt wbr
-      vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC wral rmexmax.pos
-      ad2antrr wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC
-      wral wa vg cv cM cfv vf cv cM cfv cle wbr cH cM cfv vf cv cM cfv cle wbr
-      vg cC cH vg cv cH wceq vg cv cM cfv cH cM cfv vf cv cM cfv cle vg cv cH
-      cM fveq2 breq1d wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr
-      vg cC wral simpr wph cH cC wcel vf cv cC wcel vg cv cM cfv vf cv cM cfv
-      cle wbr vg cC wral rmexmax.mem ad2antrr rspcdva ltletrd jca rmexmax.inj
-      syl wph vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
-      simplr wph cC cr cM wf vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr
-      vg cC wral rmexmax.eval ad2antrr wph vf cv cC wcel wa vg cv cM cfv vf cv
-      cM cfv cle wbr vg cC wral simpr wph vf cv cC wcel wa vg cv cM cfv vf cv
-      cM cfv cle wbr vg cC wral wa wph vf cv cC wcel wa cc0 vf cv cM cfv clt
-      wbr wa vy cv cB vf cv crn cdif wcel vf cv cM cfv vg cv cM cfv clt wbr vg
-      cC wrex wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC
-      wral wa wph vf cv cC wcel wa cc0 vf cv cM cfv clt wbr wph vf cv cC wcel
-      wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral simpl wph vf cv cC wcel
-      wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral wa cc0 cH cM cfv vf cv
-      cM cfv wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
-      wa 0red wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC
-      wral wa cC cr cH cM wph cC cr cM wf vf cv cC wcel vg cv cM cfv vf cv cM
-      cfv cle wbr vg cC wral rmexmax.eval ad2antrr wph cH cC wcel vf cv cC
-      wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC wral rmexmax.mem ad2antrr
-      ffvelcdmd wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC
-      wral wa cC cr vf cv cM wph cC cr cM wf vf cv cC wcel vg cv cM cfv vf cv
-      cM cfv cle wbr vg cC wral rmexmax.eval ad2antrr wph vf cv cC wcel vg cv
-      cM cfv vf cv cM cfv cle wbr vg cC wral simplr ffvelcdmd wph cc0 cH cM
-      cfv clt wbr vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
-      rmexmax.pos ad2antrr wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle
-      wbr vg cC wral wa vg cv cM cfv vf cv cM cfv cle wbr cH cM cfv vf cv cM
-      cfv cle wbr vg cC cH vg cv cH wceq vg cv cM cfv cH cM cfv vf cv cM cfv
-      cle vg cv cH cM fveq2 breq1d wph vf cv cC wcel wa vg cv cM cfv vf cv cM
-      cfv cle wbr vg cC wral simpr wph cH cC wcel vf cv cC wcel vg cv cM cfv
-      vf cv cM cfv cle wbr vg cC wral rmexmax.mem ad2antrr rspcdva ltletrd jca
-      rmexmax.step sylan rmext wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv
-      cle wbr vg cC wral wa cc0 cH cM cfv vf cv cM cfv wph vf cv cC wcel wa vg
-      cv cM cfv vf cv cM cfv cle wbr vg cC wral wa 0red wph vf cv cC wcel wa
-      vg cv cM cfv vf cv cM cfv cle wbr vg cC wral wa cC cr cH cM wph cC cr cM
-      wf vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
-      rmexmax.eval ad2antrr wph cH cC wcel vf cv cC wcel vg cv cM cfv vf cv cM
-      cfv cle wbr vg cC wral rmexmax.mem ad2antrr ffvelcdmd wph vf cv cC wcel
-      wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral wa cC cr vf cv cM wph cC
-      cr cM wf vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC wral
-      rmexmax.eval ad2antrr wph vf cv cC wcel vg cv cM cfv vf cv cM cfv cle
-      wbr vg cC wral simplr ffvelcdmd wph cc0 cH cM cfv clt wbr vf cv cC wcel
-      vg cv cM cfv vf cv cM cfv cle wbr vg cC wral rmexmax.pos ad2antrr wph vf
-      cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral wa vg cv cM
-      cfv vf cv cM cfv cle wbr cH cM cfv vf cv cM cfv cle wbr vg cC cH vg cv
-      cH wceq vg cv cM cfv cH cM cfv vf cv cM cfv cle vg cv cH cM fveq2 breq1d
-      wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral simpr
-      wph cH cC wcel vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr vg cC
-      wral rmexmax.mem ad2antrr rspcdva ltletrd jca rmexmax.att reximddv3 $.
+      cv cM cfv vf cv cM cfv cle wbr vg cC wral simpl wph vf vg cC vg cv cM
+      cfv cM cH rmexmax.eval rmexmax.mem rmexmax.pos vg cv cH cM fveq2 rmgd098
+      jca rmexmax.inj syl wph vf cv cC wcel vg cv cM cfv vf cv cM cfv cle wbr
+      vg cC wral simplr wph cC cr cM wf vf cv cC wcel vg cv cM cfv vf cv cM
+      cfv cle wbr vg cC wral rmexmax.eval ad2antrr wph vf cv cC wcel wa vg cv
+      cM cfv vf cv cM cfv cle wbr vg cC wral simpr wph vf cv cC wcel wa vg cv
+      cM cfv vf cv cM cfv cle wbr vg cC wral wa wph vf cv cC wcel wa cc0 vf cv
+      cM cfv clt wbr wa vy cv cB vf cv crn cdif wcel vf cv cM cfv vg cv cM cfv
+      clt wbr vg cC wrex wph vf cv cC wcel wa vg cv cM cfv vf cv cM cfv cle
+      wbr vg cC wral wa wph vf cv cC wcel wa cc0 vf cv cM cfv clt wbr wph vf
+      cv cC wcel wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wral simpl wph vf
+      vg cC vg cv cM cfv cM cH rmexmax.eval rmexmax.mem rmexmax.pos vg cv cH
+      cM fveq2 rmgd098 jca rmexmax.step sylan rmext wph vf vg cC vg cv cM cfv
+      cM cH rmexmax.eval rmexmax.mem rmexmax.pos vg cv cH cM fveq2 rmgd098 jca
+      rmexmax.att reximddv3 $.
 $}
 
 ${

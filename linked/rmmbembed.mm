@@ -85,10 +85,9 @@ ${
       cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cB vx cc0 c1 cabs
       cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv
       cmul co cmin co cdiv co cmpt wph vx cZ cF cfv wph cB cc0 c1 cabs cmin
-      ccom cbl cfv co cZ cF cfv rmmbpro.3 wph cA cB cZ cF wph cA cB cF wf1o cA
-      cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co
-      cdm wss rmmbpro.2 simp1d cA cB cF f1of syl rmmbpro.4 ffvelcdmd sseldd
-      rmanmob rmmbpro.3 wph cA cB cF rmmbpro.2 rmanbhop rmanbhres rmanbhco $.
+      ccom cbl cfv co cZ cF cfv rmmbpro.3 wph cA cB cZ cF wph cA cB cF
+      rmmbpro.2 rmctrl243 rmmbpro.4 ffvelcdmd sseldd rmanmob rmmbpro.3 wph cA
+      cB cF rmmbpro.2 rmanbhop rmanbhres rmanbhco $.
   $( The normalized biholomorphism sends the prescribed point Z to zero. $)
   rmmbmark $p |- ( ph -> ( ( ( ( x e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( (
     ( F ` Z ) - x ) / ( 1 - ( ( * ` ( F ` Z ) ) x. x ) ) ) ) |` B ) o. F ) ` Z
@@ -100,18 +99,13 @@ ${
       vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv
       ccj cfv vx cv cmul co cmin co cdiv co cmpt cfv cc0 wph cA cB cZ vx cc0
       c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj
-      cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF wph cA cB cF wf1o cA
-      cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co
-      cdm wss rmmbpro.2 simp1d cA cB cF f1of syl rmmbpro.4 fvco3d wph cZ cF
-      cfv cB vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ
-      cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt wph cA cB cZ cF wph cA
-      cB cF wf1o cA cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc
-      cF ccnv cdv co cdm wss rmmbpro.2 simp1d cA cB cF f1of syl rmmbpro.4
-      ffvelcdmd fvresd wph vx cZ cF cfv wph cB cc0 c1 cabs cmin ccom cbl cfv
-      co cZ cF cfv rmmbpro.3 wph cA cB cZ cF wph cA cB cF wf1o cA cB cF wf wph
-      cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss
-      rmmbpro.2 simp1d cA cB cF f1of syl rmmbpro.4 ffvelcdmd sseldd rmanmob0
-      3eqtrd $.
+      cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF wph cA cB cF rmmbpro.2
+      rmctrl243 rmmbpro.4 fvco3d wph cZ cF cfv cB vx cc0 c1 cabs cmin ccom cbl
+      cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin
+      co cdiv co cmpt wph cA cB cZ cF wph cA cB cF rmmbpro.2 rmctrl243
+      rmmbpro.4 ffvelcdmd fvresd wph vx cZ cF cfv wph cB cc0 c1 cabs cmin ccom
+      cbl cfv co cZ cF cfv rmmbpro.3 wph cA cB cZ cF wph cA cB cF rmmbpro.2
+      rmctrl243 rmmbpro.4 ffvelcdmd sseldd rmanmob0 3eqtrd $.
   $d f A $.
   $d f B $.
   $d f F $.
@@ -137,40 +131,21 @@ ${
       cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv
       vx cv cmul co cmin co cdiv co cmpt cB wph vx cZ cF cfv wph cB cc0 c1
       cabs cmin ccom cbl cfv co cZ cF cfv rmmbpro.3 wph cA cB cZ cF wph cA cB
-      cF wf1o cA cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF
-      ccnv cdv co cdm wss rmmbpro.2 simp1d cA cB cF f1of syl rmmbpro.4
-      ffvelcdmd sseldd rmanmobf fimassd wph cZ vx cc0 c1 cabs cmin ccom cbl
-      cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin
-      co cdiv co cmpt cB cres cF ccom cfv cc0 vx cc0 c1 cabs cmin ccom cbl cfv
-      co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co
-      cdiv co cmpt cB cima wph vx cA cB cF cZ rmmbpro.1 rmmbpro.2 rmmbpro.3
-      rmmbpro.4 rmmbmark wph cA vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv
-      vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB
-      cima cZ vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1
-      cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF ccom wph
-      cA vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF
-      cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cima vx cc0 c1 cabs
-      cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv
-      cmul co cmin co cdiv co cmpt cB cres cF ccom wf1o cA vx cc0 c1 cabs cmin
-      ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul
-      co cmin co cdiv co cmpt cB cima vx cc0 c1 cabs cmin ccom cbl cfv co cZ
-      cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co
-      cmpt cB cres cF ccom wf wph cA vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF
-      cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co
-      cmpt cB cima vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co
-      c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF ccom
-      wf1o cA cc vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co
-      c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF ccom
-      cdv co cdm wss vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin
-      co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cima cc vx
-      cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv
-      ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF ccom ccnv cdv co
-      cdm wss wph vx cA cB cF cZ rmmbpro.1 rmmbpro.2 rmmbpro.3 rmmbpro.4
-      rmmbprobh simp1d cA vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv
-      cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cima
+      cF rmmbpro.2 rmctrl243 rmmbpro.4 ffvelcdmd sseldd rmanmobf fimassd wph
+      cZ vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF
+      cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF ccom cfv cc0
       vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv
-      ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF ccom f1of syl
-      rmmbpro.4 ffvelcdmd eqeltrrd rmmbexists $.
+      ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cima wph vx cA cB cF cZ
+      rmmbpro.1 rmmbpro.2 rmmbpro.3 rmmbpro.4 rmmbmark wph cA vx cc0 c1 cabs
+      cmin ccom cbl cfv co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv
+      cmul co cmin co cdiv co cmpt cB cima cZ vx cc0 c1 cabs cmin ccom cbl cfv
+      co cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co
+      cdiv co cmpt cB cres cF ccom wph cA vx cc0 c1 cabs cmin ccom cbl cfv co
+      cZ cF cfv vx cv cmin co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv
+      co cmpt cB cima vx cc0 c1 cabs cmin ccom cbl cfv co cZ cF cfv vx cv cmin
+      co c1 cZ cF cfv ccj cfv vx cv cmul co cmin co cdiv co cmpt cB cres cF
+      ccom wph vx cA cB cF cZ rmmbpro.1 rmmbpro.2 rmmbpro.3 rmmbpro.4
+      rmmbprobh rmctrl243 rmmbpro.4 ffvelcdmd eqeltrrd rmmbexists $.
 $}
 
 ${
@@ -181,12 +156,11 @@ ${
   $( A positive lower bound on the distance from C excludes C. $)
   rmmbaway $p |- ( ph -> X e. ( CC \ { C } ) ) $=
     wph cX cc cC rmmbscale.1 wph cX cC rmmbscale.1 rmmbscale.2 wph cX cC cmin
-      co cc0 wne cc0 cX cC cmin co cabs cfv clt wbr wph cX cC cmin co cabs cfv
-      wph cX cC cmin co cabs cfv cR wph cX cC cmin co wph cX cC rmmbscale.1
-      rmmbscale.2 subcld abscld rmmbscale.3 rmmbscale.4 rpgecld rpgt0d wph cX
-      cC cmin co cc wcel cX cC cmin co cc0 wne cc0 cX cC cmin co cabs cfv clt
-      wbr wb wph cX cC rmmbscale.1 rmmbscale.2 subcld cX cC cmin co absgt0 syl
-      mpbird subne0ad eldifsnd $.
+      co cc0 wne cc0 cX cC cmin co cabs cfv clt wbr cX cC cmin co cc wcel wph
+      cX cC cmin co cabs cfv wph cX cC cmin co cabs cfv cR wph cX cC cmin co
+      wph cX cC rmmbscale.1 rmmbscale.2 subcld abscld rmmbscale.3 rmmbscale.4
+      rpgecld rpgt0d wph cX cC rmmbscale.1 rmmbscale.2 subcld cX cC cmin co
+      absgt0 rmut134 subne0ad eldifsnd $.
   $( Scaling by half the omitted radius puts the reciprocal strictly inside
     the disk, even on the boundary of the omitted ball. $)
   rmmbscale $p |- ( ph -> ( ( R / 2 ) / ( X - C ) ) e. ( 0 ( ball ` ( abs o. -
@@ -197,39 +171,37 @@ ${
       cdiv co cc wcel cR c2 cdiv co cX cC cmin co cdiv co cabs cfv c1 clt wbr
       wph cR c2 cdiv co cX cC cmin co wph cR c2 cdiv co wph cR rmmbscale.3
       rphalfcld rpcnd wph cX cC rmmbscale.1 rmmbscale.2 subcld wph cX cC cmin
-      co cc0 wne cc0 cX cC cmin co cabs cfv clt wbr wph cX cC cmin co cabs cfv
-      wph cX cC cmin co cabs cfv cR wph cX cC cmin co wph cX cC rmmbscale.1
-      rmmbscale.2 subcld abscld rmmbscale.3 rmmbscale.4 rpgecld rpgt0d wph cX
-      cC cmin co cc wcel cX cC cmin co cc0 wne cc0 cX cC cmin co cabs cfv clt
-      wbr wb wph cX cC rmmbscale.1 rmmbscale.2 subcld cX cC cmin co absgt0 syl
-      mpbird divcld wph cR c2 cdiv co cX cC cmin co cdiv co cabs cfv cR c2
-      cdiv co cX cC cmin co cabs cfv cdiv co c1 clt wph cR c2 cdiv co cX cC
-      cmin co cdiv co cabs cfv cR c2 cdiv co cabs cfv cX cC cmin co cabs cfv
-      cdiv co cR c2 cdiv co cX cC cmin co cabs cfv cdiv co wph cR c2 cdiv co
-      cX cC cmin co wph cR c2 cdiv co wph cR rmmbscale.3 rphalfcld rpcnd wph
-      cX cC rmmbscale.1 rmmbscale.2 subcld wph cX cC cmin co cc0 wne cc0 cX cC
-      cmin co cabs cfv clt wbr wph cX cC cmin co cabs cfv wph cX cC cmin co
-      cabs cfv cR wph cX cC cmin co wph cX cC rmmbscale.1 rmmbscale.2 subcld
-      abscld rmmbscale.3 rmmbscale.4 rpgecld rpgt0d wph cX cC cmin co cc wcel
-      cX cC cmin co cc0 wne cc0 cX cC cmin co cabs cfv clt wbr wb wph cX cC
-      rmmbscale.1 rmmbscale.2 subcld cX cC cmin co absgt0 syl mpbird absdivd
-      wph cR c2 cdiv co cabs cfv cR c2 cdiv co cX cC cmin co cabs cfv cdiv wph
-      cR c2 cdiv co crp wcel cR c2 cdiv co cabs cfv cR c2 cdiv co wceq wph cR
-      rmmbscale.3 rphalfcld cR c2 cdiv co rpabsid syl oveq1d eqtrd wph cR c2
-      cdiv co cX cC cmin co cabs cfv cdiv co c1 clt wbr cR c2 cdiv co cX cC
-      cmin co cabs cfv c1 cmul co clt wbr wph cR c2 cdiv co cX cC cmin co cabs
-      cfv cX cC cmin co cabs cfv c1 cmul co clt wph cR c2 cdiv co cR cX cC
-      cmin co cabs cfv wph cR c2 cdiv co wph cR rmmbscale.3 rphalfcld rpred
-      wph cR rmmbscale.3 rpred wph cX cC cmin co wph cX cC rmmbscale.1
-      rmmbscale.2 subcld abscld wph cR rmmbscale.3 rphalfltd rmmbscale.4
-      ltletrd wph cX cC cmin co cabs cfv c1 cmul co cX cC cmin co cabs cfv wph
-      cX cC cmin co cabs cfv wph cX cC cmin co cabs cfv wph cX cC cmin co wph
-      cX cC rmmbscale.1 rmmbscale.2 subcld abscld recnd mulridd eqcomd breqtrd
-      wph cR c2 cdiv co c1 cX cC cmin co cabs cfv wph cR c2 cdiv co wph cR
-      rmmbscale.3 rphalfcld rpred wph 1red wph cX cC cmin co cabs cfv cR wph
-      cX cC cmin co wph cX cC rmmbscale.1 rmmbscale.2 subcld abscld
-      rmmbscale.3 rmmbscale.4 rpgecld ltdivmuld mpbird eqbrtrd jca cR c2 cdiv
-      co cX cC cmin co cdiv co rmdkbel sylibr $.
+      co cc0 wne cc0 cX cC cmin co cabs cfv clt wbr cX cC cmin co cc wcel wph
+      cX cC cmin co cabs cfv wph cX cC cmin co cabs cfv cR wph cX cC cmin co
+      wph cX cC rmmbscale.1 rmmbscale.2 subcld abscld rmmbscale.3 rmmbscale.4
+      rpgecld rpgt0d wph cX cC rmmbscale.1 rmmbscale.2 subcld cX cC cmin co
+      absgt0 rmut134 divcld wph cR c2 cdiv co cX cC cmin co cdiv co cabs cfv
+      cR c2 cdiv co cX cC cmin co cabs cfv cdiv co c1 clt wph cR c2 cdiv co cX
+      cC cmin co cdiv co cabs cfv cR c2 cdiv co cabs cfv cX cC cmin co cabs
+      cfv cdiv co cR c2 cdiv co cX cC cmin co cabs cfv cdiv co wph cR c2 cdiv
+      co cX cC cmin co wph cR c2 cdiv co wph cR rmmbscale.3 rphalfcld rpcnd
+      wph cX cC rmmbscale.1 rmmbscale.2 subcld wph cX cC cmin co cc0 wne cc0
+      cX cC cmin co cabs cfv clt wbr cX cC cmin co cc wcel wph cX cC cmin co
+      cabs cfv wph cX cC cmin co cabs cfv cR wph cX cC cmin co wph cX cC
+      rmmbscale.1 rmmbscale.2 subcld abscld rmmbscale.3 rmmbscale.4 rpgecld
+      rpgt0d wph cX cC rmmbscale.1 rmmbscale.2 subcld cX cC cmin co absgt0
+      rmut134 absdivd wph cR c2 cdiv co cabs cfv cR c2 cdiv co cX cC cmin co
+      cabs cfv cdiv wph cR c2 cdiv co crp wcel cR c2 cdiv co cabs cfv cR c2
+      cdiv co wceq wph cR rmmbscale.3 rphalfcld cR c2 cdiv co rpabsid syl
+      oveq1d eqtrd wph cR c2 cdiv co cX cC cmin co cabs cfv cdiv co c1 clt wbr
+      cR c2 cdiv co cX cC cmin co cabs cfv c1 cmul co clt wbr wph cR c2 cdiv
+      co cX cC cmin co cabs cfv cX cC cmin co cabs cfv c1 cmul co clt wph cR
+      c2 cdiv co cR cX cC cmin co cabs cfv wph cR c2 cdiv co wph cR
+      rmmbscale.3 rphalfcld rpred wph cR rmmbscale.3 rpred wph cX cC cmin co
+      wph cX cC rmmbscale.1 rmmbscale.2 subcld abscld wph cR rmmbscale.3
+      rphalfltd rmmbscale.4 ltletrd wph cX cC cmin co cabs cfv c1 cmul co cX
+      cC cmin co cabs cfv wph cX cC cmin co cabs cfv wph cX cC cmin co cabs
+      cfv wph cX cC cmin co wph cX cC rmmbscale.1 rmmbscale.2 subcld abscld
+      recnd mulridd eqcomd breqtrd wph cR c2 cdiv co c1 cX cC cmin co cabs cfv
+      wph cR c2 cdiv co wph cR rmmbscale.3 rphalfcld rpred wph 1red wph cX cC
+      cmin co cabs cfv cR wph cX cC cmin co wph cX cC rmmbscale.1 rmmbscale.2
+      subcld abscld rmmbscale.3 rmmbscale.4 rpgecld ltdivmuld mpbird eqbrtrd
+      jca cR c2 cdiv co cX cC cmin co cdiv co rmdkbel sylibr $.
   $d y ph $.
   $d y X $.
   $d y C $.
@@ -240,20 +212,17 @@ ${
     wph cX vy cc cC csn cdif cR c2 cdiv co vy cv cC cmin co cdiv co cmpt cfv
       cR c2 cdiv co cX cC cmin co cdiv co cc0 c1 cabs cmin ccom cbl cfv co wph
       vy cX cR c2 cdiv co vy cv cC cmin co cdiv co cR c2 cdiv co cX cC cmin co
-      cdiv co cc cC csn cdif vy cc cC csn cdif cR c2 cdiv co vy cv cC cmin co
-      cdiv co cmpt cc vy cc cC csn cdif cR c2 cdiv co vy cv cC cmin co cdiv co
-      cmpt eqid vy cv cX wceq vy cv cC cmin co cX cC cmin co cR c2 cdiv co
-      cdiv vy cv cX cC cmin oveq1 oveq2d wph cC cR cX rmmbscale.1 rmmbscale.2
-      rmmbscale.3 rmmbscale.4 rmmbaway wph cR c2 cdiv co cX cC cmin co wph cR
-      c2 cdiv co wph cR rmmbscale.3 rphalfcld rpcnd wph cX cC rmmbscale.1
-      rmmbscale.2 subcld wph cX cC cmin co cc0 wne cc0 cX cC cmin co cabs cfv
-      clt wbr wph cX cC cmin co cabs cfv wph cX cC cmin co cabs cfv cR wph cX
-      cC cmin co wph cX cC rmmbscale.1 rmmbscale.2 subcld abscld rmmbscale.3
-      rmmbscale.4 rpgecld rpgt0d wph cX cC cmin co cc wcel cX cC cmin co cc0
-      wne cc0 cX cC cmin co cabs cfv clt wbr wb wph cX cC rmmbscale.1
-      rmmbscale.2 subcld cX cC cmin co absgt0 syl mpbird divcld fvmptd3 wph cC
-      cR cX rmmbscale.1 rmmbscale.2 rmmbscale.3 rmmbscale.4 rmmbscale eqeltrd
-      $.
+      cdiv co cc cC csn cdif cc vy cv cX wceq vy cv cC cmin co cX cC cmin co
+      cR c2 cdiv co cdiv vy cv cX cC cmin oveq1 oveq2d wph cC cR cX
+      rmmbscale.1 rmmbscale.2 rmmbscale.3 rmmbscale.4 rmmbaway wph cR c2 cdiv
+      co cX cC cmin co wph cR c2 cdiv co wph cR rmmbscale.3 rphalfcld rpcnd
+      wph cX cC rmmbscale.1 rmmbscale.2 subcld wph cX cC cmin co cc0 wne cc0
+      cX cC cmin co cabs cfv clt wbr cX cC cmin co cc wcel wph cX cC cmin co
+      cabs cfv wph cX cC cmin co cabs cfv cR wph cX cC cmin co wph cX cC
+      rmmbscale.1 rmmbscale.2 subcld abscld rmmbscale.3 rmmbscale.4 rpgecld
+      rpgt0d wph cX cC rmmbscale.1 rmmbscale.2 subcld cX cC cmin co absgt0
+      rmut134 divcld rmctrl208 wph cC cR cX rmmbscale.1 rmmbscale.2
+      rmmbscale.3 rmmbscale.4 rmmbscale eqeltrd $.
 $}
 
 ${
@@ -277,11 +246,10 @@ ${
   rmmbexcl $p |- ( ph -> ran H C_ ( CC \ { C } ) ) $=
     wph cH cA wfn vx cv cH cfv cc cC csn cdif wcel vx cA wral cH crn cc cC csn
       cdif wss wph cA cc cH rmmbbound.1 ffnd wph vx cv cH cfv cc cC csn cdif
-      wcel vx cA wph vx cv cA wcel wa cC cR vx cv cH cfv wph vx cv cA wcel wa
-      cA cc vx cv cH wph cA cc cH wf vx cv cA wcel rmmbbound.1 adantr wph vx
-      cv cA wcel simpr ffvelcdmd wph cC cc wcel vx cv cA wcel rmmbbound.2
-      adantr wph cR crp wcel vx cv cA wcel rmmbbound.3 adantr rmmbbound.4
-      rmmbaway ralrimiva vx cA cc cC csn cdif cH fnfvrnss syl2anc $.
+      wcel vx cA wph vx cv cA wcel wa cC cR vx cv cH cfv wph vx cA cc cH
+      rmmbbound.1 rmts034 wph cC cc wcel vx cv cA wcel rmmbbound.2 adantr wph
+      cR crp wcel vx cv cA wcel rmmbbound.3 adantr rmmbbound.4 rmmbaway
+      ralrimiva vx cA cc cC csn cdif cH fnfvrnss syl2anc $.
   $( The image of the scaled reciprocal lies in the open unit disk. $)
   rmmbbound $p |- ( ph -> ( ( y e. ( CC \ { C } ) |-> ( ( R / 2 ) / ( y - C )
     ) ) " ran H ) C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $=
@@ -309,12 +277,11 @@ ${
       vx cv cA wcel wa cA cc vx cv vy cc cC csn cdif cR c2 cdiv co vy cv cC
       cmin co cdiv co cmpt cH wph cA cc cH wf vx cv cA wcel rmmbbound.1 adantr
       wph vx cv cA wcel simpr fvco3d wph vx cv cA wcel wa vy cC cR vx cv cH
-      cfv wph vx cv cA wcel wa cA cc vx cv cH wph cA cc cH wf vx cv cA wcel
-      rmmbbound.1 adantr wph vx cv cA wcel simpr ffvelcdmd wph cC cc wcel vx
-      cv cA wcel rmmbbound.2 adantr wph cR crp wcel vx cv cA wcel rmmbbound.3
-      adantr rmmbbound.4 rmmbscalefv eqeltrd ralrimiva vx cA cc0 c1 cabs cmin
-      ccom cbl cfv co vy cc cC csn cdif cR c2 cdiv co vy cv cC cmin co cdiv co
-      cmpt cH ccom fnfvrnss syl2anc eqsstrrid $.
+      cfv wph vx cA cc cH rmmbbound.1 rmts034 wph cC cc wcel vx cv cA wcel
+      rmmbbound.2 adantr wph cR crp wcel vx cv cA wcel rmmbbound.3 adantr
+      rmmbbound.4 rmmbscalefv eqeltrd ralrimiva vx cA cc0 c1 cabs cmin ccom
+      cbl cfv co vy cc cC csn cdif cR c2 cdiv co vy cv cC cmin co cdiv co cmpt
+      cH ccom fnfvrnss syl2anc eqsstrrid $.
 $}
 
 ${

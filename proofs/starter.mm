@@ -48,11 +48,10 @@ ${
   $( Zero is outside the range of the translation. $)
   rmrtshiftnz $p |- ( ph -> -. 0 e. ran ( y e. A |-> ( y - P ) ) ) $=
     wph vy cA vy cv cP cmin co cmpt crn cc wss cc0 vy cA vy cv cP cmin co cmpt
-      crn wcel wn wph vy cA vy cv cP cmin co cmpt crn cc cc0 csn cdif wss vy
-      cA vy cv cP cmin co cmpt crn cc wss cc0 vy cA vy cv cP cmin co cmpt crn
-      wcel wn wa wph cA cc cc0 csn cdif vy cA vy cv cP cmin co cmpt wph vy cA
-      cP rmrtshift.o rmrtshift.p rmrtshift.n rmrtshiftf frnd vy cA vy cv cP
-      cmin co cmpt crn cc cc0 ssdifsn sylib simprd $.
+      crn wcel wn vy cA vy cv cP cmin co cmpt crn cc cc0 csn cdif wss wph cA
+      cc cc0 csn cdif vy cA vy cv cP cmin co cmpt wph vy cA cP rmrtshift.o
+      rmrtshift.p rmrtshift.n rmrtshiftf frnd vy cA vy cv cP cmin co cmpt crn
+      cc cc0 ssdifsn rmfsx066 $.
   $( The translated coordinate is continuous on the source. $)
   rmrtshiftcn $p |- ( ph -> ( y e. A |-> ( y - P ) ) e. ( A -cn-> CC ) ) $=
     wph cA cc cc0 csn cdif vy cA vy cv cP cmin co cmpt wph vy cA cP
@@ -124,27 +123,24 @@ ${
       vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa rmrtrootup.d
       ad2antrr wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vx
       cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa wa vv cv cA wcel
-      wa vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vv cv vh cv cfv c2 cexp
-      co vv cv cG cfv wceq vx cA vv cv vx cv vv cv wceq vx cv vh cv cfv c2
-      cexp co vv cv vh cv cfv c2 cexp co vx cv cG cfv vv cv cG cfv vx cv vv cv
-      wceq vx cv vh cv cfv vv cv vh cv cfv c2 cexp vx cv vv cv vh cv fveq2
-      oveq1d vx cv vv cv cG fveq2 eqeq12d wph vh cv cA cc ccncf co wcel wa cA
-      cc cc0 csn cdif vh cv wf vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx
-      cA wral wa wa vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral vv
-      cv cA wcel wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf
-      vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral simprr adantr
+      vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vv cv vh cv cfv c2 cexp co
+      vv cv cG cfv wceq vx cA vv cv vx cv vv cv wceq vx cv vh cv cfv c2 cexp
+      co vv cv vh cv cfv c2 cexp co vx cv cG cfv vv cv cG cfv vx cv vv cv wceq
+      vx cv vh cv cfv vv cv vh cv cfv c2 cexp vx cv vv cv vh cv fveq2 oveq1d
+      vx cv vv cv cG fveq2 eqeq12d wph vh cv cA cc ccncf co wcel wa cA cc cc0
+      csn cdif vh cv wf vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA
+      wral simprr wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf
+      vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa wa vv cv cA
+      wcel simpr rmcs084 wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif
+      vh cv wf vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa wa
+      vv cv cA wcel wa vv cv cG cfv cc cc0 csn cdif wcel vv cv cG cfv cc0 wne
       wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vx cv vh cv
-      cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa wa vv cv cA wcel simpr
-      rspcdva wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vx
-      cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa wa vv cv cA wcel
-      wa vv cv cG cfv cc cc0 csn cdif wcel vv cv cG cfv cc0 wne wph vh cv cA
-      cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vx cv vh cv cfv c2 cexp
-      co vx cv cG cfv wceq vx cA wral wa wa cA cc cc0 csn cdif vv cv cG wph cA
-      cc cc0 csn cdif cG wf vh cv cA cc ccncf co wcel cA cc cc0 csn cdif vh cv
-      wf vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa
-      rmrtrootup.f ad2antrr ffvelcdmda vv cv cG cfv cc cc0 eldifsni syl
-      rmmbhol wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vx
-      cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral simprr 3jca ex
+      cfv c2 cexp co vx cv cG cfv wceq vx cA wral wa wa cA cc cc0 csn cdif vv
+      cv cG wph cA cc cc0 csn cdif cG wf vh cv cA cc ccncf co wcel cA cc cc0
+      csn cdif vh cv wf vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA
+      wral wa rmrtrootup.f ad2antrr ffvelcdmda vv cv cG cfv cc cc0 eldifsni
+      syl rmmbhol wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf
+      vx cv vh cv cfv c2 cexp co vx cv cG cfv wceq vx cA wral simprr 3jca ex
       reximdva mpd $.
 $}
 
@@ -203,39 +199,39 @@ ${
       vh cv cfv c2 cexp co vx cv cP cmin co wceq vx cA wral wph vh cv cA cc
       ccncf co wcel wa cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss
       vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx
-      cA wral w3a wa vh cv cA cc ccncf co wcel cA cc vh cv wf wph vh cv cA cc
-      ccncf co wcel cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss vx
-      cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA
-      wral w3a simplr cA cc vh cv cncff syl wph vh cv cA cc ccncf co wcel wa
-      cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv
-      c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral w3a wa
-      cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv
-      c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral wph vh
-      cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co
-      cdm wss vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv
-      wceq vx cA wral w3a simpr simp2d wph vh cv cA cc ccncf co wcel wa cA cc
-      cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp
-      co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral w3a wa vx cv vh
-      cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral
-      vx cv vh cv cfv c2 cexp co vx cv cP cmin co wceq vx cA wral wph vh cv cA
-      cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm
-      wss vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv
-      wceq vx cA wral w3a wa cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co
-      cdm wss vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv
-      wceq vx cA wral wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh
-      cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp co vx cv vy cA
-      vy cv cP cmin co cmpt cfv wceq vx cA wral w3a simpr simp3d wph vx cv vh
-      cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral
-      vx cv vh cv cfv c2 cexp co vx cv cP cmin co wceq vx cA wral wb vh cv cA
-      cc ccncf co wcel cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss
-      vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx
-      cA wral w3a wph vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co
-      cmpt cfv wceq vx cv vh cv cfv c2 cexp co vx cv cP cmin co wceq vx cA vx
-      cv cA wcel vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt
-      cfv wceq vx cv vh cv cfv c2 cexp co vx cv cP cmin co wceq wb wph vx cv
-      cA wcel vx cv vy cA vy cv cP cmin co cmpt cfv vx cv cP cmin co vx cv vh
-      cv cfv c2 cexp co vy cA cP vx cv rmrtshiftval eqeq2d adantl ralbidva
-      ad2antrr mpbid 3jca ex reximdva mpd $.
+      cA wral w3a wa vh cv cA cc wph vh cv cA cc ccncf co wcel cA cc cc0 csn
+      cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp co vx
+      cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral w3a simplr rmut148
+      wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf cA cc vh cv
+      cdv co cdm wss vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co
+      cmpt cfv wceq vx cA wral w3a wa cA cc cc0 csn cdif vh cv wf cA cc vh cv
+      cdv co cdm wss vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co
+      cmpt cfv wceq vx cA wral wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn
+      cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp co vx
+      cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral w3a simpr simp2d wph
+      vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv
+      co cdm wss vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt
+      cfv wceq vx cA wral w3a wa vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv
+      cP cmin co cmpt cfv wceq vx cA wral vx cv vh cv cfv c2 cexp co vx cv cP
+      cmin co wceq vx cA wral wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn
+      cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp co vx
+      cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral w3a wa cA cc cc0 csn
+      cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp co vx
+      cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA wral wph vh cv cA cc ccncf
+      co wcel wa cA cc cc0 csn cdif vh cv wf cA cc vh cv cdv co cdm wss vx cv
+      vh cv cfv c2 cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cA
+      wral w3a simpr simp3d wph vx cv vh cv cfv c2 cexp co vx cv vy cA vy cv
+      cP cmin co cmpt cfv wceq vx cA wral vx cv vh cv cfv c2 cexp co vx cv cP
+      cmin co wceq vx cA wral wb vh cv cA cc ccncf co wcel cA cc cc0 csn cdif
+      vh cv wf cA cc vh cv cdv co cdm wss vx cv vh cv cfv c2 cexp co vx cv vy
+      cA vy cv cP cmin co cmpt cfv wceq vx cA wral w3a wph vx cv vh cv cfv c2
+      cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cv vh cv cfv c2
+      cexp co vx cv cP cmin co wceq vx cA vx cv cA wcel vx cv vh cv cfv c2
+      cexp co vx cv vy cA vy cv cP cmin co cmpt cfv wceq vx cv vh cv cfv c2
+      cexp co vx cv cP cmin co wceq wb wph vx cv cA wcel vx cv vy cA vy cv cP
+      cmin co cmpt cfv vx cv cP cmin co vx cv vh cv cfv c2 cexp co vy cA cP vx
+      cv rmrtshiftval eqeq2d adantl ralbidva ad2antrr mpbid 3jca ex reximdva
+      mpd $.
 $}
 
 ${

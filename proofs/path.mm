@@ -1,3 +1,25 @@
+
+${
+  $d A x $.
+  $d A y $.
+  $d ch x $.
+  $d ps y $.
+  rmts195.1 $e |- ( ph -> A. x e. A ps ) $.
+  rmts195.2 $e |- ( x = y -> ( ps <-> ch ) ) $.
+  $( Shared derivation using sylib, cbvralv. $)
+  rmts195 $p |- ( ph -> A. y e. A ch ) $=
+    wph wps vx cA wral wch vy cA wral rmts195.1 wps wch vx vy cA rmts195.2
+      cbvralv sylib $.
+$}
+
+${
+  rmws375.1 $e |- ( x = A -> ( B .|| C ) = ( D .|| ./ ) ) $.
+  $( Shared derivation using syl, eleq1. $)
+  rmws375 $p |- ( x = A -> ( ( B .|| C ) e. P <-> ( D .|| ./ ) e. P ) ) $=
+    vx cv cA wceq cB cC c.pa co cD c.dv c.pa co wceq cB cC c.pa co cP wcel cD
+      c.dv c.pa co cP wcel wb rmws375.1 cB cC c.pa co cD c.dv c.pa co cP eleq1
+      syl $.
+$}
 ${
   $d t x $.
   $d t X $.
@@ -28,112 +50,57 @@ ${
       cX cX cR caddc co cicc co wral wa wph cX cr wcel cY cr wcel cR crp wcel
       rmexpathh.1 rmexpathh.2 rmexpathh.3 3jca wph cF cA cc ccncf co wcel vx
       cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral
-      rmexpathh.4 wph vt cv ci cY cmul co caddc co cA wcel vt cX cX cR caddc
-      co cicc co wral vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc
-      co cicc co wral rmexpathh.5 vt cv ci cY cmul co caddc co cA wcel vx cv
-      ci cY cmul co caddc co cA wcel vt vx cX cX cR caddc co cicc co vt cv vx
-      cv wceq vt cv ci cY cmul co caddc co vx cv ci cY cmul co caddc co wceq
-      vt cv ci cY cmul co caddc co cA wcel vx cv ci cY cmul co caddc co cA
-      wcel wb vt cv vx cv ci cY cmul co caddc oveq1 vt cv ci cY cmul co caddc
-      co vx cv ci cY cmul co caddc co cA eleq1 syl cbvralv sylib jca jca cX cr
-      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul
-      co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa vt cX cX cR
-      caddc co cicc co vt cv ci cY cmul co caddc co cA cc cF cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
-      cA wcel vx cX cX cR caddc co cicc co wral wa wa vt cX cX cR caddc co
-      cicc co cc cX cX cR caddc co cicc co cA vt cv ci cY cmul co caddc co vt
-      cX cX cR caddc co cicc co vt cv ci cY cmul co caddc co cmpt vt cX cX cR
-      caddc co cicc co vt cv ci cY cmul co caddc co cmpt eqid cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
-      cA wcel vx cX cX cR caddc co cicc co wral wa wa vt vt cv ci cY cmul co
-      cX cX cR caddc co cicc co cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
-      cicc co wral wa wa cX cX cR caddc co cicc co cc wss cc cc wss vt cX cX
-      cR caddc co cicc co vt cv cmpt cX cX cR caddc co cicc co cc ccncf co
-      wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv
-      ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa
-      cX cX cR caddc co cicc co cr cc cX cr wcel cY cr wcel cR crp wcel w3a cF
-      cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa wa cX cr wcel cX cR caddc co cr wcel cX cX cR
-      caddc co cicc co cr wss cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
-      cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
-      cA wcel vx cX cX cR caddc co cicc co wral wa simpl simp1d cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc
-      co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cR cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc
-      co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel
-      cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel
-      vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral
-      wa simpl simp1d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
-      wral wa wa cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
-      wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR
-      crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
-      vx cX cX cR caddc co cicc co wral wa simpl simp3d rpred readdcld cX cX
-      cR caddc co iccssre syl2anc ax-resscn sstrdi cX cr wcel cY cr wcel cR
-      crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
-      vx cX cX cR caddc co cicc co wral wa wa cc ssidd vt cX cX cR caddc co
-      cicc co cc cncfmptid syl2anc cX cr wcel cY cr wcel cR crp wcel w3a cF cA
-      cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc
-      co cicc co wral wa wa vt ci cY cX cX cR caddc co cicc co cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc
-      co cA wcel vx cX cX cR caddc co cicc co wral wa wa ci cc wcel cX cX cR
-      caddc co cicc co cc wss cc cc wss vt cX cX cR caddc co cicc co ci cmpt
-      cX cX cR caddc co cicc co cc ccncf co wcel ci cc wcel cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
-      cA wcel vx cX cX cR caddc co cicc co wral wa wa ax-icn a1i cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc
-      co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cX cR caddc co
-      cicc co cr cc cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
-      wral wa wa cX cr wcel cX cR caddc co cr wcel cX cX cR caddc co cicc co
-      cr wss cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
-      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel
+      rmexpathh.4 wph vt cv ci cY cmul co caddc co cA wcel vx cv ci cY cmul co
+      caddc co cA wcel vt vx cX cX cR caddc co cicc co rmexpathh.5 vt vx cv vt
+      cv ci cY cmul co caddc vx cv ci cY cmul co cA vt cv vx cv ci cY cmul co
+      caddc oveq1 rmws375 rmts195 jca jca cX cr wcel cY cr wcel cR crp wcel
       w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX
-      cR caddc co cicc co wral wa simpl simp1d cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
-      cX cX cR caddc co cicc co wral wa wa cX cR cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
-      cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel
-      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
-      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa simpl
-      simp1d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
-      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      wa cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv
-      ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa
-      cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a
-      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa simpl simp3d rpred readdcld cX cX cR caddc co
-      iccssre syl2anc ax-resscn sstrdi cX cr wcel cY cr wcel cR crp wcel w3a
-      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa wa cc ssidd vt ci cX cX cR caddc co cicc co cc
-      cncfmptc syl3anc cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
-      wral wa wa cY cc wcel cX cX cR caddc co cicc co cc wss cc cc wss vt cX
-      cX cR caddc co cicc co cY cmpt cX cX cR caddc co cicc co cc ccncf co
-      wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv
-      ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa
-      cY cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci
-      cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX
-      cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF
-      cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa simpl simp2d recnd cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
-      cX cX cR caddc co cicc co wral wa wa cX cX cR caddc co cicc co cr cc cX
-      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
-      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cr
-      wcel cX cR caddc co cr wcel cX cX cR caddc co cicc co cr wss cX cr wcel
-      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co
-      caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cr wcel cY
-      cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
-      co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc
-      co wral wa simpl simp1d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      cR caddc co cicc co wral wa wa vt cX cX cR caddc co cicc co vt cv ci cY
+      cmul co caddc co cA cc cF cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
       ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
-      cicc co wral wa wa cX cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      cicc co wral wa wa vt cX cX cR caddc co cicc co cc cX cX cR caddc co
+      cicc co cA vt cv ci cY cmul co caddc co vt cX cX cR caddc co cicc co vt
+      cv ci cY cmul co caddc co cmpt vt cX cX cR caddc co cicc co vt cv ci cY
+      cmul co caddc co cmpt eqid cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc
+      co cicc co wral wa wa vt vt cv ci cY cmul co cX cX cR caddc co cicc co
+      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
+      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cX
+      cR caddc co cicc co cc wss cc cc wss vt cX cX cR caddc co cicc co vt cv
+      cmpt cX cX cR caddc co cicc co cc ccncf co wcel cX cr wcel cY cr wcel cR
+      crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
+      vx cX cX cR caddc co cicc co wral wa wa cX cX cR caddc co cicc co cr cc
+      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
+      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cX
+      cR caddc co cicc co cr wss cX cR cX cr wcel cY cr wcel cR crp wcel w3a
+      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
+      caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel
+      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co
+      caddc co cA wcel vx cX cX cR caddc co cicc co wral wa simpl simp1d cX cr
+      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul
+      co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cR cX cr
+      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul
+      co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cr wcel
+      cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
+      cicc co wral wa simpl simp3d rpred cX cX cR caddc co iccssre rmcs348
+      ax-resscn sstrdi cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
+      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
+      wral wa wa cc ssidd vt cX cX cR caddc co cicc co cc cncfmptid syl2anc cX
+      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
+      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa vt ci
+      cY cX cX cR caddc co cicc co cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc
+      co cicc co wral wa wa ci cc wcel cX cX cR caddc co cicc co cc wss cc cc
+      wss vt cX cX cR caddc co cicc co ci cmpt cX cX cR caddc co cicc co cc
+      ccncf co wcel ci cc wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
+      cicc co wral wa wa ax-icn a1i cX cr wcel cY cr wcel cR crp wcel w3a cF
+      cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
+      caddc co cicc co wral wa wa cX cX cR caddc co cicc co cr cc cX cr wcel
+      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co
+      caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cX cR caddc
+      co cicc co cr wss cX cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
       ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
       cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr
       wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
@@ -144,34 +111,62 @@ ${
       cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR
       crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
       cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      simpl simp3d rpred readdcld cX cX cR caddc co iccssre syl2anc ax-resscn
-      sstrdi cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
-      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      wa cc ssidd vt cY cX cX cR caddc co cicc co cc cncfmptc syl3anc mulcncf
-      addcncf cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
-      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      wa cX cX cR caddc co cicc co ssidd cX cr wcel cY cr wcel cR crp wcel w3a
-      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa wa cF cA cc ccncf co wcel cA cc wss cX cr wcel
-      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co
-      caddc co cA wcel vx cX cX cR caddc co cicc co wral simprl cA cc cF
-      cncfrss syl cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel
-      vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral
-      wa wa vt cv ci cY cmul co caddc co cA wcel vt cX cX cR caddc co cicc co
+      simpl simp3d rpred cX cX cR caddc co iccssre rmcs348 ax-resscn sstrdi cX
+      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
+      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cc
+      ssidd vt ci cX cX cR caddc co cicc co cc cncfmptc syl3anc cX cr wcel cY
+      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc
+      co cA wcel vx cX cX cR caddc co cicc co wral wa wa cY cc wcel cX cX cR
+      caddc co cicc co cc wss cc cc wss vt cX cX cR caddc co cicc co cY cmpt
+      cX cX cR caddc co cicc co cc ccncf co wcel cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
+      cX cX cR caddc co cicc co wral wa wa cY cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
+      cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel
       cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY
-      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa vx cv
-      ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral vt cv
-      ci cY cmul co caddc co cA wcel vt cX cX cR caddc co cicc co wral cX cr
-      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul
-      co caddc co cA wcel vx cX cX cR caddc co cicc co wral simprr vt cv ci cY
-      cmul co caddc co cA wcel vx cv ci cY cmul co caddc co cA wcel vt vx cX
-      cX cR caddc co cicc co vt cv vx cv wceq vt cv ci cY cmul co caddc co vx
-      cv ci cY cmul co caddc co wceq vt cv ci cY cmul co caddc co cA wcel vx
-      cv ci cY cmul co caddc co cA wcel wb vt cv vx cv ci cY cmul co caddc
-      oveq1 vt cv ci cY cmul co caddc co vx cv ci cY cmul co caddc co cA eleq1
-      syl cbvralv sylibr r19.21bi cncfmptssg cX cr wcel cY cr wcel cR crp wcel
+      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa simpl
+      simp2d recnd cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
+      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
+      wral wa wa cX cX cR caddc co cicc co cr cc cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
+      cX cX cR caddc co cicc co wral wa wa cX cX cR caddc co cicc co cr wss cX
+      cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci
+      cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX
+      cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF
+      cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
+      caddc co cicc co wral wa simpl simp1d cX cr wcel cY cr wcel cR crp wcel
       w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX
-      cR caddc co cicc co wral simprl cncfcompt syl $.
+      cR caddc co cicc co wral wa wa cR cX cr wcel cY cr wcel cR crp wcel w3a
+      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
+      caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel
+      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co
+      caddc co cA wcel vx cX cX cR caddc co cicc co wral wa simpl simp3d rpred
+      cX cX cR caddc co iccssre rmcs348 ax-resscn sstrdi cX cr wcel cY cr wcel
+      cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA
+      wcel vx cX cX cR caddc co cicc co wral wa wa cc ssidd vt cY cX cX cR
+      caddc co cicc co cc cncfmptc syl3anc mulcncf addcncf cX cr wcel cY cr
+      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
+      cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cX cR caddc co cicc
+      co ssidd cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
+      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
+      wa cF cA cc ccncf co wcel cA cc wss cX cr wcel cY cr wcel cR crp wcel
+      w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX
+      cR caddc co cicc co wral simprl cA cc cF cncfrss syl cX cr wcel cY cr
+      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
+      cA wcel vx cX cX cR caddc co cicc co wral wa wa vt cv ci cY cmul co
+      caddc co cA wcel vt cX cX cR caddc co cicc co cX cr wcel cY cr wcel cR
+      crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
+      vx cX cX cR caddc co cicc co wral wa wa vx cv ci cY cmul co caddc co cA
+      wcel vx cX cX cR caddc co cicc co wral vt cv ci cY cmul co caddc co cA
+      wcel vt cX cX cR caddc co cicc co wral cX cr wcel cY cr wcel cR crp wcel
+      w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX
+      cR caddc co cicc co wral simprr vt cv ci cY cmul co caddc co cA wcel vx
+      cv ci cY cmul co caddc co cA wcel vt vx cX cX cR caddc co cicc co vt vx
+      cv vt cv ci cY cmul co caddc vx cv ci cY cmul co cA vt cv vx cv ci cY
+      cmul co caddc oveq1 rmws375 cbvralv sylibr r19.21bi cncfmptssg cX cr
+      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul
+      co caddc co cA wcel vx cX cX cR caddc co cicc co wral simprl cncfcompt
+      syl $.
   $( A continuous function is integrable along the parametrized closed
     segment. $)
   rmexpathh $p |- ( ph -> ( t e. ( X [,] ( X + R ) ) |-> ( F ` ( t + ( _i x. Y
@@ -179,10 +174,10 @@ ${
     wph cX cr wcel cX cR caddc co cr wcel vt cX cX cR caddc co cicc co vt cv
       ci cY cmul co caddc co cF cfv cmpt cX cX cR caddc co cicc co cc ccncf co
       wcel vt cX cX cR caddc co cicc co vt cv ci cY cmul co caddc co cF cfv
-      cmpt cibl wcel rmexpathh.1 wph cX cR rmexpathh.1 wph cR rmexpathh.3
-      rpred readdcld wph vt cA cR cF cX cY rmexpathh.1 rmexpathh.2 rmexpathh.3
-      rmexpathh.4 rmexpathh.5 rmexpathch cX cX cR caddc co vt cX cX cR caddc
-      co cicc co vt cv ci cY cmul co caddc co cF cfv cmpt cniccibl syl3anc $.
+      cmpt cibl wcel rmexpathh.1 wph cX cR rmexpathh.1 rmexpathh.3 rmut039 wph
+      vt cA cR cF cX cY rmexpathh.1 rmexpathh.2 rmexpathh.3 rmexpathh.4
+      rmexpathh.5 rmexpathch cX cX cR caddc co vt cX cX cR caddc co cicc co vt
+      cv ci cY cmul co caddc co cF cfv cmpt cniccibl syl3anc $.
   $( The segment integral is a complex number. $)
   rmexpathih $p |- ( ph -> S. ( X [,] ( X + R ) ) ( F ` ( t + ( _i x. Y ) ) )
     _d t e. CC ) $=
@@ -194,49 +189,42 @@ ${
       wph cX cr wcel cY cr wcel cR crp wcel rmexpathh.1 rmexpathh.2
       rmexpathh.3 3jca wph cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
       cA wcel vx cX cX cR caddc co cicc co wral rmexpathh.4 wph vt cv ci cY
-      cmul co caddc co cA wcel vt cX cX cR caddc co cicc co wral vx cv ci cY
-      cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral rmexpathh.5
-      vt cv ci cY cmul co caddc co cA wcel vx cv ci cY cmul co caddc co cA
-      wcel vt vx cX cX cR caddc co cicc co vt cv vx cv wceq vt cv ci cY cmul
-      co caddc co vx cv ci cY cmul co caddc co wceq vt cv ci cY cmul co caddc
-      co cA wcel vx cv ci cY cmul co caddc co cA wcel wb vt cv vx cv ci cY
-      cmul co caddc oveq1 vt cv ci cY cmul co caddc co vx cv ci cY cmul co
-      caddc co cA eleq1 syl cbvralv sylib jca jca cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx
-      cX cX cR caddc co cicc co wral wa wa vt cX cX cR caddc co cicc co vt cv
-      ci cY cmul co caddc co cF cfv cvv cX cr wcel cY cr wcel cR crp wcel w3a
-      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa wa vt cv cX cX cR caddc co cicc co wcel wa vt
-      cv ci cY cmul co caddc co cF fvexd cX cr wcel cY cr wcel cR crp wcel w3a
-      cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR
-      caddc co cicc co wral wa wa vt cA cR cF cX cY cX cr wcel cY cr wcel cR
-      crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
-      vx cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp
-      wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv
-      ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      simpl simp1d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
+      cmul co caddc co cA wcel vx cv ci cY cmul co caddc co cA wcel vt vx cX
+      cX cR caddc co cicc co rmexpathh.5 vt vx cv vt cv ci cY cmul co caddc vx
+      cv ci cY cmul co cA vt cv vx cv ci cY cmul co caddc oveq1 rmws375
+      rmts195 jca jca cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
+      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
+      wral wa wa vt cX cX cR caddc co cicc co vt cv ci cY cmul co caddc co cF
+      cfv cvv cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
+      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
+      wa vt cv cX cX cR caddc co cicc co wcel wa vt cv ci cY cmul co caddc co
+      cF fvexd cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
+      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
+      wa vt cA cR cF cX cY cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co
+      cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr
+      wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co
+      cA wcel vx cX cX cR caddc co cicc co wral wa simpl simp1d cX cr wcel cY
+      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc
+      co cA wcel vx cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel
+      cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel
+      vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral
+      wa simpl simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
       wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
       wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR
       crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
-      vx cX cX cR caddc co cicc co wral wa simpl simp2d cX cr wcel cY cr wcel
+      vx cX cX cR caddc co cicc co wral wa simpl simp3d cX cr wcel cY cr wcel
       cR crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA
-      wcel vx cX cX cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR
-      crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx
-      cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral wa
-      simpl simp3d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
-      wral simprl cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel
-      vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral
-      wa wa vx cv ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co
-      wral vt cv ci cY cmul co caddc co cA wcel vt cX cX cR caddc co cicc co
-      wral cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel vx cv
-      ci cY cmul co caddc co cA wcel vx cX cX cR caddc co cicc co wral simprr
-      vt cv ci cY cmul co caddc co cA wcel vx cv ci cY cmul co caddc co cA
-      wcel vt vx cX cX cR caddc co cicc co vt cv vx cv wceq vt cv ci cY cmul
-      co caddc co vx cv ci cY cmul co caddc co wceq vt cv ci cY cmul co caddc
-      co cA wcel vx cv ci cY cmul co caddc co cA wcel wb vt cv vx cv ci cY
-      cmul co caddc oveq1 vt cv ci cY cmul co caddc co vx cv ci cY cmul co
-      caddc co cA eleq1 syl cbvralv sylibr rmexpathh itgcl syl $.
+      wcel vx cX cX cR caddc co cicc co wral simprl cX cr wcel cY cr wcel cR
+      crp wcel w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel
+      vx cX cX cR caddc co cicc co wral wa wa vx cv ci cY cmul co caddc co cA
+      wcel vx cX cX cR caddc co cicc co wral vt cv ci cY cmul co caddc co cA
+      wcel vt cX cX cR caddc co cicc co wral cX cr wcel cY cr wcel cR crp wcel
+      w3a cF cA cc ccncf co wcel vx cv ci cY cmul co caddc co cA wcel vx cX cX
+      cR caddc co cicc co wral simprr vt cv ci cY cmul co caddc co cA wcel vx
+      cv ci cY cmul co caddc co cA wcel vt vx cX cX cR caddc co cicc co vt vx
+      cv vt cv ci cY cmul co caddc vx cv ci cY cmul co cA vt cv vx cv ci cY
+      cmul co caddc oveq1 rmws375 cbvralv sylibr rmexpathh itgcl syl $.
 $}
 
 ${
@@ -269,152 +257,124 @@ ${
       cY cY cR caddc co cicc co wral wa wph cX cr wcel cY cr wcel cR crp wcel
       rmexpathv.1 rmexpathv.2 rmexpathv.3 3jca wph cF cA cc ccncf co wcel cX
       ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral
-      rmexpathv.4 wph cX ci vt cv cmul co caddc co cA wcel vt cY cY cR caddc
-      co cicc co wral cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
-      co cicc co wral rmexpathv.5 cX ci vt cv cmul co caddc co cA wcel cX ci
-      vx cv cmul co caddc co cA wcel vt vx cY cY cR caddc co cicc co vt cv vx
-      cv wceq cX ci vt cv cmul co caddc co cX ci vx cv cmul co caddc co wceq
-      cX ci vt cv cmul co caddc co cA wcel cX ci vx cv cmul co caddc co cA
-      wcel wb vt cv vx cv wceq ci vt cv cmul co ci vx cv cmul co cX caddc vt
-      cv vx cv ci cmul oveq2 oveq2d cX ci vt cv cmul co caddc co cX ci vx cv
-      cmul co caddc co cA eleq1 syl cbvralv sylib jca jca cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
-      cA wcel vx cY cY cR caddc co cicc co wral wa wa vt cY cY cR caddc co
-      cicc co cX ci vt cv cmul co caddc co cA cc cF cX cr wcel cY cr wcel cR
-      crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel
-      vx cY cY cR caddc co cicc co wral wa wa vt cY cY cR caddc co cicc co cc
-      cY cY cR caddc co cicc co cA cX ci vt cv cmul co caddc co vt cY cY cR
-      caddc co cicc co cX ci vt cv cmul co caddc co cmpt vt cY cY cR caddc co
-      cicc co cX ci vt cv cmul co caddc co cmpt eqid cX cr wcel cY cr wcel cR
-      crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel
-      vx cY cY cR caddc co cicc co wral wa wa vt cX ci vt cv cmul co cY cY cR
-      caddc co cicc co cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co
-      wral wa wa cX cc wcel cY cY cR caddc co cicc co cc wss cc cc wss vt cY
-      cY cR caddc co cicc co cX cmpt cY cY cR caddc co cicc co cc ccncf co
-      wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci
-      vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa
-      cX cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx
-      cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX
-      cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF
-      cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
-      caddc co cicc co wral wa simpl simp1d recnd cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
-      cY cY cR caddc co cicc co wral wa wa cY cY cR caddc co cicc co cr cc cX
-      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cY cr
-      wcel cY cR caddc co cr wcel cY cY cR caddc co cicc co cr wss cX cr wcel
-      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co
-      caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr wcel cY
-      cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
+      rmexpathv.4 wph cX ci vt cv cmul co caddc co cA wcel cX ci vx cv cmul co
+      caddc co cA wcel vt vx cY cY cR caddc co cicc co rmexpathv.5 vt vx cv cX
+      ci vt cv cmul co caddc cX ci vx cv cmul co cA vt cv vx cv wceq ci vt cv
+      cmul co ci vx cv cmul co cX caddc vt cv vx cv ci cmul oveq2 oveq2d
+      rmws375 rmts195 jca jca cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa wa vt cY cY cR caddc co cicc co cX ci vt cv cmul co
+      caddc co cA cc cF cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
       co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc
-      co wral wa simpl simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
-      cicc co wral wa wa cY cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
-      cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
-      cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp2d cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc
-      co cA wcel vx cY cY cR caddc co cicc co wral wa wa cR cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
-      cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR
-      crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      simpl simp3d rpred readdcld cY cY cR caddc co iccssre syl2anc ax-resscn
-      sstrdi cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      wa cc ssidd vt cX cY cY cR caddc co cicc co cc cncfmptc syl3anc cX cr
-      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul
-      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa vt ci vt cv
-      cY cY cR caddc co cicc co cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
-      cicc co wral wa wa ci cc wcel cY cY cR caddc co cicc co cc wss cc cc wss
-      vt cY cY cR caddc co cicc co ci cmpt cY cY cR caddc co cicc co cc ccncf
-      co wcel ci cc wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
+      co wral wa wa vt cY cY cR caddc co cicc co cc cY cY cR caddc co cicc co
+      cA cX ci vt cv cmul co caddc co vt cY cY cR caddc co cicc co cX ci vt cv
+      cmul co caddc co cmpt vt cY cY cR caddc co cicc co cX ci vt cv cmul co
+      caddc co cmpt eqid cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
       co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc
-      co wral wa wa ax-icn a1i cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
-      cicc co wral wa wa cY cY cR caddc co cicc co cr cc cX cr wcel cY cr wcel
-      cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA
-      wcel vx cY cY cR caddc co cicc co wral wa wa cY cr wcel cY cR caddc co
-      cr wcel cY cY cR caddc co cicc co cr wss cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
-      cY cY cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel
-      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa simpl
-      simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      wa cY cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel
-      w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY
-      cR caddc co cicc co wral wa simpl simp2d cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
-      cY cY cR caddc co cicc co wral wa wa cR cX cr wcel cY cr wcel cR crp
-      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
-      cY cY cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel
-      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa simpl
-      simp3d rpred readdcld cY cY cR caddc co iccssre syl2anc ax-resscn sstrdi
-      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cc
-      ssidd vt ci cY cY cR caddc co cicc co cc cncfmptc syl3anc cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc
-      co cA wcel vx cY cY cR caddc co cicc co wral wa wa cY cY cR caddc co
-      cicc co cc wss cc cc wss vt cY cY cR caddc co cicc co vt cv cmpt cY cY
-      cR caddc co cicc co cc ccncf co wcel cX cr wcel cY cr wcel cR crp wcel
-      w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY
-      cR caddc co cicc co wral wa wa cY cY cR caddc co cicc co cr cc cX cr
+      co wral wa wa vt cX ci vt cv cmul co cY cY cR caddc co cicc co cX cr
       wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul
-      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cY cr wcel
-      cY cR caddc co cr wcel cY cY cR caddc co cicc co cr wss cX cr wcel cY cr
-      wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
-      cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR
-      crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      simpl simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co
-      wral wa wa cY cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co
-      wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co
-      wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR
-      crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel
-      vx cY cY cR caddc co cicc co wral wa simpl simp2d cX cr wcel cY cr wcel
+      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cc wcel
+      cY cY cR caddc co cicc co cc wss cc cc wss vt cY cY cR caddc co cicc co
+      cX cmpt cY cY cR caddc co cicc co cc ccncf co wcel cX cr wcel cY cr wcel
       cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA
-      wcel vx cY cY cR caddc co cicc co wral wa wa cR cX cr wcel cY cr wcel cR
+      wcel vx cY cY cR caddc co cicc co wral wa wa cX cX cr wcel cY cr wcel cR
       crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel
       vx cY cY cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp
       wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci
       vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      simpl simp3d rpred readdcld cY cY cR caddc co iccssre syl2anc ax-resscn
-      sstrdi cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      wa cc ssidd vt cY cY cR caddc co cicc co cc cncfmptid syl2anc mulcncf
-      addcncf cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX
-      ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa
-      wa cY cY cR caddc co cicc co ssidd cX cr wcel cY cr wcel cR crp wcel w3a
+      simpl simp1d recnd cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
+      co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc
+      co wral wa wa cY cY cR caddc co cicc co cr cc cX cr wcel cY cr wcel cR
+      crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel
+      vx cY cY cR caddc co cicc co wral wa wa cY cY cR caddc co cicc co cr wss
+      cY cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci
+      vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa
+      cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a
       cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
-      caddc co cicc co wral wa wa cF cA cc ccncf co wcel cA cc wss cX cr wcel
+      caddc co cicc co wral wa simpl simp2d cX cr wcel cY cr wcel cR crp wcel
+      w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY
+      cR caddc co cicc co wral wa wa cR cX cr wcel cY cr wcel cR crp wcel w3a
+      cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
+      caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel
       cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co
-      caddc co cA wcel vx cY cY cR caddc co cicc co wral simprl cA cc cF
-      cncfrss syl cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel
-      cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral
-      wa wa cX ci vt cv cmul co caddc co cA wcel vt cY cY cR caddc co cicc co
-      cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX ci
-      vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral cX ci
-      vt cv cmul co caddc co cA wcel vt cY cY cR caddc co cicc co wral cX cr
+      caddc co cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp3d rpred
+      cY cY cR caddc co iccssre rmcs348 ax-resscn sstrdi cX cr wcel cY cr wcel
+      cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA
+      wcel vx cY cY cR caddc co cicc co wral wa wa cc ssidd vt cX cY cY cR
+      caddc co cicc co cc cncfmptc syl3anc cX cr wcel cY cr wcel cR crp wcel
+      w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY
+      cR caddc co cicc co wral wa wa vt ci vt cv cY cY cR caddc co cicc co cX
+      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
+      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa ci cc
+      wcel cY cY cR caddc co cicc co cc wss cc cc wss vt cY cY cR caddc co
+      cicc co ci cmpt cY cY cR caddc co cicc co cc ccncf co wcel ci cc wcel cX
+      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
+      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa ax-icn
+      a1i cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci
+      vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa
+      cY cY cR caddc co cicc co cr cc cX cr wcel cY cr wcel cR crp wcel w3a cF
+      cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
+      caddc co cicc co wral wa wa cY cY cR caddc co cicc co cr wss cY cR cX cr
       wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul
-      co caddc co cA wcel vx cY cY cR caddc co cicc co wral simprr cX ci vt cv
-      cmul co caddc co cA wcel cX ci vx cv cmul co caddc co cA wcel vt vx cY
-      cY cR caddc co cicc co vt cv vx cv wceq cX ci vt cv cmul co caddc co cX
-      ci vx cv cmul co caddc co wceq cX ci vt cv cmul co caddc co cA wcel cX
-      ci vx cv cmul co caddc co cA wcel wb vt cv vx cv wceq ci vt cv cmul co
-      ci vx cv cmul co cX caddc vt cv vx cv ci cmul oveq2 oveq2d cX ci vt cv
-      cmul co caddc co cX ci vx cv cmul co caddc co cA eleq1 syl cbvralv
-      sylibr r19.21bi cncfmptssg cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr wcel
+      cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa simpl simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF cA
       cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
-      co cicc co wral simprl cncfcompt syl $.
+      co cicc co wral wa wa cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr
+      wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
+      cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp3d rpred cY cY cR
+      caddc co iccssre rmcs348 ax-resscn sstrdi cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
+      cY cY cR caddc co cicc co wral wa wa cc ssidd vt ci cY cY cR caddc co
+      cicc co cc cncfmptc syl3anc cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
+      co cicc co wral wa wa cY cY cR caddc co cicc co cc wss cc cc wss vt cY
+      cY cR caddc co cicc co vt cv cmpt cY cY cR caddc co cicc co cc ccncf co
+      wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci
+      vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa
+      cY cY cR caddc co cicc co cr cc cX cr wcel cY cr wcel cR crp wcel w3a cF
+      cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
+      caddc co cicc co wral wa wa cY cY cR caddc co cicc co cr wss cY cR cX cr
+      wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul
+      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr wcel
+      cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa simpl simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
+      co cicc co wral wa wa cR cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel cY cr
+      wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
+      cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp3d rpred cY cY cR
+      caddc co iccssre rmcs348 ax-resscn sstrdi cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
+      cY cY cR caddc co cicc co wral wa wa cc ssidd vt cY cY cR caddc co cicc
+      co cc cncfmptid syl2anc mulcncf addcncf cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
+      cY cY cR caddc co cicc co wral wa wa cY cY cR caddc co cicc co ssidd cX
+      cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
+      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cF cA
+      cc ccncf co wcel cA cc wss cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
+      co cicc co wral simprl cA cc cF cncfrss syl cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
+      cY cY cR caddc co cicc co wral wa wa cX ci vt cv cmul co caddc co cA
+      wcel vt cY cY cR caddc co cicc co cX cr wcel cY cr wcel cR crp wcel w3a
+      cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
+      caddc co cicc co wral wa wa cX ci vx cv cmul co caddc co cA wcel vx cY
+      cY cR caddc co cicc co wral cX ci vt cv cmul co caddc co cA wcel vt cY
+      cY cR caddc co cicc co wral cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
+      co cicc co wral simprr cX ci vt cv cmul co caddc co cA wcel cX ci vx cv
+      cmul co caddc co cA wcel vt vx cY cY cR caddc co cicc co vt vx cv cX ci
+      vt cv cmul co caddc cX ci vx cv cmul co cA vt cv vx cv wceq ci vt cv
+      cmul co ci vx cv cmul co cX caddc vt cv vx cv ci cmul oveq2 oveq2d
+      rmws375 cbvralv sylibr r19.21bi cncfmptssg cX cr wcel cY cr wcel cR crp
+      wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx
+      cY cY cR caddc co cicc co wral simprl cncfcompt syl $.
   $( A continuous function is integrable along the parametrized closed
     segment. $)
   rmexpathv $p |- ( ph -> ( t e. ( Y [,] ( Y + R ) ) |-> ( F ` ( X + ( _i x. t
@@ -422,10 +382,10 @@ ${
     wph cY cr wcel cY cR caddc co cr wcel vt cY cY cR caddc co cicc co cX ci
       vt cv cmul co caddc co cF cfv cmpt cY cY cR caddc co cicc co cc ccncf co
       wcel vt cY cY cR caddc co cicc co cX ci vt cv cmul co caddc co cF cfv
-      cmpt cibl wcel rmexpathv.2 wph cY cR rmexpathv.2 wph cR rmexpathv.3
-      rpred readdcld wph vt cA cR cF cX cY rmexpathv.1 rmexpathv.2 rmexpathv.3
-      rmexpathv.4 rmexpathv.5 rmexpathcv cY cY cR caddc co vt cY cY cR caddc
-      co cicc co cX ci vt cv cmul co caddc co cF cfv cmpt cniccibl syl3anc $.
+      cmpt cibl wcel rmexpathv.2 wph cY cR rmexpathv.2 rmexpathv.3 rmut039 wph
+      vt cA cR cF cX cY rmexpathv.1 rmexpathv.2 rmexpathv.3 rmexpathv.4
+      rmexpathv.5 rmexpathcv cY cY cR caddc co vt cY cY cR caddc co cicc co cX
+      ci vt cv cmul co caddc co cF cfv cmpt cniccibl syl3anc $.
   $( The segment integral is a complex number. $)
   rmexpathiv $p |- ( ph -> S. ( Y [,] ( Y + R ) ) ( F ` ( X + ( _i x. t ) ) )
     _d t e. CC ) $=
@@ -437,49 +397,42 @@ ${
       wph cX cr wcel cY cr wcel cR crp wcel rmexpathv.1 rmexpathv.2
       rmexpathv.3 3jca wph cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co
       cA wcel vx cY cY cR caddc co cicc co wral rmexpathv.4 wph cX ci vt cv
-      cmul co caddc co cA wcel vt cY cY cR caddc co cicc co wral cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral rmexpathv.5
-      cX ci vt cv cmul co caddc co cA wcel cX ci vx cv cmul co caddc co cA
-      wcel vt vx cY cY cR caddc co cicc co vt cv vx cv wceq cX ci vt cv cmul
-      co caddc co cX ci vx cv cmul co caddc co wceq cX ci vt cv cmul co caddc
-      co cA wcel cX ci vx cv cmul co caddc co cA wcel wb vt cv vx cv wceq ci
-      vt cv cmul co ci vx cv cmul co cX caddc vt cv vx cv ci cmul oveq2 oveq2d
-      cX ci vt cv cmul co caddc co cX ci vx cv cmul co caddc co cA eleq1 syl
-      cbvralv sylib jca jca cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
-      cicc co wral wa wa vt cY cY cR caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv cvv cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf
-      co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co cicc
-      co wral wa wa vt cv cY cY cR caddc co cicc co wcel wa cX ci vt cv cmul
-      co caddc co cF fvexd cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
-      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
-      cicc co wral wa wa vt cA cR cF cX cY cX cr wcel cY cr wcel cR crp wcel
-      w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY
-      cR caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr
+      cmul co caddc co cA wcel cX ci vx cv cmul co caddc co cA wcel vt vx cY
+      cY cR caddc co cicc co rmexpathv.5 vt vx cv cX ci vt cv cmul co caddc cX
+      ci vx cv cmul co cA vt cv vx cv wceq ci vt cv cmul co ci vx cv cmul co
+      cX caddc vt cv vx cv ci cmul oveq2 oveq2d rmws375 rmts195 jca jca cX cr
       wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul
-      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp1d cX
+      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa vt cY cY cR
+      caddc co cicc co cX ci vt cv cmul co caddc co cF cfv cvv cX cr wcel cY
+      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc
+      co cA wcel vx cY cY cR caddc co cicc co wral wa wa vt cv cY cY cR caddc
+      co cicc co wcel wa cX ci vt cv cmul co caddc co cF fvexd cX cr wcel cY
+      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc
+      co cA wcel vx cY cY cR caddc co cicc co wral wa wa vt cA cR cF cX cY cX
       cr wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv
       cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr
       wcel cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA
       cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
-      co cicc co wral wa simpl simp2d cX cr wcel cY cr wcel cR crp wcel w3a cF
+      co cicc co wral wa simpl simp1d cX cr wcel cY cr wcel cR crp wcel w3a cF
       cA cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
       caddc co cicc co wral wa wa cX cr wcel cY cr wcel cR crp wcel cX cr wcel
       cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co
-      caddc co cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp3d cX cr
+      caddc co cA wcel vx cY cY cR caddc co cicc co wral wa simpl simp2d cX cr
       wcel cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul
-      co caddc co cA wcel vx cY cY cR caddc co cicc co wral simprl cX cr wcel
-      cY cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co
-      caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX ci vx cv
-      cmul co caddc co cA wcel vx cY cY cR caddc co cicc co wral cX ci vt cv
-      cmul co caddc co cA wcel vt cY cY cR caddc co cicc co wral cX cr wcel cY
-      cr wcel cR crp wcel w3a cF cA cc ccncf co wcel cX ci vx cv cmul co caddc
-      co cA wcel vx cY cY cR caddc co cicc co wral simprr cX ci vt cv cmul co
-      caddc co cA wcel cX ci vx cv cmul co caddc co cA wcel vt vx cY cY cR
-      caddc co cicc co vt cv vx cv wceq cX ci vt cv cmul co caddc co cX ci vx
-      cv cmul co caddc co wceq cX ci vt cv cmul co caddc co cA wcel cX ci vx
-      cv cmul co caddc co cA wcel wb vt cv vx cv wceq ci vt cv cmul co ci vx
-      cv cmul co cX caddc vt cv vx cv ci cmul oveq2 oveq2d cX ci vt cv cmul co
-      caddc co cX ci vx cv cmul co caddc co cA eleq1 syl cbvralv sylibr
-      rmexpathv itgcl syl $.
+      co caddc co cA wcel vx cY cY cR caddc co cicc co wral wa wa cX cr wcel
+      cY cr wcel cR crp wcel cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa simpl simp3d cX cr wcel cY cr wcel cR crp wcel w3a cF cA
+      cc ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc
+      co cicc co wral simprl cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral wa wa cX ci vx cv cmul co caddc co cA wcel vx cY cY cR
+      caddc co cicc co wral cX ci vt cv cmul co caddc co cA wcel vt cY cY cR
+      caddc co cicc co wral cX cr wcel cY cr wcel cR crp wcel w3a cF cA cc
+      ccncf co wcel cX ci vx cv cmul co caddc co cA wcel vx cY cY cR caddc co
+      cicc co wral simprr cX ci vt cv cmul co caddc co cA wcel cX ci vx cv
+      cmul co caddc co cA wcel vt vx cY cY cR caddc co cicc co vt vx cv cX ci
+      vt cv cmul co caddc cX ci vx cv cmul co cA vt cv vx cv wceq ci vt cv
+      cmul co ci vx cv cmul co cX caddc vt cv vx cv ci cmul oveq2 oveq2d
+      rmws375 cbvralv sylibr rmexpathv itgcl syl $.
 $}

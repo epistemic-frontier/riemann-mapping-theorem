@@ -90,27 +90,17 @@ ${
   rmblmhol $p |- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D ( y e.
     ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( C x. ( ( T - y ) / ( 1 - ( T x. y )
     ) ) ) ) ) ) $=
-    wph cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cc
-      vy cc0 c1 cabs cmin ccom cbl cfv co cC cT vy cv cmin co c1 cT vy cv cmul
-      co cmin co cdiv co cmul co cmpt cdv co cdm cc0 c1 cabs cmin ccom cbl cfv
-      co ssid wph cc vy cc0 c1 cabs cmin ccom cbl cfv co cC cT vy cv cmin co
-      c1 cT vy cv cmul co cmin co cdiv co cmul co cmpt cdv co cdm vy cc0 c1
-      cabs cmin ccom cbl cfv co cC cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv
+    wph vy cc0 c1 cabs cmin ccom cbl cfv co cC cT vy cv cmin co c1 cT vy cv
+      cmul co cmin co cdiv cmul cC cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv
       cmul co cmul co cmin co cmul co cc0 cT c1 c1 cmul co cmul co cmin co cT
       c1 vy cv cmul co cmin co cmul co cmin co c1 cT c1 vy cv cmul co cmul co
-      cmin co c2 cexp co cdiv co cmul co cmpt cdm cc0 c1 cabs cmin ccom cbl
-      cfv co wph cc vy cc0 c1 cabs cmin ccom cbl cfv co cC cT vy cv cmin co c1
-      cT vy cv cmul co cmin co cdiv co cmul co cmpt cdv co vy cc0 c1 cabs cmin
-      ccom cbl cfv co cC cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv cmul co cmul
+      cmin co c2 cexp co cdiv co cc wph vy cT vy cv cmin co c1 cT vy cv cmul
+      co cmin co cdiv co cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv cmul co cmul
       co cmin co cmul co cc0 cT c1 c1 cmul co cmul co cmin co cT c1 vy cv cmul
       co cmin co cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co c2
-      cexp co cdiv co cmul co cmpt wph vy cT vy cv cmin co c1 cT vy cv cmul co
-      cmin co cdiv co cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv cmul co cmul co
-      cmin co cmul co cc0 cT c1 c1 cmul co cmul co cmin co cT c1 vy cv cmul co
-      cmin co cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co c2 cexp
-      co cdiv co cC cc cc cc0 c1 cabs cmin ccom cbl cfv co cc cr cc cpr wcel
-      wph cnelprrecn a1i wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT
-      vy cv wph cT cr wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      cexp co cdiv co cC cc cc cc0 c1 cabs cmin ccom cbl cfv co cc cr cc cpr
+      wcel wph cnelprrecn a1i wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wa cT vy cv wph cT cr wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
       rmblmg.1 adantr wph cc0 cT cle wbr vy cv cc0 c1 cabs cmin ccom cbl cfv
       co wcel rmblmg.2 adantr wph cT c1 clt wbr vy cv cc0 c1 cabs cmin ccom
       cbl cfv co wcel rmblmg.3 adantr wph vy cv cc0 c1 cabs cmin ccom cbl cfv
@@ -122,61 +112,48 @@ ${
       wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs
       cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv
       rmdkbel simprbi syl rmmbcl wph vy c1 cT cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph rmdkbop a1i
-      rmblmg.1 wph 1cnd wph vy c1 cT rmblmg.1 rmblmg.2 rmblmg.3 wph 1cnd c1
-      cabs cfv c1 wceq wph abs1 a1i rmblfnnz rmblqdcl wph cc vy cc0 c1 cabs
+      wph rmts206 rmblmg.1 wph 1cnd wph vy c1 cT rmblmg.1 rmblmg.2 rmblmg.3
+      wph 1cnd c1 cabs cfv c1 wceq wph abs1 a1i rmblfnnz rmblqdcl wph cc vy
+      cc0 c1 cabs cmin ccom cbl cfv co cT c1 vy cv cmul co cmin co c1 cT c1 vy
+      cv cmul co cmul co cmin co cdiv co cmpt cdv co cc vy cc0 c1 cabs cmin
+      ccom cbl cfv co cT vy cv cmin co c1 cT vy cv cmul co cmin co cdiv co
+      cmpt cdv co vy cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 c1 cmul co cmin
+      co c1 cT c1 vy cv cmul co cmul co cmin co cmul co cc0 cT c1 c1 cmul co
+      cmul co cmin co cT c1 vy cv cmul co cmin co cmul co cmin co c1 cT c1 vy
+      cv cmul co cmul co cmin co c2 cexp co cdiv co cmpt wph vy cc0 c1 cabs
       cmin ccom cbl cfv co cT c1 vy cv cmul co cmin co c1 cT c1 vy cv cmul co
-      cmul co cmin co cdiv co cmpt cdv co cc vy cc0 c1 cabs cmin ccom cbl cfv
-      co cT vy cv cmin co c1 cT vy cv cmul co cmin co cdiv co cmpt cdv co vy
-      cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 c1 cmul co cmin co c1 cT c1 vy
-      cv cmul co cmul co cmin co cmul co cc0 cT c1 c1 cmul co cmul co cmin co
-      cT c1 vy cv cmul co cmin co cmul co cmin co c1 cT c1 vy cv cmul co cmul
-      co cmin co c2 cexp co cdiv co cmpt wph vy cc0 c1 cabs cmin ccom cbl cfv
-      co cT c1 vy cv cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co
-      cdiv co cmpt vy cc0 c1 cabs cmin ccom cbl cfv co cT vy cv cmin co c1 cT
-      vy cv cmul co cmin co cdiv co cmpt cc cdv wph vy cc0 c1 cabs cmin ccom
-      cbl cfv co cT c1 vy cv cmul co cmin co c1 cT c1 vy cv cmul co cmul co
-      cmin co cdiv co cT vy cv cmin co c1 cT vy cv cmul co cmin co cdiv co wph
-      vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT c1 vy cv cmul co cmin
-      co cT vy cv cmin co c1 cT c1 vy cv cmul co cmul co cmin co c1 cT vy cv
-      cmul co cmin co cdiv wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa
-      c1 vy cv cmul co vy cv cT cmin wph vy cv cc0 c1 cabs cmin ccom cbl cfv
-      co wcel wa vy cv wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel wph vy cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv
-      co wcel vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simplbi
-      syl mullidd oveq2d wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT
-      c1 vy cv cmul co cmul co cT vy cv cmul co c1 cmin wph vy cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa c1 vy cv cmul co vy cv cT cmul wph vy cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv wph vy cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vy cv cc wcel wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1
-      clt wbr vy cv rmdkbel simplbi syl mullidd oveq2d oveq2d oveq12d
-      mpteq2dva oveq2d wph vy c1 cT cc0 c1 cabs cmin ccom cbl cfv co cc0 c1
-      cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph rmdkbop a1i rmblmg.1
-      wph 1cnd wph vy c1 cT rmblmg.1 rmblmg.2 rmblmg.3 wph 1cnd c1 cabs cfv c1
-      wceq wph abs1 a1i rmblfnnz rmblqdv eqtr3d rmblmg.4 dvmptcmul dmeqd wph
-      vy vy cc0 c1 cabs cmin ccom cbl cfv co cC cc0 c1 c1 cmul co cmin co c1
-      cT c1 vy cv cmul co cmul co cmin co cmul co cc0 cT c1 c1 cmul co cmul co
-      cmin co cT c1 vy cv cmul co cmin co cmul co cmin co c1 cT c1 vy cv cmul
-      co cmul co cmin co c2 cexp co cdiv co cmul co cmpt cc0 c1 cabs cmin ccom
-      cbl cfv co cC cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv cmul co cmul co
-      cmin co cmul co cc0 cT c1 c1 cmul co cmul co cmin co cT c1 vy cv cmul co
-      cmin co cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co c2 cexp
-      co cdiv co cmul co cc vy cc0 c1 cabs cmin ccom cbl cfv co cC cc0 c1 c1
-      cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co cmul co cc0 cT c1
-      c1 cmul co cmul co cmin co cT c1 vy cv cmul co cmin co cmul co cmin co
-      c1 cT c1 vy cv cmul co cmul co cmin co c2 cexp co cdiv co cmul co cmpt
-      eqid wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cC cc0 c1 c1
-      cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co cmul co cc0 cT c1
-      c1 cmul co cmul co cmin co cT c1 vy cv cmul co cmin co cmul co cmin co
-      c1 cT c1 vy cv cmul co cmul co cmin co c2 cexp co cdiv co wph cC cc wcel
-      vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblmg.4 adantr wph vy c1 cT
-      cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co ccnfld
-      ctopn cfv wcel wph rmdkbop a1i rmblmg.1 wph 1cnd wph vy c1 cT rmblmg.1
-      rmblmg.2 rmblmg.3 wph 1cnd c1 cabs cfv c1 wceq wph abs1 a1i rmblfnnz
-      rmblqdcl mulcld dmmptd eqtrd sseqtrrid $.
+      cmul co cmin co cdiv co cmpt vy cc0 c1 cabs cmin ccom cbl cfv co cT vy
+      cv cmin co c1 cT vy cv cmul co cmin co cdiv co cmpt cc cdv wph vy cc0 c1
+      cabs cmin ccom cbl cfv co cT c1 vy cv cmul co cmin co c1 cT c1 vy cv
+      cmul co cmul co cmin co cdiv co cT vy cv cmin co c1 cT vy cv cmul co
+      cmin co cdiv co wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT c1
+      vy cv cmul co cmin co cT vy cv cmin co c1 cT c1 vy cv cmul co cmul co
+      cmin cT vy cv cmul co cdiv wph vy cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel wa c1 vy cv cmul co vy cv cT cmin wph vy cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel wa vy cv wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel wph vy cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel
+      simplbi syl mullidd oveq2d wph vy cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel wa c1 vy cv cmul co vy cv cT cmul wph vy cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel wa vy cv wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel wph vy cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel
+      simplbi syl mullidd oveq2d rmut143 mpteq2dva oveq2d wph vy c1 cT cc0 c1
+      cabs cmin ccom cbl cfv co wph rmts206 rmblmg.1 wph 1cnd wph vy c1 cT
+      rmblmg.1 rmblmg.2 rmblmg.3 wph 1cnd c1 cabs cfv c1 wceq wph abs1 a1i
+      rmblfnnz rmblqdv eqtr3d rmblmg.4 dvmptcmul vy cc0 c1 cabs cmin ccom cbl
+      cfv co cC cc0 c1 c1 cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin
+      co cmul co cc0 cT c1 c1 cmul co cmul co cmin co cT c1 vy cv cmul co cmin
+      co cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co c2 cexp co
+      cdiv co cmul co cmpt eqid wph vy cc0 c1 cabs cmin ccom cbl cfv co cC cc0
+      c1 c1 cmul co cmin co c1 cT c1 vy cv cmul co cmul co cmin co cmul co cc0
+      cT c1 c1 cmul co cmul co cmin co cT c1 vy cv cmul co cmin co cmul co
+      cmin co c1 cT c1 vy cv cmul co cmul co cmin co c2 cexp co cdiv co
+      rmblmg.4 wph vy c1 cT cc0 c1 cabs cmin ccom cbl cfv co wph rmts206
+      rmblmg.1 wph 1cnd wph vy c1 cT rmblmg.1 rmblmg.2 rmblmg.3 wph 1cnd c1
+      cabs cfv c1 wceq wph abs1 a1i rmblfnnz rmblqdcl rmctrl111 rmwt177 $.
 $}
 
 ${
@@ -208,63 +185,61 @@ ${
       co cdiv co cmul co cc wcel cC ccj cfv cR csqrt cfv vy cv cmin co c1 cR
       csqrt cfv vy cv cmul co cmin co cdiv co cmul co cabs cfv c1 clt wbr cC
       ccj cfv cR csqrt cfv vy cv cmin co c1 cR csqrt cfv vy cv cmul co cmin co
-      cdiv co cmul co cc0 c1 cabs cmin ccom cbl cfv co wcel wph vy cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wa cC ccj cfv cR csqrt cfv vy cv cmin co
-      c1 cR csqrt cfv vy cv cmul co cmin co cdiv co wph cC ccj cfv cc wcel vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cC rmblg.4 cjcld adantr wph
-      vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cR csqrt cfv vy cv wph cR
-      csqrt cfv cr wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cR
-      rmblg.1 rmblg.2 rmblg.3 rmrtsqre adantr wph cc0 cR csqrt cfv cle wbr vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cc0 cR csqrt cfv wph 0red
-      wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2 rmblg.3
-      rmrtsqpos ltled adantr wph cR csqrt cfv c1 clt wbr vy cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt adantr
-      wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel vy cv cc wcel wph vy cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv
-      cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simplbi syl wph vy cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel vy cv cabs cfv c1 clt wbr wph vy cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv
-      cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simprbi syl rmmbcl
-      mulcld wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cC ccj cfv cR
-      csqrt cfv vy cv cmin co c1 cR csqrt cfv vy cv cmul co cmin co cdiv co
-      wph cC ccj cfv cc wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph
-      cC rmblg.4 cjcld adantr wph cC ccj cfv cabs cfv c1 wceq vy cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wph cC ccj cfv cabs cfv cC cabs cfv c1
-      wph cC rmblg.4 abscjd rmblg.5 eqtrd adantr wph vy cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel wa cR csqrt cfv vy cv wph cR csqrt cfv cr wcel vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cR rmblg.1 rmblg.2 rmblg.3
-      rmrtsqre adantr wph cc0 cR csqrt cfv cle wbr vy cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wph cc0 cR csqrt cfv wph 0red wph cR rmblg.1 rmblg.2
-      rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqpos ltled adantr
-      wph cR csqrt cfv c1 clt wbr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt adantr wph vy cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vy cv cc wcel wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1
-      clt wbr vy cv rmdkbel simplbi syl wph vy cv cc0 c1 cabs cmin ccom cbl
+      cdiv co cmul co cc0 c1 cabs cmin ccom cbl cfv co wcel wph vy cc0 c1 cabs
+      cmin ccom cbl cfv co cC ccj cfv cR csqrt cfv vy cv cmin co c1 cR csqrt
+      cfv vy cv cmul co cmin co cdiv co wph cC rmblg.4 cjcld wph vy cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wa cR csqrt cfv vy cv wph cR csqrt cfv cr
+      wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cR rmblg.1 rmblg.2
+      rmblg.3 rmrtsqre adantr wph cc0 cR csqrt cfv cle wbr vy cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel wph cc0 cR csqrt cfv wph 0red wph cR rmblg.1
+      rmblg.2 rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqpos ltled
+      adantr wph cR csqrt cfv c1 clt wbr vy cv cc0 c1 cabs cmin ccom cbl cfv
+      co wcel wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt adantr wph vy cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel vy cv cc wcel wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr
+      vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv
+      c1 clt wbr vy cv rmdkbel simplbi syl wph vy cv cc0 c1 cabs cmin ccom cbl
       cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cabs
       cfv c1 clt wbr wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy
       cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1
-      clt wbr vy cv rmdkbel simprbi syl rmmbcl wph vy cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wa cR csqrt cfv vy cv wph cR csqrt cfv cr wcel vy cv cc0
-      c1 cabs cmin ccom cbl cfv co wcel wph cR rmblg.1 rmblg.2 rmblg.3
-      rmrtsqre adantr wph cc0 cR csqrt cfv cle wbr vy cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wph cc0 cR csqrt cfv wph 0red wph cR rmblg.1 rmblg.2
-      rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqpos ltled adantr
-      wph cR csqrt cfv c1 clt wbr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt adantr wph vy cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vy cv cc wcel wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1
-      clt wbr vy cv rmdkbel simplbi syl wph vy cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wa vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cabs
-      cfv c1 clt wbr wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vy
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel vy cv cc wcel vy cv cabs cfv c1
-      clt wbr vy cv rmdkbel simprbi syl rmmob rmblrtlt cC ccj cfv cR csqrt cfv
-      vy cv cmin co c1 cR csqrt cfv vy cv cmul co cmin co cdiv co cmul co
-      rmdkbel sylanbrc fmpttd $.
+      clt wbr vy cv rmdkbel simprbi syl rmmbcl rmctrl111 wph vy cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel wa cC ccj cfv cR csqrt cfv vy cv cmin co c1 cR
+      csqrt cfv vy cv cmul co cmin co cdiv co wph cC ccj cfv cc wcel vy cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel wph cC rmblg.4 cjcld adantr wph cC ccj
+      cfv cabs cfv c1 wceq vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cC
+      ccj cfv cabs cfv cC cabs cfv c1 wph cC rmblg.4 abscjd rmblg.5 eqtrd
+      adantr wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cR csqrt cfv
+      vy cv wph cR csqrt cfv cr wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqre adantr wph cc0 cR csqrt cfv
+      cle wbr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cc0 cR csqrt cfv
+      wph 0red wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2
+      rmblg.3 rmrtsqpos ltled adantr wph cR csqrt cfv c1 clt wbr vy cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt
+      adantr wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel vy cv cc wcel wph vy cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simplbi syl wph vy
+      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel vy cv cabs cfv c1 clt wbr wph vy cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simprbi syl rmmbcl
+      wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cR csqrt cfv vy cv
+      wph cR csqrt cfv cr wcel vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph
+      cR rmblg.1 rmblg.2 rmblg.3 rmrtsqre adantr wph cc0 cR csqrt cfv cle wbr
+      vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cc0 cR csqrt cfv wph
+      0red wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2
+      rmblg.3 rmrtsqpos ltled adantr wph cR csqrt cfv c1 clt wbr vy cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt
+      adantr wph vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel vy cv cc wcel wph vy cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simplbi syl wph vy
+      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vy cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel vy cv cabs cfv c1 clt wbr wph vy cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel simpr vy cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      vy cv cc wcel vy cv cabs cfv c1 clt wbr vy cv rmdkbel simprbi syl rmmob
+      rmblrtlt cC ccj cfv cR csqrt cfv vy cv cmin co c1 cR csqrt cfv vy cv
+      cmul co cmin co cdiv co cmul co rmdkbel sylanbrc fmpttd $.
   $d y Z $.
   rmblg.z $e |- ( ph -> Z e. ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
   $( Evaluation of the outer map at a disk point. $)
@@ -282,21 +257,20 @@ ${
       cv cZ wceq wa cR csqrt cfv vy cv cmin co c1 cR csqrt cfv vy cv cmul co
       cmin co cdiv co cR csqrt cfv cZ cmin co c1 cR csqrt cfv cZ cmul co cmin
       co cdiv co cC ccj cfv cmul wph vy cv cZ wceq wa cR csqrt cfv vy cv cmin
-      co cR csqrt cfv cZ cmin co c1 cR csqrt cfv vy cv cmul co cmin co c1 cR
-      csqrt cfv cZ cmul co cmin co cdiv wph vy cv cZ wceq wa vy cv cZ cR csqrt
-      cfv cmin wph vy cv cZ wceq simpr oveq2d wph vy cv cZ wceq wa cR csqrt
-      cfv vy cv cmul co cR csqrt cfv cZ cmul co c1 cmin wph vy cv cZ wceq wa
-      vy cv cZ cR csqrt cfv cmul wph vy cv cZ wceq simpr oveq2d oveq2d oveq12d
-      oveq2d rmblg.z wph cC ccj cfv cR csqrt cfv cZ cmin co c1 cR csqrt cfv cZ
-      cmul co cmin co cdiv co wph cC rmblg.4 cjcld wph cR csqrt cfv cZ wph cR
-      rmblg.1 rmblg.2 rmblg.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red wph cR
-      rmblg.1 rmblg.2 rmblg.3 rmrtsqre wph cR rmblg.1 rmblg.2 rmblg.3
-      rmrtsqpos ltled wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqlt wph cZ cc0 c1
-      cabs cmin ccom cbl cfv co wcel cZ cc wcel rmblg.z cZ cc0 c1 cabs cmin
-      ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr cZ rmdkbel
-      simplbi syl wph cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cabs cfv c1
-      clt wbr rmblg.z cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ
-      cabs cfv c1 clt wbr cZ rmdkbel simprbi syl rmmbcl mulcld fvmptd2 $.
+      co cR csqrt cfv cZ cmin co c1 cR csqrt cfv vy cv cmul co cmin cR csqrt
+      cfv cZ cmul co cdiv wph vy cv cZ wceq wa vy cv cZ cR csqrt cfv cmin wph
+      vy cv cZ wceq simpr oveq2d wph vy cv cZ wceq wa vy cv cZ cR csqrt cfv
+      cmul wph vy cv cZ wceq simpr oveq2d rmut143 oveq2d rmblg.z wph cC ccj
+      cfv cR csqrt cfv cZ cmin co c1 cR csqrt cfv cZ cmul co cmin co cdiv co
+      wph cC rmblg.4 cjcld wph cR csqrt cfv cZ wph cR rmblg.1 rmblg.2 rmblg.3
+      rmrtsqre wph cc0 cR csqrt cfv wph 0red wph cR rmblg.1 rmblg.2 rmblg.3
+      rmrtsqre wph cR rmblg.1 rmblg.2 rmblg.3 rmrtsqpos ltled wph cR rmblg.1
+      rmblg.2 rmblg.3 rmrtsqlt wph cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ
+      cc wcel rmblg.z cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ
+      cabs cfv c1 clt wbr cZ rmdkbel simplbi syl wph cZ cc0 c1 cabs cmin ccom
+      cbl cfv co wcel cZ cabs cfv c1 clt wbr rmblg.z cZ cc0 c1 cabs cmin ccom
+      cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr cZ rmdkbel simprbi syl
+      rmmbcl mulcld fvmptd2 $.
 $}
 
 ${

@@ -18,6 +18,14 @@ ${
       cv wceq id oveq2d dmeqd sseq2d vl cv vk cv wceq vl cv cF ccom vk cv cF
       ccom cid cA cres vl cv vk cv cF coeq1 eqeq1d anbi12d cbvrexv $.
 $}
+${
+  $( Shared derivation using elmaprd, simprl. $)
+  rmjointcut074 $p |- ( ( ph /\ ( x e. ( A ^m B ) /\ ps ) ) -> x : B --> A )
+    $=
+    wph vx cv cA cB cmap co wcel wps wa wa cB cA vx cv wph vx cv cA cB cmap co
+      wcel wps simprl elmaprd $.
+$}
+
 
 ${
   $d l A $.
@@ -54,15 +62,13 @@ ${
       cid cA cres wceq wa wa wph cA cB cC cF vd vl rmpairinj.def rmpairinj.oa
       rmpairinj.ob rmpairinj.mem rmcandf adantr wph vk cv cB cB cmap co wcel
       cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa cB cB
-      cc vk cv wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv
-      cF ccom cid cA cres wceq wa wa wa cB cB vk cv wph vk cv cB cB cmap co
-      wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa simprl
-      elmaprd wph cB cc wss vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm
-      wss vk cv cF ccom cid cA cres wceq wa wa rmpairinj.ss adantr fssd wph vk
-      cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA
-      cres wceq wa wa wa cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres
-      wceq wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF
-      ccom cid cA cres wceq wa simprr simprd rmlinj rexlimddv $.
+      cc vk cv wph cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq
+      wa vk cB cB rmjointcut074 wph cB cc wss vk cv cB cB cmap co wcel cB cc
+      vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa rmpairinj.ss
+      adantr fssd wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk
+      cv cF ccom cid cA cres wceq wa wa wa cB cc vk cv cdv co cdm wss vk cv cF
+      ccom cid cA cres wceq wph vk cv cB cB cmap co wcel cB cc vk cv cdv co
+      cdm wss vk cv cF ccom cid cA cres wceq wa simprr simprd rmlinj rexlimddv $.
   rmpairinv.bij $e |- ( ph -> F : A -1-1-onto-> B ) $.
   $( Any surjective member has holomorphic inverse. The left inverse already
     has the correct domain. $)
@@ -77,20 +83,28 @@ ${
       vk cv wph cA cB cF wf1o vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm
       wss vk cv cF ccom cid cA cres wceq wa wa rmpairinv.bij adantr wph vk cv
       cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres
-      wceq wa wa wa cB cB cc vk cv wph vk cv cB cB cmap co wcel cB cc vk cv
-      cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa cB cB vk cv wph
-      vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA
-      cres wceq wa simprl elmaprd wph cB cc wss vk cv cB cB cmap co wcel cB cc
-      vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa rmpairinj.ss
-      adantr fssd wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk
-      cv cF ccom cid cA cres wceq wa wa wa cB cc vk cv cdv co cdm wss vk cv cF
-      ccom cid cA cres wceq wph vk cv cB cB cmap co wcel cB cc vk cv cdv co
-      cdm wss vk cv cF ccom cid cA cres wceq wa simprr simpld wph vk cv cB cB
-      cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq
-      wa wa wa cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wph
-      vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA
-      cres wceq wa simprr simprd rmlinv rexlimddv $.
+      wceq wa wa wa cB cB cc vk cv wph cB cc vk cv cdv co cdm wss vk cv cF
+      ccom cid cA cres wceq wa vk cB cB rmjointcut074 wph cB cc wss vk cv cB
+      cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres
+      wceq wa wa rmpairinj.ss adantr fssd wph vk cv cB cB cmap co wcel cB cc
+      vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa cB cc vk cv
+      cdv co cdm wss vk cv cF ccom cid cA cres wceq wph vk cv cB cB cmap co
+      wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa simprr
+      simpld wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF
+      ccom cid cA cres wceq wa wa wa cB cc vk cv cdv co cdm wss vk cv cF ccom
+      cid cA cres wceq wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss
+      vk cv cF ccom cid cA cres wceq wa simprr simprd rmlinv rexlimddv $.
 $}
+${
+  rmsquare1.1 $e |- ( ph -> ( B o. C ) = P ) $.
+  rmsquare1.2 $e |- ( ph -> ( A o. P ) = ( _I |` D ) ) $.
+  $( Shared derivation using eqtrid, coass, eqtrd, coeq2d. $)
+  rmsquare1 $p |- ( ph -> ( ( A o. B ) o. C ) = ( _I |` D ) ) $=
+    wph cA cB ccom cC ccom cA cB cC ccom ccom cid cD cres cA cB cC coass wph
+      cA cB cC ccom ccom cA cP ccom cid cD cres wph cB cC ccom cP cA
+      rmsquare1.1 coeq2d rmsquare1.2 eqtrd eqtrid $.
+$}
+
 
 ${
   $d l A $.
@@ -147,36 +161,27 @@ ${
       cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA
       cres wceq wa wa rmpairup.qh adantr wph vk cv cB cB cmap co wcel cB cc vk
       cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa cB cB cB vk cv
-      cT wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom
-      cid cA cres wceq wa wa wa cB cB vk cv wph vk cv cB cB cmap co wcel cB cc
-      vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa simprl elmaprd
-      wph cB cB cT wf vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk
-      cv cF ccom cid cA cres wceq wa wa rmpairup.tf adantr fcod wph vk cv cB
-      cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres
-      wceq wa wa wa cB cB cB cT vk cv wph cB cB cT wf vk cv cB cB cmap co wcel
-      cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa
-      rmpairup.tf adantr wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm
-      wss vk cv cF ccom cid cA cres wceq wa wa wa cB cB vk cv wph vk cv cB cB
+      cT wph cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa vk
+      cB cB rmjointcut074 wph cB cB cT wf vk cv cB cB cmap co wcel cB cc vk cv
+      cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa rmpairup.tf adantr
+      fcod wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF
+      ccom cid cA cres wceq wa wa wa cB cB cB cT vk cv wph cB cB cT wf vk cv
+      cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres
+      wceq wa wa rmpairup.tf adantr wph cB cc vk cv cdv co cdm wss vk cv cF
+      ccom cid cA cres wceq wa vk cB cB rmjointcut074 wph cB cc cT cdv co cdm
+      wss vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom
+      cid cA cres wceq wa wa rmpairup.th adantr wph vk cv cB cB cmap co wcel
+      cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa cB cc
+      vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wph vk cv cB cB cmap
+      co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa
+      simprr simpld rmancomp wph vk cv cB cB cmap co wcel cB cc vk cv cdv co
+      cdm wss vk cv cF ccom cid cA cres wceq wa wa wa vk cv cT cQ cA cF wph cT
+      cQ ccom cF wceq vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk
+      cv cF ccom cid cA cres wceq wa wa rmpairup.factor adantr wph vk cv cB cB
       cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq
-      wa simprl elmaprd wph cB cc cT cdv co cdm wss vk cv cB cB cmap co wcel
-      cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa
-      rmpairup.th adantr wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm
-      wss vk cv cF ccom cid cA cres wceq wa wa wa cB cc vk cv cdv co cdm wss
-      vk cv cF ccom cid cA cres wceq wph vk cv cB cB cmap co wcel cB cc vk cv
-      cdv co cdm wss vk cv cF ccom cid cA cres wceq wa simprr simpld rmancomp
-      wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom
-      cid cA cres wceq wa wa wa vk cv cT ccom cQ ccom vk cv cT cQ ccom ccom
-      cid cA cres vk cv cT cQ coass wph vk cv cB cB cmap co wcel cB cc vk cv
-      cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa vk cv cT cQ ccom
-      ccom vk cv cF ccom cid cA cres wph vk cv cB cB cmap co wcel cB cc vk cv
-      cdv co cdm wss vk cv cF ccom cid cA cres wceq wa wa wa cT cQ ccom cF vk
-      cv wph cT cQ ccom cF wceq vk cv cB cB cmap co wcel cB cc vk cv cdv co
-      cdm wss vk cv cF ccom cid cA cres wceq wa wa rmpairup.factor adantr
-      coeq2d wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF
-      ccom cid cA cres wceq wa wa wa cB cc vk cv cdv co cdm wss vk cv cF ccom
-      cid cA cres wceq wph vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss
-      vk cv cF ccom cid cA cres wceq wa simprr simprd eqtrd eqtrid rmnew
-      rexlimddv $.
+      wa wa wa cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA cres wceq wph
+      vk cv cB cB cmap co wcel cB cc vk cv cdv co cdm wss vk cv cF ccom cid cA
+      cres wceq wa simprr simprd rmsquare1 rmnew rexlimddv $.
 $}
 
 ${

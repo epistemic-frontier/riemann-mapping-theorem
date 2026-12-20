@@ -42,11 +42,10 @@ ${
       cfv cflim co wcel wph vz cv cJ cU cB cP cfm co cfv cflim co wcel wa vz
       cv cJ cuni cB vz cv cJ cU cB cP cfm co cfv cflim co wcel vz cv cJ cuni
       wcel wph vz cv cU cB cP cfm co cfv cJ cJ cuni cJ cuni eqid flimelbas
-      adantl wph cB cJ cuni wceq vz cv cJ cU cB cP cfm co cfv cflim co wcel
-      wph cJ cB ctopon cfv wcel cB cJ cuni wceq rmrtuf.2 cB cJ toponuni syl
-      adantr eleqtrrd wph vz cv cJ cU cB cP cfm co cfv cflim co wcel simpr jca
-      ex eximdv mpd vz cv cJ cU cB cP cfm co cfv cflim co wcel vz cB df-rex
-      sylibr $.
+      adantl wph cB cJ cuni wceq vz cv cJ cU cB cP cfm co cfv cflim co wcel cJ
+      cB ctopon cfv wcel rmrtuf.2 cB cJ toponuni rmctrl088 eleqtrrd wph vz cv
+      cJ cU cB cP cfm co cfv cflim co wcel simpr jca ex eximdv mpd vz cv cJ cU
+      cB cP cfm co cfv cflim co wcel vz cB df-rex sylibr $.
 $}
 
 ${
@@ -64,40 +63,39 @@ ${
     original ultrafilter. $)
   rmrtufpre $p |- ( ph -> ( `' P " V ) e. U ) $=
     wph cP vx cv cima cV wss vx cU wrex cP ccnv cV cima cU wcel wph cV cB wss
-      cP vx cv cima cV wss vx cU wrex wph cV cU cB cP cfm co cfv wcel cV cB
-      wss cP vx cv cima cV wss vx cU wrex wa wph cZ cJ cU cB cP cfm co cfv
-      cflim co wcel cV cZ csn cJ cnei cfv cfv wcel cV cU cB cP cfm co cfv wcel
-      rmrtuf.6 wph cJ ctop wcel cV cJ wcel cZ cV wcel cV cZ csn cJ cnei cfv
-      cfv wcel wph cJ cB ctopon cfv wcel cJ ctop wcel rmrtuf.2 cB cJ topontop
-      syl rmrtuf.7 rmrtuf.8 cZ cJ cV opnneip syl3anc cZ cU cB cP cfm co cfv cJ
-      cV flimnei syl2anc wph cB cvv wcel cU cn cfbas cfv wcel cn cB cP wf cV
-      cU cB cP cfm co cfv wcel cV cB wss cP vx cv cima cV wss vx cU wrex wa wb
-      rmrtuf.1 wph cU cn cfil cfv wcel cU cn cfbas cfv wcel wph cU cn cufil
-      cfv wcel cU cn cfil cfv wcel rmrtuf.4 cU cn ufilfil syl cU cn filfbas
-      syl rmrtuf.5 vx cV cU cvv cP cB cn elfm syl3anc mpbid simprd wph cP vx
-      cv cima cV wss cP ccnv cV cima cU wcel vx cU wph vx cv cU wcel wa cP vx
-      cv cima cV wss wa cU cn cfil cfv wcel vx cv cU wcel cP ccnv cV cima cn
-      wss vx cv cP ccnv cV cima wss w3a cP ccnv cV cima cU wcel wph cU cn cfil
+      cP vx cv cima cV wss vx cU wrex cV cU cB cP cfm co cfv wcel wph cZ cJ cU
+      cB cP cfm co cfv cflim co wcel cV cZ csn cJ cnei cfv cfv wcel cV cU cB
+      cP cfm co cfv wcel rmrtuf.6 wph cJ ctop wcel cV cJ wcel cZ cV wcel cV cZ
+      csn cJ cnei cfv cfv wcel wph cJ cB ctopon cfv wcel cJ ctop wcel rmrtuf.2
+      cB cJ topontop syl rmrtuf.7 rmrtuf.8 cZ cJ cV opnneip syl3anc cZ cU cB
+      cP cfm co cfv cJ cV flimnei syl2anc wph cB cvv wcel cU cn cfbas cfv wcel
+      cn cB cP wf cV cU cB cP cfm co cfv wcel cV cB wss cP vx cv cima cV wss
+      vx cU wrex wa wb rmrtuf.1 wph cU cn cfil cfv wcel cU cn cfbas cfv wcel
+      wph cU cn cufil cfv wcel cU cn cfil cfv wcel rmrtuf.4 cU cn ufilfil syl
+      cU cn filfbas syl rmrtuf.5 vx cV cU cvv cP cB cn elfm syl3anc rmws363
+      wph cP vx cv cima cV wss cP ccnv cV cima cU wcel vx cU wph vx cv cU wcel
+      wa cP vx cv cima cV wss wa cU cn cfil cfv wcel vx cv cU wcel cP ccnv cV
+      cima cn wss vx cv cP ccnv cV cima wss w3a cP ccnv cV cima cU wcel wph cU
+      cn cfil cfv wcel vx cv cU wcel cP vx cv cima cV wss wph cU cn cufil cfv
+      wcel cU cn cfil cfv wcel rmrtuf.4 cU cn ufilfil syl ad2antrr wph vx cv
+      cU wcel wa cP vx cv cima cV wss wa vx cv cU wcel cP ccnv cV cima cn wss
+      vx cv cP ccnv cV cima wss wph vx cv cU wcel cP vx cv cima cV wss simplr
+      wph cP ccnv cV cima cn wss vx cv cU wcel cP vx cv cima cV wss wph cP
+      ccnv crn cP ccnv cV cima cn cP ccnv cV imassrn wph cP ccnv crn cP cdm cn
+      cP rncnv wph cn cB cP rmrtuf.5 fdmd eqtrid sseqtrid ad2antrr wph vx cv
+      cU wcel wa cP vx cv cima cV wss wa cP vx cv cima cV wss vx cv cP ccnv cV
+      cima wss wph vx cv cU wcel wa cP vx cv cima cV wss simpr wph vx cv cU
+      wcel wa cP vx cv cima cV wss wa cP wfun vx cv cP cdm wss cP vx cv cima
+      cV wss vx cv cP ccnv cV cima wss wb wph cP wfun vx cv cU wcel cP vx cv
+      cima cV wss wph cn cB cP rmrtuf.5 ffund ad2antrr wph vx cv cU wcel wa cP
+      vx cv cima cV wss wa vx cv cn cP cdm wph vx cv cU wcel wa cP vx cv cima
+      cV wss wa cU cn cfil cfv wcel vx cv cU wcel vx cv cn wss wph cU cn cfil
       cfv wcel vx cv cU wcel cP vx cv cima cV wss wph cU cn cufil cfv wcel cU
       cn cfil cfv wcel rmrtuf.4 cU cn ufilfil syl ad2antrr wph vx cv cU wcel
-      wa cP vx cv cima cV wss wa vx cv cU wcel cP ccnv cV cima cn wss vx cv cP
-      ccnv cV cima wss wph vx cv cU wcel cP vx cv cima cV wss simplr wph cP
-      ccnv cV cima cn wss vx cv cU wcel cP vx cv cima cV wss wph cP ccnv crn
-      cP ccnv cV cima cn cP ccnv cV imassrn wph cP ccnv crn cP cdm cn cP rncnv
-      wph cn cB cP rmrtuf.5 fdmd eqtrid sseqtrid ad2antrr wph vx cv cU wcel wa
-      cP vx cv cima cV wss wa cP vx cv cima cV wss vx cv cP ccnv cV cima wss
-      wph vx cv cU wcel wa cP vx cv cima cV wss simpr wph vx cv cU wcel wa cP
-      vx cv cima cV wss wa cP wfun vx cv cP cdm wss cP vx cv cima cV wss vx cv
-      cP ccnv cV cima wss wb wph cP wfun vx cv cU wcel cP vx cv cima cV wss
-      wph cn cB cP rmrtuf.5 ffund ad2antrr wph vx cv cU wcel wa cP vx cv cima
-      cV wss wa vx cv cn cP cdm wph vx cv cU wcel wa cP vx cv cima cV wss wa
-      cU cn cfil cfv wcel vx cv cU wcel vx cv cn wss wph cU cn cfil cfv wcel
-      vx cv cU wcel cP vx cv cima cV wss wph cU cn cufil cfv wcel cU cn cfil
-      cfv wcel rmrtuf.4 cU cn ufilfil syl ad2antrr wph vx cv cU wcel cP vx cv
-      cima cV wss simplr vx cv cU cn filelss syl2anc wph cP cdm cn wceq vx cv
-      cU wcel cP vx cv cima cV wss wph cn cB cP rmrtuf.5 fdmd ad2antrr
-      sseqtrrd vx cv cV cP funimass3 syl2anc mpbid 3jca vx cv cP ccnv cV cima
-      cU cn filss syl2anc rexlimdva2 mpd $.
+      cP vx cv cima cV wss simplr vx cv cU cn filelss syl2anc wph cP cdm cn
+      wceq vx cv cU wcel cP vx cv cima cV wss wph cn cB cP rmrtuf.5 fdmd
+      ad2antrr sseqtrrd vx cv cV cP funimass3 syl2anc mpbid 3jca vx cv cP ccnv
+      cV cima cU cn filss syl2anc rexlimdva2 mpd $.
 $}
 
 $}

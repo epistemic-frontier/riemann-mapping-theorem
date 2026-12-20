@@ -104,18 +104,16 @@ ${
       wph cF cJ cK chmeo co wcel cF cJ cK ccn co wcel rmanhmsc.2 cF cJ cK
       hmeocn syl cF cJ cK cJ cuni cK cuni cK cuni eqid cnpconn syl3anc wph cc0
       vg cv cfv c1 vg cv cfv wceq vg cv cc0 c1 cicc co cc0 vg cv cfv csn cxp
-      cK cphtpc cfv wbr wi vg cii cK ccn co wph vg cv cii cK ccn co wcel wa
-      cc0 vg cv cfv c1 vg cv cfv wceq vg cv cc0 c1 cicc co cc0 vg cv cfv csn
-      cxp cK cphtpc cfv wbr wph vg cv cii cK ccn co wcel wa cc0 vg cv cfv c1
-      vg cv cfv wceq wa cF vg cv cJ cK wph vg cv cii cK ccn co wcel wa cJ
-      csconn wcel cc0 vg cv cfv c1 vg cv cfv wceq wph cJ csconn wcel vg cv cii
-      cK ccn co wcel rmanhmsc.1 adantr adantr wph vg cv cii cK ccn co wcel wa
-      cF cJ cK chmeo co wcel cc0 vg cv cfv c1 vg cv cfv wceq wph cF cJ cK
-      chmeo co wcel vg cv cii cK ccn co wcel rmanhmsc.2 adantr adantr wph vg
-      cv cii cK ccn co wcel wa vg cv cii cK ccn co wcel cc0 vg cv cfv c1 vg cv
-      cfv wceq wph vg cv cii cK ccn co wcel simpr adantr wph vg cv cii cK ccn
-      co wcel wa cc0 vg cv cfv c1 vg cv cfv wceq simpr rmanloop ex ralrimiva
-      jca vg cK issconn sylibr $.
+      cK cphtpc cfv wbr vg cii cK ccn co wph vg cv cii cK ccn co wcel wa cc0
+      vg cv cfv c1 vg cv cfv wceq wa cF vg cv cJ cK wph vg cv cii cK ccn co
+      wcel wa cJ csconn wcel cc0 vg cv cfv c1 vg cv cfv wceq wph cJ csconn
+      wcel vg cv cii cK ccn co wcel rmanhmsc.1 adantr adantr wph vg cv cii cK
+      ccn co wcel wa cF cJ cK chmeo co wcel cc0 vg cv cfv c1 vg cv cfv wceq
+      wph cF cJ cK chmeo co wcel vg cv cii cK ccn co wcel rmanhmsc.2 adantr
+      adantr wph vg cv cii cK ccn co wcel wa vg cv cii cK ccn co wcel cc0 vg
+      cv cfv c1 vg cv cfv wceq wph vg cv cii cK ccn co wcel simpr adantr wph
+      vg cv cii cK ccn co wcel wa cc0 vg cv cfv c1 vg cv cfv wceq simpr
+      rmanloop rmrg384 jca vg cK issconn sylibr $.
 $}
 
 ${

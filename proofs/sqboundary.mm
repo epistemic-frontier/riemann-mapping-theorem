@@ -80,25 +80,19 @@ ${
     ) e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) /\ ( Im ` z ) e. ( -u R [,] ( -u R
     + ( 2 x. R ) ) ) ) } ) $=
     wph vz c2 cR cmul co cT cR cneg cR cneg cR cneg wph cR wph cR rmrtsqside.1
-      rpred renegcld wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR c2
-      crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rmrtsqside.2 wph cR cneg cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel cR cneg cr wcel cR cneg
-      cR cneg cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr w3a wph
-      cR cneg cr wcel cR cneg cR cneg cle wbr cR cneg cR cneg c2 cR cmul co
-      caddc co cle wbr wph cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg
-      wph cR wph cR rmrtsqside.1 rpred renegcld leidd wph cc0 c2 cR cmul co
-      cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr wph c2 cR cmul co
-      wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpge0d wph cR
-      cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR
-      cmul co wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred
-      addge01d mpbid 3jca wph cR cneg cr wcel cR cneg c2 cR cmul co caddc co
-      cr wcel cR cneg cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel cR
-      cneg cr wcel cR cneg cR cneg cle wbr cR cneg cR cneg c2 cR cmul co caddc
-      co cle wbr w3a wb wph cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg
-      c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul
-      co wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred
-      readdcld cR cneg cR cneg c2 cR cmul co caddc co cR cneg elicc2 syl2anc
-      mpbird rmrtsqpt $.
+      rpred renegcld wph cR wph cR rmrtsqside.1 rpred renegcld wph cR 2rp
+      rmrtsqside.1 rmctrl086 rmrtsqside.2 wph cR cneg cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co wcel cR cneg cr wcel cR cneg cR cneg cle wbr cR
+      cneg cR cneg c2 cR cmul co caddc co cle wbr w3a wph cR cneg cr wcel cR
+      cneg cR cneg cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr wph
+      cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg wph cR wph cR
+      rmrtsqside.1 rpred renegcld leidd wph cc0 c2 cR cmul co cle wbr cR cneg
+      cR cneg c2 cR cmul co caddc co cle wbr wph c2 cR cmul co wph cR 2rp
+      rmrtsqside.1 rmctrl086 rpge0d wph cR cneg c2 cR cmul co wph cR wph cR
+      rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph cR 2rp rmrtsqside.1
+      rmctrl086 rpred addge01d mpbid 3jca wph cR cneg cR cneg c2 cR cmul co
+      wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph cR 2rp
+      rmrtsqside.1 rmctrl086 rpred rmrg373 mpbird rmrtsqpt $.
   $( The modulus along the bottom edge lies between the radius and the side
     length. $)
   rmrtsqside1 $p |- ( ph -> ( R <_ ( abs ` ( T + ( _i x. -u R ) ) ) /\ ( abs `
@@ -111,48 +105,35 @@ ${
       cneg wph cT cr wcel cR cneg cT cle wbr cT cR cneg c2 cR cmul co caddc co
       cle wbr wph cT cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel cT cr
       wcel cR cneg cT cle wbr cT cR cneg c2 cR cmul co caddc co cle wbr w3a
-      rmrtsqside.2 wph cR cneg cr wcel cR cneg c2 cR cmul co caddc co cr wcel
-      cT cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel cT cr wcel cR
-      cneg cT cle wbr cT cR cneg c2 cR cmul co caddc co cle wbr w3a wb wph cR
-      wph cR rmrtsqside.1 rpred renegcld wph cR cneg c2 cR cmul co wph cR wph
-      cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel
-      wph 2rp a1i rmrtsqside.1 rpmulcld rpred readdcld cR cneg cR cneg c2 cR
-      cmul co caddc co cT elicc2 syl2anc mpbid simp1d wph cR wph cR
-      rmrtsqside.1 rpred renegcld rmrtpointy eqbrtrrd wph vz cT ci cR cneg
-      cmul co caddc co cR rmrtsqside.1 wph vz cR cT rmrtsqside.1 rmrtsqside.2
-      rmrtsqbound1 rmrtsqabs jca $.
+      rmrtsqside.2 wph cT cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1
+      rpred renegcld wph c2 cR cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpred
+      rmrg373 mpbid simp1d wph cR wph cR rmrtsqside.1 rpred renegcld
+      rmrtpointy eqbrtrrd wph vz cT ci cR cneg cmul co caddc co cR
+      rmrtsqside.1 wph vz cR cT rmrtsqside.1 rmrtsqside.2 rmrtsqbound1
+      rmrtsqabs jca $.
   $( The top edge belongs to the centered square. $)
   rmrtsqbound2 $p |- ( ph -> ( T + ( _i x. ( -u R + ( 2 x. R ) ) ) ) e. { z e.
     CC | ( ( Re ` z ) e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) /\ ( Im ` z ) e. (
     -u R [,] ( -u R + ( 2 x. R ) ) ) ) } ) $=
     wph vz c2 cR cmul co cT cR cneg c2 cR cmul co caddc co cR cneg cR cneg wph
       cR wph cR rmrtsqside.1 rpred renegcld wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld
-      rmrtsqside.2 wph cR cneg c2 cR cmul co caddc co cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co wcel cR cneg c2 cR cmul co caddc co cr wcel cR
-      cneg cR cneg c2 cR cmul co caddc co cle wbr cR cneg c2 cR cmul co caddc
-      co cR cneg c2 cR cmul co caddc co cle wbr w3a wph cR cneg c2 cR cmul co
-      caddc co cr wcel cR cneg cR cneg c2 cR cmul co caddc co cle wbr cR cneg
-      c2 cR cmul co caddc co cR cneg c2 cR cmul co caddc co cle wbr wph cR
+      renegcld wph cR 2rp rmrtsqside.1 rmctrl086 rmrtsqside.2 wph cR cneg c2
+      cR cmul co caddc co cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel
+      cR cneg c2 cR cmul co caddc co cr wcel cR cneg cR cneg c2 cR cmul co
+      caddc co cle wbr cR cneg c2 cR cmul co caddc co cR cneg c2 cR cmul co
+      caddc co cle wbr w3a wph cR cneg c2 cR cmul co caddc co cr wcel cR cneg
+      cR cneg c2 cR cmul co caddc co cle wbr cR cneg c2 cR cmul co caddc co cR
+      cneg c2 cR cmul co caddc co cle wbr wph cR cneg c2 cR cmul co wph cR wph
+      cR rmrtsqside.1 rpred renegcld wph cR 2rp rmrtsqside.1 rmctrl086 rmut039
+      wph cc0 c2 cR cmul co cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle
+      wbr wph c2 cR cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpge0d wph cR
       cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR
-      cmul co wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred
-      readdcld wph cc0 c2 cR cmul co cle wbr cR cneg cR cneg c2 cR cmul co
-      caddc co cle wbr wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpge0d wph cR cneg c2 cR cmul co wph cR wph cR
-      rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph
-      2rp a1i rmrtsqside.1 rpmulcld rpred addge01d mpbid wph cR cneg c2 cR
-      cmul co caddc co wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1
-      rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpred readdcld leidd 3jca wph cR cneg cr wcel cR
-      cneg c2 cR cmul co caddc co cr wcel cR cneg c2 cR cmul co caddc co cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel cR cneg c2 cR cmul co
-      caddc co cr wcel cR cneg cR cneg c2 cR cmul co caddc co cle wbr cR cneg
-      c2 cR cmul co caddc co cR cneg c2 cR cmul co caddc co cle wbr w3a wb wph
-      cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg c2 cR cmul co wph cR
-      wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp
-      wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred readdcld cR cneg cR cneg c2
-      cR cmul co caddc co cR cneg c2 cR cmul co caddc co elicc2 syl2anc mpbird
-      rmrtsqpt $.
+      cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpred addge01d mpbid wph cR
+      cneg c2 cR cmul co caddc co wph cR cneg c2 cR cmul co wph cR wph cR
+      rmrtsqside.1 rpred renegcld wph cR 2rp rmrtsqside.1 rmctrl086 rmut039
+      leidd 3jca wph cR cneg c2 cR cmul co caddc co cR cneg c2 cR cmul co wph
+      cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph cR 2rp
+      rmrtsqside.1 rmctrl086 rpred rmrg373 mpbird rmrtsqpt $.
   $( The modulus along the top edge lies between the radius and the side
     length. $)
   rmrtsqside2 $p |- ( ph -> ( R <_ ( abs ` ( T + ( _i x. ( -u R + ( 2 x. R ) )
@@ -168,50 +149,36 @@ ${
       cneg c2 cR cmul co caddc co wph cT cr wcel cR cneg cT cle wbr cT cR cneg
       c2 cR cmul co caddc co cle wbr wph cT cR cneg cR cneg c2 cR cmul co
       caddc co cicc co wcel cT cr wcel cR cneg cT cle wbr cT cR cneg c2 cR
-      cmul co caddc co cle wbr w3a rmrtsqside.2 wph cR cneg cr wcel cR cneg c2
-      cR cmul co caddc co cr wcel cT cR cneg cR cneg c2 cR cmul co caddc co
-      cicc co wcel cT cr wcel cR cneg cT cle wbr cT cR cneg c2 cR cmul co
-      caddc co cle wbr w3a wb wph cR wph cR rmrtsqside.1 rpred renegcld wph cR
-      cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR
-      cmul co wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred
-      readdcld cR cneg cR cneg c2 cR cmul co caddc co cT elicc2 syl2anc mpbid
-      simp1d wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpred readdcld rmrtpointy eqbrtrrd wph vz cT ci cR
-      cneg c2 cR cmul co caddc co cmul co caddc co cR rmrtsqside.1 wph vz cR
-      cT rmrtsqside.1 rmrtsqside.2 rmrtsqbound2 rmrtsqabs jca $.
+      cmul co caddc co cle wbr w3a rmrtsqside.2 wph cT cR cneg c2 cR cmul co
+      wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph cR 2rp
+      rmrtsqside.1 rmctrl086 rpred rmrg373 mpbid simp1d wph cR cneg c2 cR cmul
+      co wph cR wph cR rmrtsqside.1 rpred renegcld wph cR 2rp rmrtsqside.1
+      rmctrl086 rmut039 rmrtpointy eqbrtrrd wph vz cT ci cR cneg c2 cR cmul co
+      caddc co cmul co caddc co cR rmrtsqside.1 wph vz cR cT rmrtsqside.1
+      rmrtsqside.2 rmrtsqbound2 rmrtsqabs jca $.
   $( The right edge belongs to the centered square. $)
   rmrtsqbound3 $p |- ( ph -> ( ( -u R + ( 2 x. R ) ) + ( _i x. T ) ) e. { z e.
     CC | ( ( Re ` z ) e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) /\ ( Im ` z ) e. (
     -u R [,] ( -u R + ( 2 x. R ) ) ) ) } ) $=
     wph vz c2 cR cmul co cR cneg c2 cR cmul co caddc co cT cR cneg cR cneg wph
       cR wph cR rmrtsqside.1 rpred renegcld wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld wph cR
-      cneg c2 cR cmul co caddc co cR cneg cR cneg c2 cR cmul co caddc co cicc
-      co wcel cR cneg c2 cR cmul co caddc co cr wcel cR cneg cR cneg c2 cR
+      renegcld wph cR 2rp rmrtsqside.1 rmctrl086 wph cR cneg c2 cR cmul co
+      caddc co cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel cR cneg c2
+      cR cmul co caddc co cr wcel cR cneg cR cneg c2 cR cmul co caddc co cle
+      wbr cR cneg c2 cR cmul co caddc co cR cneg c2 cR cmul co caddc co cle
+      wbr w3a wph cR cneg c2 cR cmul co caddc co cr wcel cR cneg cR cneg c2 cR
       cmul co caddc co cle wbr cR cneg c2 cR cmul co caddc co cR cneg c2 cR
-      cmul co caddc co cle wbr w3a wph cR cneg c2 cR cmul co caddc co cr wcel
-      cR cneg cR cneg c2 cR cmul co caddc co cle wbr cR cneg c2 cR cmul co
-      caddc co cR cneg c2 cR cmul co caddc co cle wbr wph cR cneg c2 cR cmul
-      co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR
-      c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred readdcld wph cc0 c2
-      cR cmul co cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr wph c2
-      cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld
-      rpge0d wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpred addge01d mpbid wph cR cneg c2 cR cmul co
-      caddc co wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpred readdcld leidd 3jca wph cR cneg cr wcel cR
-      cneg c2 cR cmul co caddc co cr wcel cR cneg c2 cR cmul co caddc co cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel cR cneg c2 cR cmul co
-      caddc co cr wcel cR cneg cR cneg c2 cR cmul co caddc co cle wbr cR cneg
-      c2 cR cmul co caddc co cR cneg c2 cR cmul co caddc co cle wbr w3a wb wph
-      cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg c2 cR cmul co wph cR
-      wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp
-      wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred readdcld cR cneg cR cneg c2
-      cR cmul co caddc co cR cneg c2 cR cmul co caddc co elicc2 syl2anc mpbird
-      rmrtsqside.2 rmrtsqpt $.
+      cmul co caddc co cle wbr wph cR cneg c2 cR cmul co wph cR wph cR
+      rmrtsqside.1 rpred renegcld wph cR 2rp rmrtsqside.1 rmctrl086 rmut039
+      wph cc0 c2 cR cmul co cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle
+      wbr wph c2 cR cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpge0d wph cR
+      cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR
+      cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpred addge01d mpbid wph cR
+      cneg c2 cR cmul co caddc co wph cR cneg c2 cR cmul co wph cR wph cR
+      rmrtsqside.1 rpred renegcld wph cR 2rp rmrtsqside.1 rmctrl086 rmut039
+      leidd 3jca wph cR cneg c2 cR cmul co caddc co cR cneg c2 cR cmul co wph
+      cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph cR 2rp
+      rmrtsqside.1 rmctrl086 rpred rmrg373 mpbird rmrtsqside.2 rmrtsqpt $.
   $( The modulus along the right edge lies between the radius and the side
     length. $)
   rmrtsqside3 $p |- ( ph -> ( R <_ ( abs ` ( ( -u R + ( 2 x. R ) ) + ( _i x. T
@@ -225,44 +192,33 @@ ${
       caddc co cR cabs wph cR rmrtsqside.1 rmrtcenter fveq2d wph cR wph cR
       rmrtsqside.1 rpred wph cR rmrtsqside.1 rpge0d absidd eqtrd wph cR cneg
       c2 cR cmul co caddc co cT wph cR cneg c2 cR cmul co wph cR wph cR
-      rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph
-      2rp a1i rmrtsqside.1 rpmulcld rpred readdcld wph cT cr wcel cR cneg cT
-      cle wbr cT cR cneg c2 cR cmul co caddc co cle wbr wph cT cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co wcel cT cr wcel cR cneg cT cle wbr cT cR
-      cneg c2 cR cmul co caddc co cle wbr w3a rmrtsqside.2 wph cR cneg cr wcel
-      cR cneg c2 cR cmul co caddc co cr wcel cT cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co wcel cT cr wcel cR cneg cT cle wbr cT cR cneg c2 cR
-      cmul co caddc co cle wbr w3a wb wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpred readdcld cR cneg cR cneg c2 cR cmul co caddc
-      co cT elicc2 syl2anc mpbid simp1d rmrtpointx eqbrtrrd wph vz cR cneg c2
-      cR cmul co caddc co ci cT cmul co caddc co cR rmrtsqside.1 wph vz cR cT
+      rmrtsqside.1 rpred renegcld wph cR 2rp rmrtsqside.1 rmctrl086 rmut039
+      wph cT cr wcel cR cneg cT cle wbr cT cR cneg c2 cR cmul co caddc co cle
+      wbr wph cT cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel cT cr
+      wcel cR cneg cT cle wbr cT cR cneg c2 cR cmul co caddc co cle wbr w3a
+      rmrtsqside.2 wph cT cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1
+      rpred renegcld wph c2 cR cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpred
+      rmrg373 mpbid simp1d rmrtpointx eqbrtrrd wph vz cR cneg c2 cR cmul co
+      caddc co ci cT cmul co caddc co cR rmrtsqside.1 wph vz cR cT
       rmrtsqside.1 rmrtsqside.2 rmrtsqbound3 rmrtsqabs jca $.
   $( The left edge belongs to the centered square. $)
   rmrtsqbound4 $p |- ( ph -> ( -u R + ( _i x. T ) ) e. { z e. CC | ( ( Re ` z
     ) e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) /\ ( Im ` z ) e. ( -u R [,] ( -u R
     + ( 2 x. R ) ) ) ) } ) $=
     wph vz c2 cR cmul co cR cneg cT cR cneg cR cneg wph cR wph cR rmrtsqside.1
-      rpred renegcld wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR c2
-      crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld wph cR cneg cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co wcel cR cneg cr wcel cR cneg cR cneg cle
-      wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr w3a wph cR cneg cr
-      wcel cR cneg cR cneg cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle
-      wbr wph cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg wph cR wph cR
-      rmrtsqside.1 rpred renegcld leidd wph cc0 c2 cR cmul co cle wbr cR cneg
-      cR cneg c2 cR cmul co caddc co cle wbr wph c2 cR cmul co wph c2 cR c2
-      crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpge0d wph cR cneg c2 cR cmul
-      co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR
-      c2 crp wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred addge01d mpbid 3jca
-      wph cR cneg cr wcel cR cneg c2 cR cmul co caddc co cr wcel cR cneg cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel cR cneg cr wcel cR cneg
-      cR cneg cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr w3a wb
-      wph cR wph cR rmrtsqside.1 rpred renegcld wph cR cneg c2 cR cmul co wph
-      cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph c2 cR c2 crp
-      wcel wph 2rp a1i rmrtsqside.1 rpmulcld rpred readdcld cR cneg cR cneg c2
-      cR cmul co caddc co cR cneg elicc2 syl2anc mpbird rmrtsqside.2 rmrtsqpt
-      $.
+      rpred renegcld wph cR wph cR rmrtsqside.1 rpred renegcld wph cR 2rp
+      rmrtsqside.1 rmctrl086 wph cR cneg cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co wcel cR cneg cr wcel cR cneg cR cneg cle wbr cR cneg cR cneg
+      c2 cR cmul co caddc co cle wbr w3a wph cR cneg cr wcel cR cneg cR cneg
+      cle wbr cR cneg cR cneg c2 cR cmul co caddc co cle wbr wph cR wph cR
+      rmrtsqside.1 rpred renegcld wph cR cneg wph cR wph cR rmrtsqside.1 rpred
+      renegcld leidd wph cc0 c2 cR cmul co cle wbr cR cneg cR cneg c2 cR cmul
+      co caddc co cle wbr wph c2 cR cmul co wph cR 2rp rmrtsqside.1 rmctrl086
+      rpge0d wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred
+      renegcld wph c2 cR cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpred
+      addge01d mpbid 3jca wph cR cneg cR cneg c2 cR cmul co wph cR wph cR
+      rmrtsqside.1 rpred renegcld wph c2 cR cmul co wph cR 2rp rmrtsqside.1
+      rmctrl086 rpred rmrg373 mpbird rmrtsqside.2 rmrtsqpt $.
   $( The modulus along the left edge lies between the radius and the side
     length. $)
   rmrtsqside4 $p |- ( ph -> ( R <_ ( abs ` ( -u R + ( _i x. T ) ) ) /\ ( abs `
@@ -275,16 +231,12 @@ ${
       cneg cT wph cR wph cR rmrtsqside.1 rpred renegcld wph cT cr wcel cR cneg
       cT cle wbr cT cR cneg c2 cR cmul co caddc co cle wbr wph cT cR cneg cR
       cneg c2 cR cmul co caddc co cicc co wcel cT cr wcel cR cneg cT cle wbr
-      cT cR cneg c2 cR cmul co caddc co cle wbr w3a rmrtsqside.2 wph cR cneg
-      cr wcel cR cneg c2 cR cmul co caddc co cr wcel cT cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co wcel cT cr wcel cR cneg cT cle wbr cT cR cneg
-      c2 cR cmul co caddc co cle wbr w3a wb wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph cR cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred
-      renegcld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i
-      rmrtsqside.1 rpmulcld rpred readdcld cR cneg cR cneg c2 cR cmul co caddc
-      co cT elicc2 syl2anc mpbid simp1d rmrtpointx eqbrtrrd wph vz cR cneg ci
-      cT cmul co caddc co cR rmrtsqside.1 wph vz cR cT rmrtsqside.1
-      rmrtsqside.2 rmrtsqbound4 rmrtsqabs jca $.
+      cT cR cneg c2 cR cmul co caddc co cle wbr w3a rmrtsqside.2 wph cT cR
+      cneg c2 cR cmul co wph cR wph cR rmrtsqside.1 rpred renegcld wph c2 cR
+      cmul co wph cR 2rp rmrtsqside.1 rmctrl086 rpred rmrg373 mpbid simp1d
+      rmrtpointx eqbrtrrd wph vz cR cneg ci cT cmul co caddc co cR
+      rmrtsqside.1 wph vz cR cT rmrtsqside.1 rmrtsqside.2 rmrtsqbound4
+      rmrtsqabs jca $.
 $}
 
 ${
@@ -384,6 +336,45 @@ ${
       cicc co wcel rmrtalong.1 adantr wph vt cv cR cneg cR cneg c2 cR cmul co
       caddc co cicc co wcel simpr rmrtsqside4 simprd ralrimiva $.
 $}
+${
+  rmcs135.1 $e |- ( 1 / 2 ) e. RR $.
+  rmcs135.2 $e |- ( x e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 )
+    ) ) ) -> ( A + ( _i x. B ) ) e. CC ) $.
+  rmcs135.3 $e |- ( x e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 )
+    ) ) ) -> ( 1 / 2 ) e. RR+ ) $.
+  rmcs135.4 $e |- ( x e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 )
+    ) ) ) -> ( ( 1 / 2 ) <_ ( abs ` ( A + ( _i x. B ) ) ) /\ ( abs ` ( A + (
+    _i x. B ) ) ) <_ ( 2 x. ( 1 / 2 ) ) ) ) $.
+  rmcs135.5 $e |- ( x e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 )
+    ) ) ) -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ CC ) $.
+  rmcs135.6 $e |- ( x e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 )
+    ) ) ) -> ( A + ( _i x. B ) ) e. ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
+  $( Shared derivation using mpbird, ltletrd, 0red, a1i, abscld. $)
+  rmcs135 $p |- ( x e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2 ) )
+    ) ) -> ( A + ( _i x. B ) ) =/= 0 ) $=
+    vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
+      co cicc co wcel cA ci cB cmul co caddc co cc0 wne cc0 cA ci cB cmul co
+      caddc co cabs cfv clt wbr vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2
+      c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 c2 cdiv co cA ci cB
+      cmul co caddc co cabs cfv vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2
+      c1 c2 cdiv co cmul co caddc co cicc co wcel 0red c1 c2 cdiv co cr wcel
+      vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel rmcs135.1 a1i vx cv c1 c2 cdiv co cneg c1 c2 cdiv
+      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cA ci cB cmul co
+      caddc co rmcs135.2 abscld vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2
+      c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co rmcs135.3
+      rpgt0d vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul
+      co caddc co cicc co wcel c1 c2 cdiv co cA ci cB cmul co caddc co cabs
+      cfv cle wbr cA ci cB cmul co caddc co cabs cfv c2 c1 c2 cdiv co cmul co
+      cle wbr rmcs135.4 simpld ltletrd vx cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cA ci cB cmul co
+      caddc co cc wcel cA ci cB cmul co caddc co cc0 wne cc0 cA ci cB cmul co
+      caddc co cabs cfv clt wbr wb vx cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
+      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs cmin ccom cbl
+      cfv co cc cA ci cB cmul co caddc co rmcs135.5 rmcs135.6 sseldd cA ci cB
+      cmul co caddc co absgt0 syl mpbird $.
+$}
+
 
 ${
   $d z t $.
@@ -405,62 +396,39 @@ ${
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
       cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound1
-      rmrtsqunitpt vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co cicc co wcel vt cv ci c1 c2 cdiv co cneg cmul co
-      caddc co cc0 wne cc0 vt cv ci c1 c2 cdiv co cneg cmul co caddc co cabs
-      cfv clt wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel cc0 c1 c2 cdiv co vt cv ci c1 c2 cdiv co
-      cneg cmul co caddc co cabs cfv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 0red c1 c2 cdiv co
-      cr wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel halfre a1i vt cv c1 c2 cdiv co cneg c1 c2
-      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vt cv ci c1
-      c2 cdiv co cneg cmul co caddc co vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs cmin
-      ccom cbl cfv co cc vt cv ci c1 c2 cdiv co cneg cmul co caddc co cc0 c1
-      cabs cmin ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel rmdkbss a1i vt cv c1
-      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel vz vt cv ci c1 c2 cdiv co cneg cmul co caddc co vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      rmrtsqunitpt vt vt cv c1 c2 cdiv co cneg halfre vt cv c1 c2 cdiv co cneg
+      c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1
+      cabs cmin ccom cbl cfv co cc vt cv ci c1 c2 cdiv co cneg cmul co caddc
+      co cc0 c1 cabs cmin ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1
+      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel rmdkbss
+      a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel vz vt cv ci c1 c2 cdiv co cneg cmul co caddc co vt
+      cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
+      co cicc co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2
+      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp
+      wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul
+      co caddc co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1
+      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id
+      rmrtsqbound1 rmrtsqunitpt sseldd vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
       cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound1
-      rmrtsqunitpt sseldd abscld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld rpgt0d vt cv
-      c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel c1 c2 cdiv co vt cv ci c1 c2 cdiv co cneg cmul co caddc co
-      cabs cfv cle wbr vt cv ci c1 c2 cdiv co cneg cmul co caddc co cabs cfv
-      c2 c1 c2 cdiv co cmul co cle wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv
       vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
       caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv
       co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld
       vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel id rmrtsqside1 simpld ltletrd vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      vt cv ci c1 c2 cdiv co cneg cmul co caddc co cc wcel vt cv ci c1 c2 cdiv
-      co cneg cmul co caddc co cc0 wne cc0 vt cv ci c1 c2 cdiv co cneg cmul co
-      caddc co cabs cfv clt wbr wb vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs cmin ccom cbl
-      cfv co cc vt cv ci c1 c2 cdiv co cneg cmul co caddc co cc0 c1 cabs cmin
-      ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      vz vt cv ci c1 c2 cdiv co cneg cmul co caddc co vt cv c1 c2 cdiv co cneg
-      c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz c1
-      c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cicc co wcel id rmrtsqbound1 rmrtsqunitpt
-      sseldd vt cv ci c1 c2 cdiv co cneg cmul co caddc co absgt0 syl mpbird
-      eldifsnd rgen $.
+      caddc co cicc co wcel id rmrtsqside1 cc0 c1 cabs cmin ccom cbl cfv co cc
+      wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz vt cv ci c1 c2
+      cdiv co cneg cmul co caddc co vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz c1 c2 cdiv co vt
+      cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv
+      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld
+      vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel id rmrtsqbound1 rmrtsqunitpt rmcs135 eldifsnd rgen $.
   $( The top edge of the centered square of side length one lies in the
     punctured open disk. $)
   rmrtinside2 $p |- A. t e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2
@@ -480,22 +448,11 @@ ${
       cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
       c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld vt cv
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel id rmrtsqbound2 rmrtsqunitpt vt cv c1 c2 cdiv co cneg c1 c2
-      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vt cv ci c1
-      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cmul co caddc co cc0
-      wne cc0 vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cmul co caddc co cabs cfv clt wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 c2 cdiv co vt
-      cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cmul co caddc
-      co cabs cfv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel 0red c1 c2 cdiv co cr wcel vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel halfre a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cicc co wcel vt cv ci c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cmul co caddc co vt cv c1 c2 cdiv co cneg c1
-      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1
-      cabs cmin ccom cbl cfv co cc vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co cmul co caddc co cc0 c1 cabs cmin ccom cbl cfv co cc
+      cicc co wcel id rmrtsqbound2 rmrtsqunitpt vt vt cv c1 c2 cdiv co cneg c2
+      c1 c2 cdiv co cmul co caddc co halfre vt cv c1 c2 cdiv co cneg c1 c2
+      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs
+      cmin ccom cbl cfv co cc vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co
+      cmul co caddc co cmul co caddc co cc0 c1 cabs cmin ccom cbl cfv co cc
       wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
       caddc co cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz vt cv ci c1 c2
@@ -506,43 +463,27 @@ ${
       cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
       co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound2
-      rmrtsqunitpt sseldd abscld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv c1 c2
+      rmrtsqunitpt sseldd vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
+      cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co
+      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
+      1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
+      cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv vt cv c1 c2
       cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
       co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld rpgt0d vt cv
-      c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel c1 c2 cdiv co vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cmul co caddc co cabs cfv cle wbr vt cv ci c1 c2 cdiv
-      co cneg c2 c1 c2 cdiv co cmul co caddc co cmul co caddc co cabs cfv c2
-      c1 c2 cdiv co cmul co cle wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv
-      vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv
-      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld
-      vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel id rmrtsqside2 simpld ltletrd vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cmul co
-      caddc co cc wcel vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cmul co caddc co cc0 wne cc0 vt cv ci c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cmul co caddc co cabs cfv clt wbr wb vt cv
-      c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel cc0 c1 cabs cmin ccom cbl cfv co cc vt cv ci c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cmul co caddc co cc0 c1 cabs cmin
-      ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      vz vt cv ci c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cmul co
-      caddc co vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      id rmrtsqbound2 rmrtsqunitpt sseldd vt cv ci c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cmul co caddc co absgt0 syl mpbird eldifsnd
-      rgen $.
+      c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2
+      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
+      co wcel id rmrtsqside2 cc0 c1 cabs cmin ccom cbl cfv co cc wss vt cv c1
+      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
+      cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2
+      c1 c2 cdiv co cmul co caddc co cicc co wcel vz vt cv ci c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cmul co caddc co vt cv c1 c2 cdiv
+      co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co
+      wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
+      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv c1
+      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
+      cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound2
+      rmrtsqunitpt rmcs135 eldifsnd rgen $.
   $( The right edge of the centered square of side length one lies in the
     punctured open disk. $)
   rmrtinside3 $p |- A. t e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2
@@ -562,21 +503,10 @@ ${
       cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
       c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld vt cv
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel id rmrtsqbound3 rmrtsqunitpt vt cv c1 c2 cdiv co cneg c1 c2
-      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv
-      co cneg c2 c1 c2 cdiv co cmul co caddc co ci vt cv cmul co caddc co cc0
-      wne cc0 c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co ci vt cv
-      cmul co caddc co cabs cfv clt wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 c2 cdiv co c1
-      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co ci vt cv cmul co caddc
-      co cabs cfv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel 0red c1 c2 cdiv co cr wcel vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel halfre a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co ci vt cv cmul co caddc co vt cv c1 c2 cdiv co cneg
-      c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1
-      cabs cmin ccom cbl cfv co cc c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      cicc co wcel id rmrtsqbound3 rmrtsqunitpt vt c1 c2 cdiv co cneg c2 c1 c2
+      cdiv co cmul co caddc co vt cv halfre vt cv c1 c2 cdiv co cneg c1 c2
+      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs
+      cmin ccom cbl cfv co cc c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
       caddc co ci vt cv cmul co caddc co cc0 c1 cabs cmin ccom cbl cfv co cc
       wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
       caddc co cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
@@ -588,43 +518,27 @@ ${
       cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
       co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound3
-      rmrtsqunitpt sseldd abscld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld rpgt0d vt cv
-      c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel c1 c2 cdiv co c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co ci vt cv cmul co caddc co cabs cfv cle wbr c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co ci vt cv cmul co caddc co cabs cfv c2
-      c1 c2 cdiv co cmul co cle wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv
-      vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv
-      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld
-      vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel id rmrtsqside3 simpld ltletrd vt cv c1 c2 cdiv co
+      rmrtsqunitpt sseldd vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
+      cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co
       cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co ci vt cv cmul co
-      caddc co cc wcel c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co ci
-      vt cv cmul co caddc co cc0 wne cc0 c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co ci vt cv cmul co caddc co cabs cfv clt wbr wb vt cv c1
-      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel cc0 c1 cabs cmin ccom cbl cfv co cc c1 c2 cdiv co cneg c2
-      c1 c2 cdiv co cmul co caddc co ci vt cv cmul co caddc co cc0 c1 cabs
-      cmin ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel rmdkbss a1i vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel vz c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co ci vt cv
-      cmul co caddc co vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cicc co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2
+      1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
+      cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv vt cv c1 c2
       cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
       co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
       c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2
       cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel id rmrtsqbound3 rmrtsqunitpt sseldd c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co ci vt cv cmul co caddc co absgt0 syl mpbird
-      eldifsnd rgen $.
+      co wcel id rmrtsqside3 cc0 c1 cabs cmin ccom cbl cfv co cc wss vt cv c1
+      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
+      cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2
+      c1 c2 cdiv co cmul co caddc co cicc co wcel vz c1 c2 cdiv co cneg c2 c1
+      c2 cdiv co cmul co caddc co ci vt cv cmul co caddc co vt cv c1 c2 cdiv
+      co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co
+      wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
+      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv c1
+      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
+      cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound3
+      rmrtsqunitpt rmcs135 eldifsnd rgen $.
   $( The left edge of the centered square of side length one lies in the
     punctured open disk. $)
   rmrtinside4 $p |- A. t e. ( -u ( 1 / 2 ) [,] ( -u ( 1 / 2 ) + ( 2 x. ( 1 / 2
@@ -643,60 +557,37 @@ ${
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
       cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound4
-      rmrtsqunitpt vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co cicc co wcel c1 c2 cdiv co cneg ci vt cv cmul co
-      caddc co cc0 wne cc0 c1 c2 cdiv co cneg ci vt cv cmul co caddc co cabs
-      cfv clt wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel cc0 c1 c2 cdiv co c1 c2 cdiv co cneg ci vt
-      cv cmul co caddc co cabs cfv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 0red c1 c2 cdiv co cr
+      rmrtsqunitpt vt c1 c2 cdiv co cneg vt cv halfre vt cv c1 c2 cdiv co cneg
+      c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1
+      cabs cmin ccom cbl cfv co cc c1 c2 cdiv co cneg ci vt cv cmul co caddc
+      co cc0 c1 cabs cmin ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1
+      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel rmdkbss
+      a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel vz c1 c2 cdiv co cneg ci vt cv cmul co caddc co vt
+      cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
+      co cicc co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2
+      cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp
       wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul
-      co caddc co cicc co wcel halfre a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv
-      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co
-      cneg ci vt cv cmul co caddc co vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs cmin
-      ccom cbl cfv co cc c1 c2 cdiv co cneg ci vt cv cmul co caddc co cc0 c1
-      cabs cmin ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel rmdkbss a1i vt cv c1
-      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel vz c1 c2 cdiv co cneg ci vt cv cmul co caddc co vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      co caddc co cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1
+      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id
+      rmrtsqbound4 rmrtsqunitpt sseldd vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
       cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound4
-      rmrtsqunitpt sseldd abscld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg
-      c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld rpgt0d vt cv
-      c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel c1 c2 cdiv co c1 c2 cdiv co cneg ci vt cv cmul co caddc co
-      cabs cfv cle wbr c1 c2 cdiv co cneg ci vt cv cmul co caddc co cabs cfv
-      c2 c1 c2 cdiv co cmul co cle wbr vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
       cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c2 cdiv co vt cv
       vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
       caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv
       co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld
       vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel id rmrtsqside4 simpld ltletrd vt cv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      c1 c2 cdiv co cneg ci vt cv cmul co caddc co cc wcel c1 c2 cdiv co cneg
-      ci vt cv cmul co caddc co cc0 wne cc0 c1 c2 cdiv co cneg ci vt cv cmul
-      co caddc co cabs cfv clt wbr wb vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cc0 c1 cabs cmin
-      ccom cbl cfv co cc c1 c2 cdiv co cneg ci vt cv cmul co caddc co cc0 c1
-      cabs cmin ccom cbl cfv co cc wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel rmdkbss a1i vt cv c1
-      c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel vz c1 c2 cdiv co cneg ci vt cv cmul co caddc co vt cv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel vz c1 c2 cdiv co vt cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel c1 c1 crp wcel vt cv
-      c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
-      cicc co wcel 1rp a1i rphalfcld vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel id rmrtsqbound4
-      rmrtsqunitpt sseldd c1 c2 cdiv co cneg ci vt cv cmul co caddc co absgt0
-      syl mpbird eldifsnd rgen $.
+      caddc co cicc co wcel id rmrtsqside4 cc0 c1 cabs cmin ccom cbl cfv co cc
+      wss vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel rmdkbss a1i vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz c1 c2 cdiv co
+      cneg ci vt cv cmul co caddc co vt cv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz c1 c2 cdiv co vt
+      cv vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel c1 c1 crp wcel vt cv c1 c2 cdiv co cneg c1 c2 cdiv
+      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel 1rp a1i rphalfcld
+      vt cv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
+      caddc co cicc co wcel id rmrtsqbound4 rmrtsqunitpt rmcs135 eldifsnd rgen $.
 $}

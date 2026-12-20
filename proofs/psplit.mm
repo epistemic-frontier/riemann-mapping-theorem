@@ -58,28 +58,25 @@ ${
       co cmul co cmpt cmpt cfv cfv c1 c2 cdiv co cX cF cfv vy cv cexp co cmul
       co wph vy cv cn wcel wa vn vy cv cX vn cv vi cn va cA c1 c2 cdiv co va
       cv cF cfv vi cv cexp co cmul co cmpt cmpt cfv cfv cX vy cv vi cn va cA
-      c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cfv cfv cn vn
-      cn cX vn cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co
-      cmpt cmpt cfv cfv cmpt cvv vn cn cX vn cv vi cn va cA c1 c2 cdiv co va
-      cv cF cfv vi cv cexp co cmul co cmpt cmpt cfv cfv cmpt eqid vn cv vy cv
-      wceq cX vn cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul
-      co cmpt cmpt cfv vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp
-      co cmul co cmpt cmpt cfv vn cv vy cv vi cn va cA c1 c2 cdiv co va cv cF
-      cfv vi cv cexp co cmul co cmpt cmpt fveq2 fveq1d wph vy cv cn wcel simpr
-      cX vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co
-      cmpt cmpt cfv cfv cvv wcel wph vy cv cn wcel wa cX vy cv vi cn va cA c1
-      c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cfv fvex a1i
-      fvmptd3 wph vy cv cn wcel wa cA vi cF vy cv cX vr va wph cA ccnfld ctopn
-      cfv wcel vy cv cn wcel rmanpl0.1 adantr wph cF cc0 vr cv cfv cc0 wceq cA
-      cc vr cv cdv co cdm wss wa vr cc cA cmap co crab wcel vy cv cn wcel
-      rmanpl0.2 adantr wph cX cA wcel vy cv cn wcel rmanpl0.5 adantr wph vy cv
-      cn wcel simpr rmanpsv eqtrd rmanpowlim wph cc0 cc wcel cX cA wcel cX cA
-      cc0 csn cxp cfv cc0 wceq wph 0cnd rmanpl0.5 cA cc0 cX cc fvconst2g
-      syl2anc breqtrrd rmanpl0.4 rmexevalsub wph cc0 cc wcel cX cA wcel cX cA
-      cc0 csn cxp cfv cc0 wceq wph 0cnd rmanpl0.5 cA cc0 cX cc fvconst2g
-      syl2anc breqtrd cX cW cfv cc0 vn cn cX vn cv vi cn va cA c1 c2 cdiv co
-      va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv cfv cmpt
-      climuni syl2anc $.
+      c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cfv cfv cn
+      cvv vn cv vy cv wceq cX vn cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi
+      cv cexp co cmul co cmpt cmpt cfv vy cv vi cn va cA c1 c2 cdiv co va cv
+      cF cfv vi cv cexp co cmul co cmpt cmpt cfv vn cv vy cv vi cn va cA c1 c2
+      cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt fveq2 fveq1d wph vy
+      cv cn wcel simpr cX vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv
+      cexp co cmul co cmpt cmpt cfv cfv cvv wcel wph vy cv cn wcel wa cX vy cv
+      vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt
+      cfv fvex a1i rmctrl208 wph vy cv cn wcel wa cA vi cF vy cv cX vr va wph
+      cA ccnfld ctopn cfv wcel vy cv cn wcel rmanpl0.1 adantr wph cF cc0 vr cv
+      cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc cA cmap co crab wcel vy
+      cv cn wcel rmanpl0.2 adantr wph cX cA wcel vy cv cn wcel rmanpl0.5
+      adantr wph vy cv cn wcel simpr rmanpsv eqtrd rmanpowlim wph cc0 cc wcel
+      cX cA wcel cX cA cc0 csn cxp cfv cc0 wceq wph 0cnd rmanpl0.5 cA cc0 cX
+      cc fvconst2g syl2anc breqtrrd rmanpl0.4 rmexevalsub wph cc0 cc wcel cX
+      cA wcel cX cA cc0 csn cxp cfv cc0 wceq wph 0cnd rmanpl0.5 cA cc0 cX cc
+      fvconst2g syl2anc breqtrd cX cW cfv cc0 vn cn cX vn cv vi cn va cA c1 c2
+      cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv cfv
+      cmpt climuni syl2anc $.
 $}
 
 ${
@@ -156,19 +153,16 @@ ${
       cv cn wcel wa vn vy cv cX vn cv vi cn va cA c1 c2 cdiv co va cv cF cfv
       vi cv cexp co cmul co cmpt cmpt cK ccom cfv cfv cX vy cv vi cn va cA c1
       c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv cfv
-      cn vn cn cX vn cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co
-      cmul co cmpt cmpt cK ccom cfv cfv cmpt cvv vn cn cX vn cv vi cn va cA c1
-      c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv cfv
-      cmpt eqid vn cv vy cv wceq cX vn cv vi cn va cA c1 c2 cdiv co va cv cF
-      cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv vy cv vi cn va cA c1 c2
-      cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv vn cv
-      vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt
-      cmpt cK ccom fveq2 fveq1d wph vy cv cn wcel simpr cX vy cv vi cn va cA
-      c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv
-      cfv cvv wcel wph vy cv cn wcel wa cX vy cv vi cn va cA c1 c2 cdiv co va
-      cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv fvex a1i fvmptd3
-      wph vy cv cn wcel wa cX vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi
-      cv cexp co cmul co cmpt cmpt cK ccom cfv vy cv cK cfv vi cn va cA c1 c2
+      cn cvv vn cv vy cv wceq cX vn cv vi cn va cA c1 c2 cdiv co va cv cF cfv
+      vi cv cexp co cmul co cmpt cmpt cK ccom cfv vy cv vi cn va cA c1 c2 cdiv
+      co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv vn cv vy cv
+      vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt
+      cK ccom fveq2 fveq1d wph vy cv cn wcel simpr cX vy cv vi cn va cA c1 c2
+      cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv cfv cvv
+      wcel wph vy cv cn wcel wa cX vy cv vi cn va cA c1 c2 cdiv co va cv cF
+      cfv vi cv cexp co cmul co cmpt cmpt cK ccom cfv fvex a1i rmctrl208 wph
+      vy cv cn wcel wa cX vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv
+      cexp co cmul co cmpt cmpt cK ccom cfv vy cv cK cfv vi cn va cA c1 c2
       cdiv co va cv cF cfv vi cv cexp co cmul co cmpt cmpt cfv wph vy cv cn
       wcel wa cn cn vy cv vi cn va cA c1 c2 cdiv co va cv cF cfv vi cv cexp co
       cmul co cmpt cmpt cK wph vy cv cn wcel wa cn cn cK wf vn cv c1 caddc co
@@ -194,26 +188,23 @@ ${
       co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa vy cv cn
       wcel rmanpl1.4 adantr simpld wph vy cv cn wcel simpr ffvelcdmd rmanpowa
       wph vy cv cn wcel wa c1 c2 cdiv co cX cF cfv cabs cfv vy cv cK cfv cexp
-      co cmul co c1 c2 cdiv co c1 cmul co c1 c2 cdiv co wph vy cv cn wcel wa
-      cX cF cfv cabs cfv vy cv cK cfv cexp co c1 c1 c2 cdiv co cmul wph vy cv
-      cn wcel wa cX cF cfv cabs cfv vy cv cK cfv cexp co c1 vy cv cK cfv cexp
-      co c1 wph vy cv cn wcel wa cX cF cfv cabs cfv c1 vy cv cK cfv cexp wph
-      cX cF cfv cabs cfv c1 wceq vy cv cn wcel rmanpl1.7 adantr oveq1d wph vy
-      cv cn wcel wa vy cv cK cfv cz wcel c1 vy cv cK cfv cexp co c1 wceq wph
-      vy cv cn wcel wa vy cv cK cfv wph vy cv cn wcel wa cn cn vy cv cK wph vy
-      cv cn wcel wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral wph cn cn cK wf vn cv c1 caddc co cK cfv vn
-      cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa vy cv cn wcel rmanpl1.4
-      adantr simpld wph vy cv cn wcel simpr ffvelcdmd nnzd vy cv cK cfv 1exp
-      syl eqtrd oveq2d wph vy cv cn wcel wa c1 c2 cdiv co c1 c2 cdiv co cc
-      wcel wph vy cv cn wcel wa halfcn a1i mulridd eqtrd 3eqtrd eqtr4d climabs
-      wph c1 c2 cdiv co vy cn c1 c2 cdiv co csn cxp c1 cvv cn nnuz c1 cz wcel
-      wph 1z a1i cn c1 c2 cdiv co csn cxp cvv wcel wph cn c1 c2 cdiv co csn
-      nnex c1 c2 cdiv co snex xpex a1i c1 c2 cdiv co cc wcel wph halfcn a1i
-      wph vy cv cn wcel wa c1 c2 cdiv co cc wcel vy cv cn wcel vy cv cn c1 c2
-      cdiv co csn cxp cfv c1 c2 cdiv co wceq c1 c2 cdiv co cc wcel wph vy cv
-      cn wcel wa halfcn a1i wph vy cv cn wcel simpr cn c1 c2 cdiv co vy cv cc
-      fvconst2g syl2anc climconst cX cW cfv cabs cfv c1 c2 cdiv co cn c1 c2
+      co cmul c1 c1 c2 cdiv co wph vy cv cn wcel wa cX cF cfv cabs cfv vy cv
+      cK cfv cexp c1 c1 wph cX cF cfv cabs cfv c1 wceq vy cv cn wcel rmanpl1.7
+      adantr wph vy cv cn wcel wa vy cv cK cfv cz wcel c1 vy cv cK cfv cexp co
+      c1 wceq wph vy cv cn wcel wa vy cv cK cfv wph vy cv cn wcel wa cn cn vy
+      cv cK wph vy cv cn wcel wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK
+      cfv c1 caddc co cuz cfv wcel vn cn wral wph cn cn cK wf vn cv c1 caddc
+      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa vy cv cn
+      wcel rmanpl1.4 adantr simpld wph vy cv cn wcel simpr ffvelcdmd nnzd vy
+      cv cK cfv 1exp syl rmut248 wph vy cv cn wcel wa c1 c2 cdiv co c1 c2 cdiv
+      co cc wcel wph vy cv cn wcel wa halfcn a1i mulridd rmcs300 3eqtrd eqtr4d
+      climabs wph c1 c2 cdiv co vy cn c1 c2 cdiv co csn cxp c1 cvv cn nnuz c1
+      cz wcel wph 1z a1i cn c1 c2 cdiv co csn cxp cvv wcel wph cn c1 c2 cdiv
+      co csn nnex c1 c2 cdiv co snex xpex a1i c1 c2 cdiv co cc wcel wph halfcn
+      a1i wph vy cv cn wcel wa c1 c2 cdiv co cc wcel vy cv cn wcel vy cv cn c1
+      c2 cdiv co csn cxp cfv c1 c2 cdiv co wceq c1 c2 cdiv co cc wcel wph vy
+      cv cn wcel wa halfcn a1i wph vy cv cn wcel simpr cn c1 c2 cdiv co vy cv
+      cc fvconst2g syl2anc climconst cX cW cfv cabs cfv c1 c2 cdiv co cn c1 c2
       cdiv co csn cxp climuni syl2anc $.
 $}
 

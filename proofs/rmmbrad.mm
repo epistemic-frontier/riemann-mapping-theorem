@@ -3,12 +3,18 @@
     c3 c1 cexp co c3 c1 c2 cdiv co cdiv c3 cc wcel c3 c1 cexp co c3 wceq 3cn
       c3 exp1 ax-mp oveq2i $.
 ${
+  $( Shared derivation using elrpd, a1i, halfre, a1i, halfgt0. $)
+  rmut084 $p |- ( ph -> ( 1 / 2 ) e. RR+ ) $=
+    wph c1 c2 cdiv co c1 c2 cdiv co cr wcel wph halfre a1i cc0 c1 c2 cdiv co
+      clt wbr wph halfgt0 a1i elrpd $.
+$}
+
+${
   rmmbrads.1 $e |- ( ph -> N e. NN ) $.
   $( Every radius in the sequence is strictly positive. $)
   rmmbrads $p |- ( ph -> ( ( 1 / 2 ) / ( 3 ^ N ) ) e. RR+ ) $=
-    wph c1 c2 cdiv co c3 cN cexp co wph c1 c2 cdiv co c1 c2 cdiv co cr wcel
-      wph halfre a1i cc0 c1 c2 cdiv co clt wbr wph halfgt0 a1i elrpd wph c3 cN
-      c3 crp wcel wph 3rp a1i wph cN rmmbrads.1 nnzd rpexpcld rpdivcld $.
+    wph c1 c2 cdiv co c3 cN cexp co wph rmut084 wph c3 cN c3 crp wcel wph 3rp
+      a1i wph cN rmmbrads.1 nnzd rpexpcld rpdivcld $.
   $( The geometric radii do not exceed the outer radius. $)
   rmmbradle $p |- ( ph -> ( ( 1 / 2 ) / ( 3 ^ N ) ) <_ ( 1 / 2 ) ) $=
     wph c1 c2 cdiv co c3 cN cexp co cdiv co c1 c2 cdiv co c1 cdiv co c1 c2
@@ -44,31 +50,24 @@ ${
       wrex cE crp wcel c1 c2 cdiv co cE cdiv co cr wcel c3 cr wcel c1 c3 clt
       wbr c1 c2 cdiv co cE cdiv co c3 vn cv cexp co clt wbr vn cn wrex cE crp
       wcel c1 c2 cdiv co cE cdiv co cE crp wcel c1 c2 cdiv co cE cE crp wcel
-      c1 c2 cdiv co c1 c2 cdiv co cr wcel cE crp wcel halfre a1i cc0 c1 c2
-      cdiv co clt wbr cE crp wcel halfgt0 a1i elrpd cE crp wcel id rpdivcld
-      rpred c3 cr wcel cE crp wcel 3re a1i c1 c3 clt wbr cE crp wcel 1lt3 a1i
-      c1 c2 cdiv co cE cdiv co c3 vn expnbnd syl3anc cE crp wcel c1 c2 cdiv co
-      cE cdiv co c3 vn cv cexp co clt wbr c1 c2 cdiv co c3 vn cv cexp co cdiv
-      co cE clt wbr vn cn cE crp wcel vn cv cn wcel wa c1 c2 cdiv co cE cdiv
-      co c3 vn cv cexp co clt wbr c1 c2 cdiv co c3 vn cv cexp co cdiv co c1 c2
-      cdiv co c1 c2 cdiv co cE cdiv co cdiv co clt wbr c1 c2 cdiv co c3 vn cv
-      cexp co cdiv co cE clt wbr cE crp wcel vn cv cn wcel wa c1 c2 cdiv co cE
-      cdiv co c3 vn cv cexp co c1 c2 cdiv co cE crp wcel c1 c2 cdiv co cE cdiv
-      co crp wcel vn cv cn wcel cE crp wcel c1 c2 cdiv co cE cE crp wcel c1 c2
-      cdiv co c1 c2 cdiv co cr wcel cE crp wcel halfre a1i cc0 c1 c2 cdiv co
-      clt wbr cE crp wcel halfgt0 a1i elrpd cE crp wcel id rpdivcld adantr cE
+      rmut084 cE crp wcel id rpdivcld rpred c3 cr wcel cE crp wcel 3re a1i c1
+      c3 clt wbr cE crp wcel 1lt3 a1i c1 c2 cdiv co cE cdiv co c3 vn expnbnd
+      syl3anc cE crp wcel c1 c2 cdiv co cE cdiv co c3 vn cv cexp co clt wbr c1
+      c2 cdiv co c3 vn cv cexp co cdiv co cE clt wbr vn cn cE crp wcel vn cv
+      cn wcel wa c1 c2 cdiv co cE cdiv co c3 vn cv cexp co clt wbr c1 c2 cdiv
+      co c3 vn cv cexp co cdiv co c1 c2 cdiv co c1 c2 cdiv co cE cdiv co cdiv
+      co clt wbr c1 c2 cdiv co c3 vn cv cexp co cdiv co cE clt wbr cE crp wcel
+      vn cv cn wcel wa c1 c2 cdiv co cE cdiv co c3 vn cv cexp co c1 c2 cdiv co
+      cE crp wcel c1 c2 cdiv co cE cdiv co crp wcel vn cv cn wcel cE crp wcel
+      c1 c2 cdiv co cE cE crp wcel rmut084 cE crp wcel id rpdivcld adantr cE
       crp wcel vn cv cn wcel wa c3 vn cv c3 crp wcel cE crp wcel vn cv cn wcel
       wa 3rp a1i cE crp wcel vn cv cn wcel wa vn cv cE crp wcel vn cv cn wcel
-      simpr nnzd rpexpcld cE crp wcel vn cv cn wcel wa c1 c2 cdiv co c1 c2
-      cdiv co cr wcel cE crp wcel vn cv cn wcel wa halfre a1i cc0 c1 c2 cdiv
-      co clt wbr cE crp wcel vn cv cn wcel wa halfgt0 a1i elrpd ltdiv2d cE crp
+      simpr nnzd rpexpcld cE crp wcel vn cv cn wcel wa rmut084 ltdiv2d cE crp
       wcel vn cv cn wcel wa c1 c2 cdiv co c1 c2 cdiv co cE cdiv co cdiv co cE
       c1 c2 cdiv co c3 vn cv cexp co cdiv co clt cE crp wcel vn cv cn wcel wa
       c1 c2 cdiv co cE c1 c2 cdiv co cc wcel cE crp wcel vn cv cn wcel wa
       halfcn a1i cE crp wcel vn cv cn wcel wa cE cE crp wcel vn cv cn wcel
       simpl rpcnd cE crp wcel vn cv cn wcel wa c1 c2 cdiv co cE crp wcel vn cv
-      cn wcel wa c1 c2 cdiv co c1 c2 cdiv co cr wcel cE crp wcel vn cv cn wcel
-      wa halfre a1i cc0 c1 c2 cdiv co clt wbr cE crp wcel vn cv cn wcel wa
-      halfgt0 a1i elrpd rpne0d cE crp wcel vn cv cn wcel wa cE cE crp wcel vn
+      cn wcel wa rmut084 rpne0d cE crp wcel vn cv cn wcel wa cE cE crp wcel vn
       cv cn wcel simpl rpne0d ddcand breq2d bitrd rexbidva mpbid syl $.
 $}

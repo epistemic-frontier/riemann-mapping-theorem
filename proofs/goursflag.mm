@@ -1,3 +1,79 @@
+
+${
+  $d A w $.
+  $d A x $.
+  $d A y $.
+  $d A z $.
+  $d B w $.
+  $d B x $.
+  $d B y $.
+  $d B z $.
+  $d C w $.
+  $d C x $.
+  $d C y $.
+  $d C z $.
+  $d D w $.
+  $d D y $.
+  $d D z $.
+  $d R w $.
+  $d R y $.
+  $d R z $.
+  $d S w $.
+  $d S y $.
+  $d S z $.
+  $d ch w $.
+  $d ch y $.
+  $d ch z $.
+  $d w x $.
+  $d w y $.
+  $d w z $.
+  $d x y $.
+  $d x z $.
+  $d y z $.
+  rmwide053.1 $e |- ( ps -> A e. RR ) $.
+  rmwide053.2 $e |- ( ps -> B e. RR ) $.
+  rmwide053.3 $e |- ( ps -> C e. RR+ ) $.
+  rmwide053.4 $e |- ( y = A -> ( ph <-> th ) ) $.
+  rmwide053.5 $e |- ( y = A -> P = T ) $.
+  rmwide053.6 $e |- ( y = A -> Q = Q ) $.
+  rmwide053.7 $e |- ( z = B -> ( th <-> ta ) ) $.
+  rmwide053.8 $e |- ( z = B -> T = U ) $.
+  rmwide053.9 $e |- ( z = B -> Q = Q ) $.
+  rmwide053.10 $e |- ( w = C -> ( ta <-> ch ) ) $.
+  rmwide053.11 $e |- ( w = C -> U = R ) $.
+  rmwide053.12 $e |- ( w = C -> Q = S ) $.
+  $( Shared derivation using bitrid, eleq1i, df-ot, syl3anc, eloprabg. $)
+  rmwide053 $p |- ( ps -> ( <. A , B , C >. e. { <. <. y , z >. , w >. | ( { x
+    e. CC | ph } C_ D /\ -. ( abs ` P ) <_ Q ) } <-> ( { x e. CC | ch } C_ D
+    /\ -. ( abs ` R ) <_ S ) ) ) $=
+    cA cB cC cotp wph vx cc crab cD wss cP cabs cfv cQ cle wbr wn wa vy vz vw
+      coprab wcel cA cB cop cC cop wph vx cc crab cD wss cP cabs cfv cQ cle
+      wbr wn wa vy vz vw coprab wcel wps wch vx cc crab cD wss cR cabs cfv cS
+      cle wbr wn wa cA cB cC cotp cA cB cop cC cop wph vx cc crab cD wss cP
+      cabs cfv cQ cle wbr wn wa vy vz vw coprab cA cB cC df-ot eleq1i wps cA
+      cr wcel cB cr wcel cC crp wcel cA cB cop cC cop wph vx cc crab cD wss cP
+      cabs cfv cQ cle wbr wn wa vy vz vw coprab wcel wch vx cc crab cD wss cR
+      cabs cfv cS cle wbr wn wa wb rmwide053.1 rmwide053.2 rmwide053.3 wph vx
+      cc crab cD wss cP cabs cfv cQ cle wbr wn wa wth vx cc crab cD wss cT
+      cabs cfv cQ cle wbr wn wa wta vx cc crab cD wss cU cabs cfv cQ cle wbr
+      wn wa wch vx cc crab cD wss cR cabs cfv cS cle wbr wn wa vy vz vw cA cB
+      cC cr cr crp vy cv cA wceq wph vx cc crab cD wss wth vx cc crab cD wss
+      cP cabs cfv cQ cle wbr wn cT cabs cfv cQ cle wbr wn vy cv cA wceq wph vx
+      cc crab wth vx cc crab cD vy cv cA wceq wph wth vx cc rmwide053.4
+      rabbidv sseq1d vy cv cA wceq cP cabs cfv cQ cle wbr cT cabs cfv cQ cle
+      wbr vy cv cA wceq cP cabs cT cQ cQ cle rmwide053.5 rmwide053.6 rmrg379
+      notbid anbi12d vz cv cB wceq wth vx cc crab cD wss wta vx cc crab cD wss
+      cT cabs cfv cQ cle wbr wn cU cabs cfv cQ cle wbr wn vz cv cB wceq wth vx
+      cc crab wta vx cc crab cD vz cv cB wceq wth wta vx cc rmwide053.7
+      rabbidv sseq1d vz cv cB wceq cT cabs cfv cQ cle wbr cU cabs cfv cQ cle
+      wbr vz cv cB wceq cT cabs cU cQ cQ cle rmwide053.8 rmwide053.9 rmrg379
+      notbid anbi12d vw cv cC wceq wta vx cc crab cD wss wch vx cc crab cD wss
+      cU cabs cfv cQ cle wbr wn cR cabs cfv cS cle wbr wn vw cv cC wceq wta vx
+      cc crab wch vx cc crab cD vw cv cC wceq wta wch vx cc rmwide053.10
+      rabbidv sseq1d vw cv cC wceq cU cabs cfv cQ cle wbr cR cabs cfv cS cle
+      wbr vw cv cC wceq cU cabs cR cQ cS cle rmwide053.11 rmwide053.12 rmrg379
+      notbid anbi12d eloprabg syl3anc bitrid $.
+$}
 ${
   $d i j h t z $.
   $d i F $.
@@ -47,486 +123,101 @@ ${
     ) ) ( F ` ( t + ( _i x. ( Y + R ) ) ) ) _d t ) + ( _i x. ( S. ( Y [,] ( Y
     + R ) ) ( F ` ( ( X + R ) + ( _i x. t ) ) ) _d t - S. ( Y [,] ( Y + R ) )
     ( F ` ( X + ( _i x. t ) ) ) _d t ) ) ) ) <_ ( T x. ( R ^ 2 ) ) ) ) ) $=
-    cX cY cR cotp vz cv cre cfv vi cv vi cv vh cv caddc co cicc co wcel vz cv
-      cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cc crab cA wss vt
-      vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF
-      cfv citg vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv
-      caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv
-      caddc co cicc co vi cv vh cv caddc co ci vt cv cmul co caddc co cF cfv
-      citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul co caddc
-      co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp co
-      cmul co cle wbr wn wa vi vj vh coprab wcel cX cY cop cR cop vz cv cre
-      cfv vi cv vi cv vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj cv vh
-      cv caddc co cicc co wcel wa vz cc crab cA wss vt vi cv vi cv vh cv caddc
-      co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt vi cv vi cv vh
-      cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF
-      cfv citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co vi cv vh cv
-      caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv
-      caddc co cicc co vi cv ci vt cv cmul co caddc co cF cfv citg cmin co
-      cmul co caddc co cabs cfv cT vh cv c2 cexp co cmul co cle wbr wn wa vi
-      vj vh coprab wcel wph vz cv cre cfv cX cX cR caddc co cicc co wcel vz cv
-      cim cfv cY cY cR caddc co cicc co wcel wa vz cc crab cA wss vt cX cX cR
-      caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX cR
-      caddc co cicc co vt cv ci cY cR caddc co cmul co caddc co cF cfv citg
-      cmin co ci vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co
-      caddc co cF cfv citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT cR c2 cexp co
-      cmul co cle wbr wn wa cX cY cR cotp cX cY cop cR cop vz cv cre cfv vi cv
-      vi cv vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj cv vh cv caddc
-      co cicc co wcel wa vz cc crab cA wss vt vi cv vi cv vh cv caddc co cicc
-      co vt cv ci vj cv cmul co caddc co cF cfv citg vt vi cv vi cv vh cv
-      caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv
-      citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co vi cv vh cv caddc
-      co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co
-      cicc co vi cv ci vt cv cmul co caddc co cF cfv citg cmin co cmul co
-      caddc co cabs cfv cT vh cv c2 cexp co cmul co cle wbr wn wa vi vj vh
-      coprab cX cY cR df-ot eleq1i wph cX cr wcel cY cr wcel cR crp wcel cX cY
-      cop cR cop vz cv cre cfv vi cv vi cv vh cv caddc co cicc co wcel vz cv
-      cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cc crab cA wss vt
-      vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF
-      cfv citg vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv
-      caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv
-      caddc co cicc co vi cv vh cv caddc co ci vt cv cmul co caddc co cF cfv
-      citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul co caddc
-      co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp co
-      cmul co cle wbr wn wa vi vj vh coprab wcel vz cv cre cfv cX cX cR caddc
-      co cicc co wcel vz cv cim cfv cY cY cR caddc co cicc co wcel wa vz cc
-      crab cA wss vt cX cX cR caddc co cicc co vt cv ci cY cmul co caddc co cF
-      cfv citg vt cX cX cR caddc co cicc co vt cv ci cY cR caddc co cmul co
-      caddc co cF cfv citg cmin co ci vt cY cY cR caddc co cicc co cX cR caddc
-      co ci vt cv cmul co caddc co cF cfv citg vt cY cY cR caddc co cicc co cX
-      ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc co cabs cfv
-      cT cR c2 cexp co cmul co cle wbr wn wa wb rmgoursflag.1 rmgoursflag.2
-      rmgoursflag.3 vz cv cre cfv vi cv vi cv vh cv caddc co cicc co wcel vz
-      cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cc crab cA wss
-      vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF
-      cfv citg vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv
-      caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv
-      caddc co cicc co vi cv vh cv caddc co ci vt cv cmul co caddc co cF cfv
-      citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul co caddc
-      co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp co
-      cmul co cle wbr wn wa vz cv cre cfv cX cX vh cv caddc co cicc co wcel vz
-      cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cc crab cA wss
-      vt cX cX vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv
-      citg vt cX cX vh cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul
-      co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co
-      cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv
-      vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co
-      cmul co caddc co cabs cfv cT vh cv c2 cexp co cmul co cle wbr wn wa vz
-      cv cre cfv cX cX vh cv caddc co cicc co wcel vz cv cim cfv cY cY vh cv
-      caddc co cicc co wcel wa vz cc crab cA wss vt cX cX vh cv caddc co cicc
-      co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh cv caddc co cicc
-      co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv citg cmin co ci vt
-      cY cY vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co
-      cF cfv citg vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc co
-      cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp co cmul
-      co cle wbr wn wa vz cv cre cfv cX cX cR caddc co cicc co wcel vz cv cim
-      cfv cY cY cR caddc co cicc co wcel wa vz cc crab cA wss vt cX cX cR
-      caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX cR
-      caddc co cicc co vt cv ci cY cR caddc co cmul co caddc co cF cfv citg
-      cmin co ci vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co
-      caddc co cF cfv citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT cR c2 cexp co
-      cmul co cle wbr wn wa vi vj vh cX cY cR cr cr crp vi cv cX wceq vz cv
-      cre cfv vi cv vi cv vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj
-      cv vh cv caddc co cicc co wcel wa vz cc crab cA wss vz cv cre cfv cX cX
-      vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj cv vh cv caddc co
-      cicc co wcel wa vz cc crab cA wss vt vi cv vi cv vh cv caddc co cicc co
-      vt cv ci vj cv cmul co caddc co cF cfv citg vt vi cv vi cv vh cv caddc
-      co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv citg
-      cmin co ci vt vj cv vj cv vh cv caddc co cicc co vi cv vh cv caddc co ci
-      vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co cicc co
-      vi cv ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc co
-      cabs cfv cT vh cv c2 cexp co cmul co cle wbr wn vt cX cX vh cv caddc co
-      cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc
-      co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv citg
-      cmin co ci vt vj cv vj cv vh cv caddc co cicc co cX vh cv caddc co ci vt
-      cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co cicc co cX
-      ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc co cabs cfv
-      cT vh cv c2 cexp co cmul co cle wbr wn vi cv cX wceq vz cv cre cfv vi cv
-      vi cv vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj cv vh cv caddc
-      co cicc co wcel wa vz cc crab vz cv cre cfv cX cX vh cv caddc co cicc co
-      wcel vz cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cc crab
-      cA vi cv cX wceq vz cv cre cfv vi cv vi cv vh cv caddc co cicc co wcel
-      vz cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cv cre cfv
-      cX cX vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj cv vh cv caddc
-      co cicc co wcel wa vz cc vi cv cX wceq vz cv cre cfv vi cv vi cv vh cv
-      caddc co cicc co wcel vz cv cre cfv cX cX vh cv caddc co cicc co wcel vz
-      cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel vz cv cim cfv vj cv
-      vj cv vh cv caddc co cicc co wcel vi cv cX wceq vi cv vi cv vh cv caddc
-      co cicc co cX cX vh cv caddc co cicc co vz cv cre cfv vi cv cX wceq vi
-      cv cX vi cv vh cv caddc co cX vh cv caddc co cicc vi cv cX wceq id vi cv
-      cX wceq vi cv cX vh cv vh cv caddc vi cv cX wceq id vh cv vh cv wceq vi
-      cv cX wceq vh cv eqid a1i oveq12d oveq12d eleq2d vi cv cX wceq vj cv vj
-      cv vh cv caddc co cicc co vj cv vj cv vh cv caddc co cicc co vz cv cim
-      cfv vi cv cX wceq vj cv vj cv vj cv vh cv caddc co vj cv vh cv caddc co
-      cicc vj cv vj cv wceq vi cv cX wceq vj cv eqid a1i vi cv cX wceq vj cv
-      vj cv vh cv vh cv caddc vj cv vj cv wceq vi cv cX wceq vj cv eqid a1i vh
-      cv vh cv wceq vi cv cX wceq vh cv eqid a1i oveq12d oveq12d eleq2d
-      anbi12d rabbidv sseq1d vi cv cX wceq vt vi cv vi cv vh cv caddc co cicc
-      co vt cv ci vj cv cmul co caddc co cF cfv citg vt vi cv vi cv vh cv
-      caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv
-      citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co vi cv vh cv caddc
-      co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co
-      cicc co vi cv ci vt cv cmul co caddc co cF cfv citg cmin co cmul co
-      caddc co cabs cfv cT vh cv c2 cexp co cmul co cle wbr vt cX cX vh cv
-      caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt cX cX vh
-      cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF
-      cfv citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co cX vh cv caddc
-      co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co
-      cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc
-      co cabs cfv cT vh cv c2 cexp co cmul co cle wbr vi cv cX wceq vt vi cv
-      vi cv vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg
-      vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul
-      co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co
-      vi cv vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj
-      cv vh cv caddc co cicc co vi cv ci vt cv cmul co caddc co cF cfv citg
-      cmin co cmul co caddc co cabs cfv vt cX cX vh cv caddc co cicc co vt cv
-      ci vj cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt
-      cv ci vj cv vh cv caddc co cmul co caddc co cF cfv citg cmin co ci vt vj
-      cv vj cv vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc
-      co cF cfv citg vt vj cv vj cv vh cv caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp
-      co cmul co cT vh cv c2 cexp co cmul co cle vi cv cX wceq vt vi cv vi cv
-      vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt vi
-      cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co
-      caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co vi
-      cv vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv
-      vh cv caddc co cicc co vi cv ci vt cv cmul co caddc co cF cfv citg cmin
-      co cmul co caddc co vt cX cX vh cv caddc co cicc co vt cv ci vj cv cmul
-      co caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci vj cv
-      vh cv caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh
-      cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv
-      citg vt vj cv vj cv vh cv caddc co cicc co cX ci vt cv cmul co caddc co
-      cF cfv citg cmin co cmul co caddc co cabs vi cv cX wceq vt vi cv vi cv
-      vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt vi
-      cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co
-      caddc co cF cfv citg cmin co vt cX cX vh cv caddc co cicc co vt cv ci vj
-      cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci
-      vj cv vh cv caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj
-      cv vh cv caddc co cicc co vi cv vh cv caddc co ci vt cv cmul co caddc co
-      cF cfv citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co ci vt vj cv vj cv vh cv caddc co
-      cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv
-      vj cv vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg
-      cmin co cmul co caddc vi cv cX wceq vt vi cv vi cv vh cv caddc co cicc
-      co vt cv ci vj cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc co
-      cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt vi cv vi cv vh cv
-      caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv
-      citg vt cX cX vh cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul
-      co caddc co cF cfv citg cmin vi cv cX wceq vt vi cv vi cv vh cv caddc co
-      cicc co cX cX vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF
-      cfv vt cv ci vj cv cmul co caddc co cF cfv vi cv cX wceq vi cv cX vi cv
-      vh cv caddc co cX vh cv caddc co cicc vi cv cX wceq id vi cv cX wceq vi
-      cv cX vh cv vh cv caddc vi cv cX wceq id vh cv vh cv wceq vi cv cX wceq
-      vh cv eqid a1i oveq12d oveq12d vi cv cX wceq vt cv ci vj cv cmul co
-      caddc co vt cv ci vj cv cmul co caddc co cF vi cv cX wceq ci vj cv cmul
-      co ci vj cv cmul co vt cv caddc vi cv cX wceq vj cv vj cv ci cmul vj cv
-      vj cv wceq vi cv cX wceq vj cv eqid a1i oveq2d oveq2d fveq2d itgeq12sdv
-      vi cv cX wceq vt vi cv vi cv vh cv caddc co cicc co cX cX vh cv caddc co
-      cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv vt cv ci
-      vj cv vh cv caddc co cmul co caddc co cF cfv vi cv cX wceq vi cv cX vi
-      cv vh cv caddc co cX vh cv caddc co cicc vi cv cX wceq id vi cv cX wceq
-      vi cv cX vh cv vh cv caddc vi cv cX wceq id vh cv vh cv wceq vi cv cX
-      wceq vh cv eqid a1i oveq12d oveq12d vi cv cX wceq vt cv ci vj cv vh cv
-      caddc co cmul co caddc co vt cv ci vj cv vh cv caddc co cmul co caddc co
-      cF vi cv cX wceq ci vj cv vh cv caddc co cmul co ci vj cv vh cv caddc co
-      cmul co vt cv caddc vi cv cX wceq vj cv vh cv caddc co vj cv vh cv caddc
-      co ci cmul vi cv cX wceq vj cv vj cv vh cv vh cv caddc vj cv vj cv wceq
-      vi cv cX wceq vj cv eqid a1i vh cv vh cv wceq vi cv cX wceq vh cv eqid
-      a1i oveq12d oveq2d oveq2d fveq2d itgeq12sdv oveq12d vi cv cX wceq vt vj
-      cv vj cv vh cv caddc co cicc co vi cv vh cv caddc co ci vt cv cmul co
-      caddc co cF cfv citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt
-      cv cmul co caddc co cF cfv citg cmin co vt vj cv vj cv vh cv caddc co
-      cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv
-      vj cv vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg
-      cmin co ci cmul vi cv cX wceq vt vj cv vj cv vh cv caddc co cicc co vi
-      cv vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv
-      vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF
-      cfv citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul co
-      caddc co cF cfv citg vt vj cv vj cv vh cv caddc co cicc co cX ci vt cv
-      cmul co caddc co cF cfv citg cmin vi cv cX wceq vt vj cv vj cv vh cv
-      caddc co cicc co vj cv vj cv vh cv caddc co cicc co vi cv vh cv caddc co
-      ci vt cv cmul co caddc co cF cfv cX vh cv caddc co ci vt cv cmul co
-      caddc co cF cfv vi cv cX wceq vj cv vj cv vj cv vh cv caddc co vj cv vh
-      cv caddc co cicc vj cv vj cv wceq vi cv cX wceq vj cv eqid a1i vi cv cX
-      wceq vj cv vj cv vh cv vh cv caddc vj cv vj cv wceq vi cv cX wceq vj cv
-      eqid a1i vh cv vh cv wceq vi cv cX wceq vh cv eqid a1i oveq12d oveq12d
-      vi cv cX wceq vi cv vh cv caddc co ci vt cv cmul co caddc co cX vh cv
-      caddc co ci vt cv cmul co caddc co cF vi cv cX wceq vi cv vh cv caddc co
-      cX vh cv caddc co ci vt cv cmul co caddc vi cv cX wceq vi cv cX vh cv vh
-      cv caddc vi cv cX wceq id vh cv vh cv wceq vi cv cX wceq vh cv eqid a1i
-      oveq12d oveq1d fveq2d itgeq12sdv vi cv cX wceq vt vj cv vj cv vh cv
-      caddc co cicc co vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul
-      co caddc co cF cfv cX ci vt cv cmul co caddc co cF cfv vi cv cX wceq vj
-      cv vj cv vj cv vh cv caddc co vj cv vh cv caddc co cicc vj cv vj cv wceq
-      vi cv cX wceq vj cv eqid a1i vi cv cX wceq vj cv vj cv vh cv vh cv caddc
-      vj cv vj cv wceq vi cv cX wceq vj cv eqid a1i vh cv vh cv wceq vi cv cX
-      wceq vh cv eqid a1i oveq12d oveq12d vi cv cX wceq vi cv ci vt cv cmul co
-      caddc co cX ci vt cv cmul co caddc co cF vi cv cX wceq vi cv cX ci vt cv
-      cmul co caddc vi cv cX wceq id oveq1d fveq2d itgeq12sdv oveq12d oveq2d
-      oveq12d fveq2d vi cv cX wceq vh cv c2 cexp co vh cv c2 cexp co cT cmul
-      vi cv cX wceq vh cv vh cv c2 cexp vh cv vh cv wceq vi cv cX wceq vh cv
-      eqid a1i oveq1d oveq2d breq12d notbid anbi12d vj cv cY wceq vz cv cre
+    vz cv cre cfv vi cv vi cv vh cv caddc co cicc co wcel vz cv cim cfv vj cv
+      vj cv vh cv caddc co cicc co wcel wa wph vz cv cre cfv cX cX cR caddc co
+      cicc co wcel vz cv cim cfv cY cY cR caddc co cicc co wcel wa vz cv cre
       cfv cX cX vh cv caddc co cicc co wcel vz cv cim cfv vj cv vj cv vh cv
-      caddc co cicc co wcel wa vz cc crab cA wss vz cv cre cfv cX cX vh cv
-      caddc co cicc co wcel vz cv cim cfv cY cY vh cv caddc co cicc co wcel wa
-      vz cc crab cA wss vt cX cX vh cv caddc co cicc co vt cv ci vj cv cmul co
-      caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci vj cv vh
-      cv caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv
-      caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg
-      vt vj cv vj cv vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF
-      cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp co cmul co
-      cle wbr wn vt cX cX vh cv caddc co cicc co vt cv ci cY cmul co caddc co
-      cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci cY vh cv caddc co
-      cmul co caddc co cF cfv citg cmin co ci vt cY cY vh cv caddc co cicc co
-      cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt cY cY vh cv
-      caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul
-      co caddc co cabs cfv cT vh cv c2 cexp co cmul co cle wbr wn vj cv cY
-      wceq vz cv cre cfv cX cX vh cv caddc co cicc co wcel vz cv cim cfv vj cv
-      vj cv vh cv caddc co cicc co wcel wa vz cc crab vz cv cre cfv cX cX vh
-      cv caddc co cicc co wcel vz cv cim cfv cY cY vh cv caddc co cicc co wcel
-      wa vz cc crab cA vj cv cY wceq vz cv cre cfv cX cX vh cv caddc co cicc
-      co wcel vz cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel wa vz cv
-      cre cfv cX cX vh cv caddc co cicc co wcel vz cv cim cfv cY cY vh cv
-      caddc co cicc co wcel wa vz cc vj cv cY wceq vz cv cre cfv cX cX vh cv
-      caddc co cicc co wcel vz cv cre cfv cX cX vh cv caddc co cicc co wcel vz
-      cv cim cfv vj cv vj cv vh cv caddc co cicc co wcel vz cv cim cfv cY cY
-      vh cv caddc co cicc co wcel vj cv cY wceq cX cX vh cv caddc co cicc co
-      cX cX vh cv caddc co cicc co vz cv cre cfv vj cv cY wceq cX cX cX vh cv
-      caddc co cX vh cv caddc co cicc cX cX wceq vj cv cY wceq cX eqid a1i vj
-      cv cY wceq cX cX vh cv vh cv caddc cX cX wceq vj cv cY wceq cX eqid a1i
-      vh cv vh cv wceq vj cv cY wceq vh cv eqid a1i oveq12d oveq12d eleq2d vj
-      cv cY wceq vj cv vj cv vh cv caddc co cicc co cY cY vh cv caddc co cicc
-      co vz cv cim cfv vj cv cY wceq vj cv cY vj cv vh cv caddc co cY vh cv
-      caddc co cicc vj cv cY wceq id vj cv cY wceq vj cv cY vh cv vh cv caddc
-      vj cv cY wceq id vh cv vh cv wceq vj cv cY wceq vh cv eqid a1i oveq12d
-      oveq12d eleq2d anbi12d rabbidv sseq1d vj cv cY wceq vt cX cX vh cv caddc
-      co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt cX cX vh cv
-      caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv
-      citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co cX vh cv caddc co
-      ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co cicc
-      co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc co
-      cabs cfv cT vh cv c2 cexp co cmul co cle wbr vt cX cX vh cv caddc co
-      cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh cv caddc co
-      cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv citg cmin co
-      ci vt cY cY vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co
-      caddc co cF cfv citg vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv c2 cexp
-      co cmul co cle wbr vj cv cY wceq vt cX cX vh cv caddc co cicc co vt cv
-      ci vj cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt
-      cv ci vj cv vh cv caddc co cmul co caddc co cF cfv citg cmin co ci vt vj
-      cv vj cv vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc
-      co cF cfv citg vt vj cv vj cv vh cv caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co caddc co cabs cfv vt cX cX vh cv
-      caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh cv
-      caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv citg
-      cmin co ci vt cY cY vh cv caddc co cicc co cX vh cv caddc co ci vt cv
-      cmul co caddc co cF cfv citg vt cY cY vh cv caddc co cicc co cX ci vt cv
-      cmul co caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv
-      c2 cexp co cmul co cT vh cv c2 cexp co cmul co cle vj cv cY wceq vt cX
-      cX vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt
-      cX cX vh cv caddc co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc
-      co cF cfv citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co cX vh cv
-      caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv
-      caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul
-      co caddc co vt cX cX vh cv caddc co cicc co vt cv ci cY cmul co caddc co
-      cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci cY vh cv caddc co
-      cmul co caddc co cF cfv citg cmin co ci vt cY cY vh cv caddc co cicc co
-      cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt cY cY vh cv
-      caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul
-      co caddc co cabs vj cv cY wceq vt cX cX vh cv caddc co cicc co vt cv ci
-      vj cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt cv
-      ci vj cv vh cv caddc co cmul co caddc co cF cfv citg cmin co vt cX cX vh
-      cv caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh
-      cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv
-      citg cmin co ci vt vj cv vj cv vh cv caddc co cicc co cX vh cv caddc co
-      ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv vh cv caddc co cicc
-      co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul co ci vt cY cY
-      vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF
-      cfv citg vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF
-      cfv citg cmin co cmul co caddc vj cv cY wceq vt cX cX vh cv caddc co
-      cicc co vt cv ci vj cv cmul co caddc co cF cfv citg vt cX cX vh cv caddc
-      co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh cv caddc
-      co cicc co vt cv ci vj cv vh cv caddc co cmul co caddc co cF cfv citg vt
-      cX cX vh cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co
-      cF cfv citg cmin vj cv cY wceq vt cX cX vh cv caddc co cicc co cX cX vh
-      cv caddc co cicc co vt cv ci vj cv cmul co caddc co cF cfv vt cv ci cY
-      cmul co caddc co cF cfv vj cv cY wceq cX cX cX vh cv caddc co cX vh cv
-      caddc co cicc cX cX wceq vj cv cY wceq cX eqid a1i vj cv cY wceq cX cX
-      vh cv vh cv caddc cX cX wceq vj cv cY wceq cX eqid a1i vh cv vh cv wceq
-      vj cv cY wceq vh cv eqid a1i oveq12d oveq12d vj cv cY wceq vt cv ci vj
-      cv cmul co caddc co vt cv ci cY cmul co caddc co cF vj cv cY wceq ci vj
-      cv cmul co ci cY cmul co vt cv caddc vj cv cY wceq vj cv cY ci cmul vj
-      cv cY wceq id oveq2d oveq2d fveq2d itgeq12sdv vj cv cY wceq vt cX cX vh
-      cv caddc co cicc co cX cX vh cv caddc co cicc co vt cv ci vj cv vh cv
-      caddc co cmul co caddc co cF cfv vt cv ci cY vh cv caddc co cmul co
-      caddc co cF cfv vj cv cY wceq cX cX cX vh cv caddc co cX vh cv caddc co
-      cicc cX cX wceq vj cv cY wceq cX eqid a1i vj cv cY wceq cX cX vh cv vh
-      cv caddc cX cX wceq vj cv cY wceq cX eqid a1i vh cv vh cv wceq vj cv cY
-      wceq vh cv eqid a1i oveq12d oveq12d vj cv cY wceq vt cv ci vj cv vh cv
-      caddc co cmul co caddc co vt cv ci cY vh cv caddc co cmul co caddc co cF
-      vj cv cY wceq ci vj cv vh cv caddc co cmul co ci cY vh cv caddc co cmul
-      co vt cv caddc vj cv cY wceq vj cv vh cv caddc co cY vh cv caddc co ci
-      cmul vj cv cY wceq vj cv cY vh cv vh cv caddc vj cv cY wceq id vh cv vh
-      cv wceq vj cv cY wceq vh cv eqid a1i oveq12d oveq2d oveq2d fveq2d
-      itgeq12sdv oveq12d vj cv cY wceq vt vj cv vj cv vh cv caddc co cicc co
-      cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv vj cv
-      vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co
-      vt cY cY vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc
-      co cF cfv citg vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc
-      co cF cfv citg cmin co ci cmul vj cv cY wceq vt vj cv vj cv vh cv caddc
-      co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt cY
-      cY vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF
-      cfv citg vt vj cv vj cv vh cv caddc co cicc co cX ci vt cv cmul co caddc
-      co cF cfv citg vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc
-      co cF cfv citg cmin vj cv cY wceq vt vj cv vj cv vh cv caddc co cicc co
-      cY cY vh cv caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co
-      cF cfv cX vh cv caddc co ci vt cv cmul co caddc co cF cfv vj cv cY wceq
-      vj cv cY vj cv vh cv caddc co cY vh cv caddc co cicc vj cv cY wceq id vj
-      cv cY wceq vj cv cY vh cv vh cv caddc vj cv cY wceq id vh cv vh cv wceq
-      vj cv cY wceq vh cv eqid a1i oveq12d oveq12d vj cv cY wceq cX vh cv
-      caddc co ci vt cv cmul co caddc co cX vh cv caddc co ci vt cv cmul co
-      caddc co cF vj cv cY wceq cX vh cv caddc co cX vh cv caddc co ci vt cv
-      cmul co caddc vj cv cY wceq cX cX vh cv vh cv caddc cX cX wceq vj cv cY
-      wceq cX eqid a1i vh cv vh cv wceq vj cv cY wceq vh cv eqid a1i oveq12d
-      oveq1d fveq2d itgeq12sdv vj cv cY wceq vt vj cv vj cv vh cv caddc co
-      cicc co cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv
-      cX ci vt cv cmul co caddc co cF cfv vj cv cY wceq vj cv cY vj cv vh cv
-      caddc co cY vh cv caddc co cicc vj cv cY wceq id vj cv cY wceq vj cv cY
-      vh cv vh cv caddc vj cv cY wceq id vh cv vh cv wceq vj cv cY wceq vh cv
-      eqid a1i oveq12d oveq12d vj cv cY wceq cX ci vt cv cmul co caddc co cX
-      ci vt cv cmul co caddc co cF vj cv cY wceq cX cX ci vt cv cmul co caddc
-      cX cX wceq vj cv cY wceq cX eqid a1i oveq1d fveq2d itgeq12sdv oveq12d
-      oveq2d oveq12d fveq2d vj cv cY wceq vh cv c2 cexp co vh cv c2 cexp co cT
-      cmul vj cv cY wceq vh cv vh cv c2 cexp vh cv vh cv wceq vj cv cY wceq vh
-      cv eqid a1i oveq1d oveq2d breq12d notbid anbi12d vh cv cR wceq vz cv cre
-      cfv cX cX vh cv caddc co cicc co wcel vz cv cim cfv cY cY vh cv caddc co
-      cicc co wcel wa vz cc crab cA wss vz cv cre cfv cX cX cR caddc co cicc
-      co wcel vz cv cim cfv cY cY cR caddc co cicc co wcel wa vz cc crab cA
-      wss vt cX cX vh cv caddc co cicc co vt cv ci cY cmul co caddc co cF cfv
-      citg vt cX cX vh cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co
-      caddc co cF cfv citg cmin co ci vt cY cY vh cv caddc co cicc co cX vh cv
-      caddc co ci vt cv cmul co caddc co cF cfv citg vt cY cY vh cv caddc co
-      cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc
-      co cabs cfv cT vh cv c2 cexp co cmul co cle wbr wn vt cX cX cR caddc co
-      cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX cR caddc co
-      cicc co vt cv ci cY cR caddc co cmul co caddc co cF cfv citg cmin co ci
-      vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co caddc co cF
-      cfv citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co caddc co cF
-      cfv citg cmin co cmul co caddc co cabs cfv cT cR c2 cexp co cmul co cle
-      wbr wn vh cv cR wceq vz cv cre cfv cX cX vh cv caddc co cicc co wcel vz
-      cv cim cfv cY cY vh cv caddc co cicc co wcel wa vz cc crab vz cv cre cfv
-      cX cX cR caddc co cicc co wcel vz cv cim cfv cY cY cR caddc co cicc co
-      wcel wa vz cc crab cA vh cv cR wceq vz cv cre cfv cX cX vh cv caddc co
-      cicc co wcel vz cv cim cfv cY cY vh cv caddc co cicc co wcel wa vz cv
-      cre cfv cX cX cR caddc co cicc co wcel vz cv cim cfv cY cY cR caddc co
-      cicc co wcel wa vz cc vh cv cR wceq vz cv cre cfv cX cX vh cv caddc co
-      cicc co wcel vz cv cre cfv cX cX cR caddc co cicc co wcel vz cv cim cfv
-      cY cY vh cv caddc co cicc co wcel vz cv cim cfv cY cY cR caddc co cicc
-      co wcel vh cv cR wceq cX cX vh cv caddc co cicc co cX cX cR caddc co
-      cicc co vz cv cre cfv vh cv cR wceq cX cX cX vh cv caddc co cX cR caddc
-      co cicc cX cX wceq vh cv cR wceq cX eqid a1i vh cv cR wceq cX cX vh cv
-      cR caddc cX cX wceq vh cv cR wceq cX eqid a1i vh cv cR wceq id oveq12d
-      oveq12d eleq2d vh cv cR wceq cY cY vh cv caddc co cicc co cY cY cR caddc
-      co cicc co vz cv cim cfv vh cv cR wceq cY cY cY vh cv caddc co cY cR
-      caddc co cicc cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq cY cY
-      vh cv cR caddc cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq id
-      oveq12d oveq12d eleq2d anbi12d rabbidv sseq1d vh cv cR wceq vt cX cX vh
-      cv caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh
-      cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv
-      citg cmin co ci vt cY cY vh cv caddc co cicc co cX vh cv caddc co ci vt
-      cv cmul co caddc co cF cfv citg vt cY cY vh cv caddc co cicc co cX ci vt
-      cv cmul co caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh
-      cv c2 cexp co cmul co cle wbr vt cX cX cR caddc co cicc co vt cv ci cY
-      cmul co caddc co cF cfv citg vt cX cX cR caddc co cicc co vt cv ci cY cR
-      caddc co cmul co caddc co cF cfv citg cmin co ci vt cY cY cR caddc co
-      cicc co cX cR caddc co ci vt cv cmul co caddc co cF cfv citg vt cY cY cR
-      caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul
-      co caddc co cabs cfv cT cR c2 cexp co cmul co cle wbr vh cv cR wceq vt
-      cX cX vh cv caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt
-      cX cX vh cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co
-      cF cfv citg cmin co ci vt cY cY vh cv caddc co cicc co cX vh cv caddc co
-      ci vt cv cmul co caddc co cF cfv citg vt cY cY vh cv caddc co cicc co cX
-      ci vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc co cabs cfv
-      vt cX cX cR caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt
-      cX cX cR caddc co cicc co vt cv ci cY cR caddc co cmul co caddc co cF
-      cfv citg cmin co ci vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv
+      caddc co cicc co wcel wa vz cv cre cfv cX cX vh cv caddc co cicc co wcel
+      vz cv cim cfv cY cY vh cv caddc co cicc co wcel wa vz vi vj vh cX cY cR
+      cA vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co
+      cF cfv citg vt vi cv vi cv vh cv caddc co cicc co vt cv ci vj cv vh cv
+      caddc co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv
+      caddc co cicc co vi cv vh cv caddc co ci vt cv cmul co caddc co cF cfv
+      citg vt vj cv vj cv vh cv caddc co cicc co vi cv ci vt cv cmul co caddc
+      co cF cfv citg cmin co cmul co caddc co cT vh cv c2 cexp co cmul co vt
+      cX cX cR caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX
+      cX cR caddc co cicc co vt cv ci cY cR caddc co cmul co caddc co cF cfv
+      citg cmin co ci vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv
       cmul co caddc co cF cfv citg vt cY cY cR caddc co cicc co cX ci vt cv
-      cmul co caddc co cF cfv citg cmin co cmul co caddc co cabs cfv cT vh cv
-      c2 cexp co cmul co cT cR c2 cexp co cmul co cle vh cv cR wceq vt cX cX
-      vh cv caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX
-      vh cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF
-      cfv citg cmin co ci vt cY cY vh cv caddc co cicc co cX vh cv caddc co ci
-      vt cv cmul co caddc co cF cfv citg vt cY cY vh cv caddc co cicc co cX ci
-      vt cv cmul co caddc co cF cfv citg cmin co cmul co caddc co vt cX cX cR
-      caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX cR
-      caddc co cicc co vt cv ci cY cR caddc co cmul co caddc co cF cfv citg
-      cmin co ci vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co
-      caddc co cF cfv citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co cmul co caddc co cabs vh cv cR wceq vt cX
-      cX vh cv caddc co cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX
-      cX vh cv caddc co cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF
-      cfv citg cmin co vt cX cX cR caddc co cicc co vt cv ci cY cmul co caddc
-      co cF cfv citg vt cX cX cR caddc co cicc co vt cv ci cY cR caddc co cmul
-      co caddc co cF cfv citg cmin co ci vt cY cY vh cv caddc co cicc co cX vh
-      cv caddc co ci vt cv cmul co caddc co cF cfv citg vt cY cY vh cv caddc
-      co cicc co cX ci vt cv cmul co caddc co cF cfv citg cmin co cmul co ci
-      vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co caddc co cF
-      cfv citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co caddc co cF
-      cfv citg cmin co cmul co caddc vh cv cR wceq vt cX cX vh cv caddc co
-      cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX cR caddc co
-      cicc co vt cv ci cY cmul co caddc co cF cfv citg vt cX cX vh cv caddc co
-      cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv citg vt cX cX
-      cR caddc co cicc co vt cv ci cY cR caddc co cmul co caddc co cF cfv citg
-      cmin vh cv cR wceq vt cX cX vh cv caddc co cicc co cX cX cR caddc co
-      cicc co vt cv ci cY cmul co caddc co cF cfv vt cv ci cY cmul co caddc co
-      cF cfv vh cv cR wceq cX cX cX vh cv caddc co cX cR caddc co cicc cX cX
-      wceq vh cv cR wceq cX eqid a1i vh cv cR wceq cX cX vh cv cR caddc cX cX
-      wceq vh cv cR wceq cX eqid a1i vh cv cR wceq id oveq12d oveq12d vh cv cR
-      wceq vt cv ci cY cmul co caddc co vt cv ci cY cmul co caddc co cF vh cv
-      cR wceq ci cY cmul co ci cY cmul co vt cv caddc vh cv cR wceq cY cY ci
-      cmul cY cY wceq vh cv cR wceq cY eqid a1i oveq2d oveq2d fveq2d
-      itgeq12sdv vh cv cR wceq vt cX cX vh cv caddc co cicc co cX cX cR caddc
-      co cicc co vt cv ci cY vh cv caddc co cmul co caddc co cF cfv vt cv ci
-      cY cR caddc co cmul co caddc co cF cfv vh cv cR wceq cX cX cX vh cv
-      caddc co cX cR caddc co cicc cX cX wceq vh cv cR wceq cX eqid a1i vh cv
-      cR wceq cX cX vh cv cR caddc cX cX wceq vh cv cR wceq cX eqid a1i vh cv
-      cR wceq id oveq12d oveq12d vh cv cR wceq vt cv ci cY vh cv caddc co cmul
-      co caddc co vt cv ci cY cR caddc co cmul co caddc co cF vh cv cR wceq ci
-      cY vh cv caddc co cmul co ci cY cR caddc co cmul co vt cv caddc vh cv cR
-      wceq cY vh cv caddc co cY cR caddc co ci cmul vh cv cR wceq cY cY vh cv
-      cR caddc cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq id oveq12d
-      oveq2d oveq2d fveq2d itgeq12sdv oveq12d vh cv cR wceq vt cY cY vh cv
+      cmul co caddc co cF cfv citg cmin co cmul co caddc co cT cR c2 cexp co
+      cmul co vt cX cX vh cv caddc co cicc co vt cv ci vj cv cmul co caddc co
+      cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci vj cv vh cv caddc
+      co cmul co caddc co cF cfv citg cmin co ci vt vj cv vj cv vh cv caddc co
+      cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt vj cv
+      vj cv vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg
+      cmin co cmul co caddc co vt cX cX vh cv caddc co cicc co vt cv ci cY
+      cmul co caddc co cF cfv citg vt cX cX vh cv caddc co cicc co vt cv ci cY
+      vh cv caddc co cmul co caddc co cF cfv citg cmin co ci vt cY cY vh cv
       caddc co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg
       vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv citg
-      cmin co vt cY cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co
-      caddc co cF cfv citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co
-      caddc co cF cfv citg cmin co ci cmul vh cv cR wceq vt cY cY vh cv caddc
-      co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv citg vt cY
-      cY cR caddc co cicc co cX cR caddc co ci vt cv cmul co caddc co cF cfv
-      citg vt cY cY vh cv caddc co cicc co cX ci vt cv cmul co caddc co cF cfv
-      citg vt cY cY cR caddc co cicc co cX ci vt cv cmul co caddc co cF cfv
-      citg cmin vh cv cR wceq vt cY cY vh cv caddc co cicc co cY cY cR caddc
-      co cicc co cX vh cv caddc co ci vt cv cmul co caddc co cF cfv cX cR
-      caddc co ci vt cv cmul co caddc co cF cfv vh cv cR wceq cY cY cY vh cv
-      caddc co cY cR caddc co cicc cY cY wceq vh cv cR wceq cY eqid a1i vh cv
-      cR wceq cY cY vh cv cR caddc cY cY wceq vh cv cR wceq cY eqid a1i vh cv
-      cR wceq id oveq12d oveq12d vh cv cR wceq cX vh cv caddc co ci vt cv cmul
-      co caddc co cX cR caddc co ci vt cv cmul co caddc co cF vh cv cR wceq cX
-      vh cv caddc co cX cR caddc co ci vt cv cmul co caddc vh cv cR wceq cX cX
-      vh cv cR caddc cX cX wceq vh cv cR wceq cX eqid a1i vh cv cR wceq id
-      oveq12d oveq1d fveq2d itgeq12sdv vh cv cR wceq vt cY cY vh cv caddc co
-      cicc co cY cY cR caddc co cicc co cX ci vt cv cmul co caddc co cF cfv cX
-      ci vt cv cmul co caddc co cF cfv vh cv cR wceq cY cY cY vh cv caddc co
-      cY cR caddc co cicc cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq
-      cY cY vh cv cR caddc cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq
-      id oveq12d oveq12d vh cv cR wceq cX ci vt cv cmul co caddc co cX ci vt
-      cv cmul co caddc co cF vh cv cR wceq cX cX ci vt cv cmul co caddc cX cX
-      wceq vh cv cR wceq cX eqid a1i oveq1d fveq2d itgeq12sdv oveq12d oveq2d
-      oveq12d fveq2d vh cv cR wceq vh cv c2 cexp co cR c2 cexp co cT cmul vh
-      cv cR wceq vh cv cR c2 cexp vh cv cR wceq id oveq1d oveq2d breq12d
-      notbid anbi12d eloprabg syl3anc bitrid $.
+      cmin co cmul co caddc co rmgoursflag.1 rmgoursflag.2 rmgoursflag.3 vi vh
+      cX vz cv cre cfv vi cv cX vh cv vz cv cim cfv vj cv vj cv vi cv cX wceq
+      id vi cv cX wceq vi cv cX vh cv vh cv caddc vi cv cX wceq id vh cv vh cv
+      wceq vi cv cX wceq vh cv eqid a1i oveq12d vj cv vj cv wceq vi cv cX wceq
+      vj cv eqid a1i vi cv cX wceq vj cv vh cv rmctrl044 rmut168 vt vi cv cX
+      vi cv vh cv vj cv cF cX vh cv vj cv vi cv cX wceq id vi cv cX wceq vi cv
+      cX vh cv vh cv caddc vi cv cX wceq id vh cv vh cv wceq vi cv cX wceq vh
+      cv eqid a1i oveq12d vi cv cX wceq ci vj cv cmul co ci vj cv cmul co vt
+      cv caddc vi cv cX wceq vj cv vj cv ci cmul vj cv vj cv wceq vi cv cX
+      wceq vj cv eqid a1i oveq2d oveq2d vi cv cX wceq ci vj cv vh cv caddc co
+      cmul co ci vj cv vh cv caddc co cmul co vt cv caddc vi cv cX wceq vj cv
+      vh cv caddc co vj cv vh cv caddc co ci cmul vi cv cX wceq vj cv vh cv
+      rmctrl044 oveq2d oveq2d vi cv cX wceq vj cv vj cv vj cv vh cv caddc co
+      vj cv vh cv caddc co cicc vj cv vj cv wceq vi cv cX wceq vj cv eqid a1i
+      vi cv cX wceq vj cv vh cv rmctrl044 oveq12d vi cv cX wceq vi cv vh cv
+      caddc co ci vt cv cmul co caddc co cX vh cv caddc co ci vt cv cmul co
+      caddc co cF vi cv cX wceq vi cv vh cv caddc co cX vh cv caddc co ci vt
+      cv cmul co caddc vi cv cX wceq vi cv cX vh cv vh cv caddc vi cv cX wceq
+      id vh cv vh cv wceq vi cv cX wceq vh cv eqid a1i oveq12d oveq1d fveq2d
+      vi cv cX wceq vi cv ci vt cv cmul co caddc co cX ci vt cv cmul co caddc
+      co cF vi cv cX wceq vi cv cX ci vt cv cmul co caddc vi cv cX wceq id
+      oveq1d fveq2d rmwt144 vi cv cX wceq vh cv c2 cexp co vh cv c2 cexp co cT
+      cmul vi cv cX wceq vh cv vh cv c2 cexp vh cv vh cv wceq vi cv cX wceq vh
+      cv eqid a1i oveq1d oveq2d vj vh cY vz cv cre cfv cX cX vh cv vz cv cim
+      cfv vj cv cY cX cX wceq vj cv cY wceq cX eqid a1i vj cv cY wceq cX vh cv
+      rmctrl044 vj cv cY wceq id vj cv cY wceq vj cv cY vh cv vh cv caddc vj
+      cv cY wceq id vh cv vh cv wceq vj cv cY wceq vh cv eqid a1i oveq12d
+      rmut168 vt vj cv cY cX vh cv vj cv cF cX vh cv cY cX cX wceq vj cv cY
+      wceq cX eqid a1i vj cv cY wceq cX vh cv rmctrl044 vj cv cY wceq ci vj cv
+      cmul co ci cY cmul co vt cv caddc vj cv cY wceq vj cv cY ci cmul vj cv
+      cY wceq id oveq2d oveq2d vj cv cY wceq ci vj cv vh cv caddc co cmul co
+      ci cY vh cv caddc co cmul co vt cv caddc vj cv cY wceq vj cv vh cv caddc
+      co cY vh cv caddc co ci cmul vj cv cY wceq vj cv cY vh cv vh cv caddc vj
+      cv cY wceq id vh cv vh cv wceq vj cv cY wceq vh cv eqid a1i oveq12d
+      oveq2d oveq2d vj cv cY wceq vj cv cY vj cv vh cv caddc co cY vh cv caddc
+      co cicc vj cv cY wceq id vj cv cY wceq vj cv cY vh cv vh cv caddc vj cv
+      cY wceq id vh cv vh cv wceq vj cv cY wceq vh cv eqid a1i oveq12d oveq12d
+      vj cv cY wceq cX vh cv caddc co ci vt cv cmul co caddc co cX vh cv caddc
+      co ci vt cv cmul co caddc co cF vj cv cY wceq cX vh cv caddc co cX vh cv
+      caddc co ci vt cv cmul co caddc vj cv cY wceq cX vh cv rmctrl044 oveq1d
+      fveq2d vj cv cY wceq cX ci vt cv cmul co caddc co cX ci vt cv cmul co
+      caddc co cF vj cv cY wceq cX cX ci vt cv cmul co caddc cX cX wceq vj cv
+      cY wceq cX eqid a1i oveq1d fveq2d rmwt144 vj cv cY wceq vh cv c2 cexp co
+      vh cv c2 cexp co cT cmul vj cv cY wceq vh cv vh cv c2 cexp vh cv vh cv
+      wceq vj cv cY wceq vh cv eqid a1i oveq1d oveq2d vh vh cR vz cv cre cfv
+      cX cX cR vz cv cim cfv cY cY cX cX wceq vh cv cR wceq cX eqid a1i vh cv
+      cR wceq cX cX vh cv cR caddc cX cX wceq vh cv cR wceq cX eqid a1i vh cv
+      cR wceq id oveq12d cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq cY
+      cY vh cv cR caddc cY cY wceq vh cv cR wceq cY eqid a1i vh cv cR wceq id
+      oveq12d rmut168 vt vh cv cR cX vh cv cY cF cX cR cY cX cX wceq vh cv cR
+      wceq cX eqid a1i vh cv cR wceq cX cX vh cv cR caddc cX cX wceq vh cv cR
+      wceq cX eqid a1i vh cv cR wceq id oveq12d vh cv cR wceq ci cY cmul co ci
+      cY cmul co vt cv caddc vh cv cR wceq cY cY ci cmul cY cY wceq vh cv cR
+      wceq cY eqid a1i oveq2d oveq2d vh cv cR wceq ci cY vh cv caddc co cmul
+      co ci cY cR caddc co cmul co vt cv caddc vh cv cR wceq cY vh cv caddc co
+      cY cR caddc co ci cmul vh cv cR wceq cY cY vh cv cR caddc cY cY wceq vh
+      cv cR wceq cY eqid a1i vh cv cR wceq id oveq12d oveq2d oveq2d vh cv cR
+      wceq cY cY cY vh cv caddc co cY cR caddc co cicc cY cY wceq vh cv cR
+      wceq cY eqid a1i vh cv cR wceq cY cY vh cv cR caddc cY cY wceq vh cv cR
+      wceq cY eqid a1i vh cv cR wceq id oveq12d oveq12d vh cv cR wceq cX vh cv
+      caddc co ci vt cv cmul co caddc co cX cR caddc co ci vt cv cmul co caddc
+      co cF vh cv cR wceq cX vh cv caddc co cX cR caddc co ci vt cv cmul co
+      caddc vh cv cR wceq cX cX vh cv cR caddc cX cX wceq vh cv cR wceq cX
+      eqid a1i vh cv cR wceq id oveq12d oveq1d fveq2d vh cv cR wceq cX ci vt
+      cv cmul co caddc co cX ci vt cv cmul co caddc co cF vh cv cR wceq cX cX
+      ci vt cv cmul co caddc cX cX wceq vh cv cR wceq cX eqid a1i oveq1d
+      fveq2d rmwt144 vh cv cR wceq vh cv c2 cexp co cR c2 cexp co cT cmul vh
+      cv cR wceq vh cv cR c2 cexp vh cv cR wceq id oveq1d oveq2d rmwide053 $.
 $}
 
 ${

@@ -14,32 +14,27 @@ ${
       cdiv co cY cabs cfv cmul co cT c4 cdiv co c2 cdiv co c2 cR cmul co cmul
       co wph cX cY cabs cfv rmangg.1 wph cY rmangg.5 abscld remulcld wph cT c4
       cdiv co c2 cdiv co cY cabs cfv wph cT c4 cdiv co c2 cdiv co wph cT c4
-      cdiv co c2 wph cT c4 rmangg.2 c4 crp wcel wph 4rp a1i rpdivcld c2 crp
-      wcel wph 2rp a1i rpdivcld rpred wph cY rmangg.5 abscld remulcld wph cT
-      c4 cdiv co c2 cdiv co c2 cR cmul co wph cT c4 cdiv co c2 cdiv co wph cT
-      c4 cdiv co c2 wph cT c4 rmangg.2 c4 crp wcel wph 4rp a1i rpdivcld c2 crp
-      wcel wph 2rp a1i rpdivcld rpred wph c2 cR cmul co wph c2 cR c2 crp wcel
-      wph 2rp a1i rmangg.3 rpmulcld rpred remulcld wph cX cT c4 cdiv co c2
-      cdiv co cY cabs cfv rmangg.1 wph cT c4 cdiv co c2 cdiv co wph cT c4 cdiv
-      co c2 wph cT c4 rmangg.2 c4 crp wcel wph 4rp a1i rpdivcld c2 crp wcel
-      wph 2rp a1i rpdivcld rpred wph cY rmangg.5 abscld wph cY rmangg.5
-      absge0d wph cX cT c4 cdiv co c2 cdiv co rmangg.1 wph cT c4 cdiv co c2
-      cdiv co wph cT c4 cdiv co c2 wph cT c4 rmangg.2 c4 crp wcel wph 4rp a1i
-      rpdivcld c2 crp wcel wph 2rp a1i rpdivcld rpred rmangg.4 ltled lemul1ad
-      wph cY cabs cfv c2 cR cmul co cT c4 cdiv co c2 cdiv co wph cY rmangg.5
-      abscld wph c2 cR cmul co wph c2 cR c2 crp wcel wph 2rp a1i rmangg.3
-      rpmulcld rpred wph cT c4 cdiv co c2 cdiv co wph cT c4 cdiv co c2 wph cT
-      c4 rmangg.2 c4 crp wcel wph 4rp a1i rpdivcld c2 crp wcel wph 2rp a1i
-      rpdivcld rpred wph cT c4 cdiv co c2 cdiv co wph cT c4 cdiv co c2 wph cT
-      c4 rmangg.2 c4 crp wcel wph 4rp a1i rpdivcld c2 crp wcel wph 2rp a1i
-      rpdivcld rpge0d rmangg.6 lemul2ad letrd wph cT c4 cdiv co c2 cdiv co c2
+      cdiv co c2 wph cT c4 rmangg.2 4rp rmws056 2rp rmws056 rpred wph cY
+      rmangg.5 abscld remulcld wph cT c4 cdiv co c2 cdiv co c2 cR cmul co wph
+      cT c4 cdiv co c2 cdiv co wph cT c4 cdiv co c2 wph cT c4 rmangg.2 4rp
+      rmws056 2rp rmws056 rpred wph c2 cR cmul co wph cR 2rp rmangg.3
+      rmctrl086 rpred remulcld wph cX cT c4 cdiv co c2 cdiv co cY cabs cfv
+      rmangg.1 wph cT c4 cdiv co c2 cdiv co wph cT c4 cdiv co c2 wph cT c4
+      rmangg.2 4rp rmws056 2rp rmws056 rpred wph cY rmangg.5 abscld wph cY
+      rmangg.5 absge0d wph cX cT c4 cdiv co c2 cdiv co rmangg.1 wph cT c4 cdiv
+      co c2 cdiv co wph cT c4 cdiv co c2 wph cT c4 rmangg.2 4rp rmws056 2rp
+      rmws056 rpred rmangg.4 ltled lemul1ad wph cY cabs cfv c2 cR cmul co cT
+      c4 cdiv co c2 cdiv co wph cY rmangg.5 abscld wph c2 cR cmul co wph cR
+      2rp rmangg.3 rmctrl086 rpred wph cT c4 cdiv co c2 cdiv co wph cT c4 cdiv
+      co c2 wph cT c4 rmangg.2 4rp rmws056 2rp rmws056 rpred wph cT c4 cdiv co
+      c2 cdiv co wph cT c4 cdiv co c2 wph cT c4 rmangg.2 4rp rmws056 2rp
+      rmws056 rpge0d rmangg.6 lemul2ad letrd wph cT c4 cdiv co c2 cdiv co c2
       cmul co cR cmul co cT c4 cdiv co c2 cdiv co c2 cR cmul co cmul co cT c4
       cdiv co cR cmul co wph cT c4 cdiv co c2 cdiv co c2 cR wph cT c4 cdiv co
-      c2 cdiv co wph cT c4 cdiv co c2 wph cT c4 rmangg.2 c4 crp wcel wph 4rp
-      a1i rpdivcld c2 crp wcel wph 2rp a1i rpdivcld rpcnd wph 2cnd wph cR
-      rmangg.3 rpcnd mulassd wph cT c4 cdiv co c2 cdiv co c2 cmul co cT c4
-      cdiv co cR cmul wph cT c4 cdiv co c2 wph cT c4 cdiv co wph cT c4
-      rmangg.2 c4 crp wcel wph 4rp a1i rpdivcld rpcnd wph 2cnd c2 cc0 wne wph
+      c2 cdiv co wph cT c4 cdiv co c2 wph cT c4 rmangg.2 4rp rmws056 2rp
+      rmws056 rpcnd wph 2cnd wph cR rmangg.3 rpcnd mulassd wph cT c4 cdiv co
+      c2 cdiv co c2 cmul co cT c4 cdiv co cR cmul wph cT c4 cdiv co c2 wph cT
+      c4 cdiv co wph cT c4 rmangg.2 4rp rmws056 rpcnd wph 2cnd c2 cc0 wne wph
       2ne0 a1i divcan1d oveq1d eqtr3d breqtrd $.
 $}
 
@@ -82,10 +77,10 @@ ${
     square diameter. $)
   rmangrad $p |- ( ph -> ( abs ` X ) < D ) $=
     wph cX cabs cfv c2 cR cmul co cD wph cX rmangrad.4 abscld wph c2 cR cmul
-      co wph c2 cR c2 crp wcel wph 2rp a1i rmangrad.2 rpmulcld rpred wph cD
-      rmangrad.3 rpred rmangrad.5 wph c2 cR cmul co cD clt wbr cR cD c2 cdiv
-      co clt wbr rmangrad.r wph cR cD c2 wph cR rmangrad.2 rpred wph cD
-      rmangrad.3 rpred c2 crp wcel wph 2rp a1i ltmuldiv2d mpbird lelttrd $.
+      co wph cR 2rp rmangrad.2 rmctrl086 rpred wph cD rmangrad.3 rpred
+      rmangrad.5 wph c2 cR cmul co cD clt wbr cR cD c2 cdiv co clt wbr
+      rmangrad.r wph cR cD c2 wph cR rmangrad.2 rpred wph cD rmangrad.3 rpred
+      c2 crp wcel wph 2rp a1i ltmuldiv2d mpbird lelttrd $.
 $}
 
 ${
@@ -102,18 +97,13 @@ ${
       cfv cP cc cF cdv co cfv cP cP cmin co cmul co caddc co cmin co cabs cfv
       cc0 cabs cfv cc0 wph cP cF cfv cP cF cfv cP cc cF cdv co cfv cP cP cmin
       co cmul co caddc co cmin co cc0 cabs wph cP cF cfv cP cF cfv cP cc cF
-      cdv co cfv cP cP cmin co cmul co caddc co cmin co cP cF cfv cP cF cfv
-      cmin co cc0 wph cP cF cfv cP cc cF cdv co cfv cP cP cmin co cmul co
-      caddc co cP cF cfv cP cF cfv cmin wph cP cF cfv cP cc cF cdv co cfv cP
-      cP cmin co cmul co caddc co cP cF cfv cc0 caddc co cP cF cfv wph cP cc
-      cF cdv co cfv cP cP cmin co cmul co cc0 cP cF cfv caddc wph cP cc cF cdv
-      co cfv cP cP cmin co cmul co cP cc cF cdv co cfv cc0 cmul co cc0 wph cP
-      cP cmin co cc0 cP cc cF cdv co cfv cmul wph cP rmangerr0.p subidd oveq2d
-      wph cP cc cF cdv co cfv rmangerr0.2 mul01d eqtrd oveq2d wph cP cF cfv
-      rmangerr0.1 addridd eqtrd oveq2d wph cP cF cfv rmangerr0.1 subidd eqtrd
+      cdv co cfv cP cP cmin co cmul co caddc co cmin cP cF cfv cc0 wph cP cF
+      cfv cP cc cF cdv co cfv cP cP cmin co cmul co caddc cc0 cP cF cfv wph cP
+      cc cF cdv co cfv cP cP cmin co cmul cc0 cc0 wph cP rmangerr0.p subidd
+      wph cP cc cF cdv co cfv rmangerr0.2 mul01d rmcs300 wph cP cF cfv
+      rmangerr0.1 addridd rmcs300 wph cP cF cfv rmangerr0.1 subidd rmcs300
       fveq2d abs0 eqtrdi wph cT c4 cdiv co cR cmul co wph cT c4 cdiv co cR wph
-      cT c4 rmangerr0.3 c4 crp wcel wph 4rp a1i rpdivcld rmangerr0.4 rpmulcld
-      rpge0d eqbrtrd $.
+      cT c4 rmangerr0.3 4rp rmws056 rmangerr0.4 rpmulcld rpge0d eqbrtrd $.
 $}
 
 ${
@@ -174,14 +164,13 @@ ${
       rmangerrn.3 rmangerrn.4 rmangdc subcld abscld rmangerrn.5 rmangerrn.6
       wph vw vu cA cD cP cT c4 cdiv co c2 cdiv co cF cX rmangerrn.1
       rmangerrn.2 rmangerrn.3 rmangerrn.4 wph cT c4 cdiv co c2 wph cT c4
-      rmangerrn.5 c4 crp wcel wph 4rp a1i rpdivcld c2 crp wcel wph 2rp a1i
-      rpdivcld rmangerrn.8 rmangerrn.9 rmangerrn.12 wph cD cR cT cX cP cmin co
-      rmangerrn.5 rmangerrn.6 rmangerrn.7 wph cX cP wph cA cc cX wph cA
-      rmangerrn.1 rmanopss rmangerrn.9 sseldd wph cA cc cP wph cA rmangerrn.1
-      rmanopss rmangerrn.4 sseldd subcld rmangerrn.10 rmangerrn.11 rmangrad
-      rmangerr wph cX cP wph cA cc cX wph cA rmangerrn.1 rmanopss rmangerrn.9
-      sseldd wph cA cc cP wph cA rmangerrn.1 rmanopss rmangerrn.4 sseldd
-      subcld rmangerrn.10 rmangg eqbrtrd $.
+      rmangerrn.5 4rp rmws056 2rp rmws056 rmangerrn.8 rmangerrn.9 rmangerrn.12
+      wph cD cR cT cX cP cmin co rmangerrn.5 rmangerrn.6 rmangerrn.7 wph cX cP
+      wph cA cc cX wph cA rmangerrn.1 rmanopss rmangerrn.9 sseldd wph cA cc cP
+      wph cA rmangerrn.1 rmanopss rmangerrn.4 sseldd subcld rmangerrn.10
+      rmangerrn.11 rmangrad rmangerr wph cX cP wph cA cc cX wph cA rmangerrn.1
+      rmanopss rmangerrn.9 sseldd wph cA cc cP wph cA rmangerrn.1 rmanopss
+      rmangerrn.4 sseldd subcld rmangerrn.10 rmangg eqbrtrd $.
 $}
 
 ${
@@ -220,31 +209,27 @@ ${
       cmin co cabs cfv cT c4 cdiv co cR cmul co cle wbr cP cF cfv cP cF cfv cP
       cc cF cdv co cfv cP cP cmin co cmul co caddc co cmin co cabs cfv cT c4
       cdiv co cR cmul co cle wbr cX cP cX cP wceq cX cF cfv cP cF cfv cP cc cF
-      cdv co cfv cX cP cmin co cmul co caddc co cmin co cabs cfv cP cF cfv cP
-      cF cfv cP cc cF cdv co cfv cP cP cmin co cmul co caddc co cmin co cabs
-      cfv cT c4 cdiv co cR cmul co cle cX cP wceq cX cF cfv cP cF cfv cP cc cF
-      cdv co cfv cX cP cmin co cmul co caddc co cmin co cP cF cfv cP cF cfv cP
-      cc cF cdv co cfv cP cP cmin co cmul co caddc co cmin co cabs cX cP wceq
-      cX cF cfv cP cF cfv cP cF cfv cP cc cF cdv co cfv cX cP cmin co cmul co
-      caddc co cP cF cfv cP cc cF cdv co cfv cP cP cmin co cmul co caddc co
-      cmin cX cP cF fveq2 cX cP wceq cP cc cF cdv co cfv cX cP cmin co cmul co
-      cP cc cF cdv co cfv cP cP cmin co cmul co cP cF cfv caddc cX cP wceq cX
-      cP cmin co cP cP cmin co cP cc cF cdv co cfv cmul cX cP cP cmin oveq1
-      oveq2d oveq2d oveq12d fveq2d breq1d wph cX cP wne wa vw vu cA cD cP cR
-      cT cF cX wph cA ccnfld ctopn cfv wcel cX cP wne rmangerrall.1 adantr wph
-      cA cc cF wf cX cP wne rmangerrall.2 adantr wph cA cc cF cdv co cdm wss
-      cX cP wne rmangerrall.3 adantr wph cP cA wcel cX cP wne rmangerrall.4
-      adantr wph cT crp wcel cX cP wne rmangerrall.5 adantr wph cR crp wcel cX
-      cP wne rmangerrall.6 adantr wph cD crp wcel cX cP wne rmangerrall.7
-      adantr wph vu cv cP wne vu cv cP cmin co cabs cfv cD clt wbr wa vu cv vw
-      cA cP csn cdif vw cv cF cfv cP cF cfv cmin co vw cv cP cmin co cdiv co
-      cmpt cfv cP cc cF cdv co cfv cmin co cabs cfv cT c4 cdiv co c2 cdiv co
-      clt wbr wi vu cA cP csn cdif wral cX cP wne rmangerrall.8 adantr wph cX
-      cA wcel cX cP wne rmangerrall.9 adantr wph cX cP cmin co cabs cfv c2 cR
-      cmul co cle wbr cX cP wne rmangerrall.10 adantr wph cR cD c2 cdiv co clt
-      wbr cX cP wne rmangerrall.11 adantr wph cX cP wne simpr rmangerrn wph cP
-      cR cT cF wph cA cc cP cF rmangerrall.2 rmangerrall.4 ffvelcdmd wph cA cP
-      cF rmangerrall.1 rmangerrall.2 rmangerrall.3 rmangerrall.4 rmangdc
-      rmangerrall.5 rmangerrall.6 wph cA cc cP wph cA rmangerrall.1 rmanopss
-      rmangerrall.4 sseldd rmangerr0 pm2.61ne $.
+      cdv co cfv cX cP cmin co cmul co caddc co cmin co cabs cP cF cfv cP cF
+      cfv cP cc cF cdv co cfv cP cP cmin co cmul co caddc co cmin co cT c4
+      cdiv co cR cmul co cle cX cP wceq cX cF cfv cP cF cfv cP cF cfv cP cc cF
+      cdv co cfv cX cP cmin co cmul co caddc cP cc cF cdv co cfv cP cP cmin co
+      cmul co cmin cX cP cF fveq2 cX cP wceq cX cP cmin co cP cP cmin co cP cc
+      cF cdv co cfv cmul cX cP cP cmin oveq1 oveq2d rmut143 rmfsx095 wph cX cP
+      wne wa vw vu cA cD cP cR cT cF cX wph cA ccnfld ctopn cfv wcel cX cP wne
+      rmangerrall.1 adantr wph cA cc cF wf cX cP wne rmangerrall.2 adantr wph
+      cA cc cF cdv co cdm wss cX cP wne rmangerrall.3 adantr wph cP cA wcel cX
+      cP wne rmangerrall.4 adantr wph cT crp wcel cX cP wne rmangerrall.5
+      adantr wph cR crp wcel cX cP wne rmangerrall.6 adantr wph cD crp wcel cX
+      cP wne rmangerrall.7 adantr wph vu cv cP wne vu cv cP cmin co cabs cfv
+      cD clt wbr wa vu cv vw cA cP csn cdif vw cv cF cfv cP cF cfv cmin co vw
+      cv cP cmin co cdiv co cmpt cfv cP cc cF cdv co cfv cmin co cabs cfv cT
+      c4 cdiv co c2 cdiv co clt wbr wi vu cA cP csn cdif wral cX cP wne
+      rmangerrall.8 adantr wph cX cA wcel cX cP wne rmangerrall.9 adantr wph
+      cX cP cmin co cabs cfv c2 cR cmul co cle wbr cX cP wne rmangerrall.10
+      adantr wph cR cD c2 cdiv co clt wbr cX cP wne rmangerrall.11 adantr wph
+      cX cP wne simpr rmangerrn wph cP cR cT cF wph cA cc cP cF rmangerrall.2
+      rmangerrall.4 ffvelcdmd wph cA cP cF rmangerrall.1 rmangerrall.2
+      rmangerrall.3 rmangerrall.4 rmangdc rmangerrall.5 rmangerrall.6 wph cA
+      cc cP wph cA rmangerrall.1 rmanopss rmangerrall.4 sseldd rmangerr0
+      pm2.61ne $.
 $}

@@ -21,6 +21,19 @@ ${
       vz vv cv wral vv cS wral id r19.21bi r19.21bi ex ex rexlimd imp syl2anc
       ralrimia $.
 $}
+${
+  $d A x $.
+  $d A y $.
+  $d B x $.
+  $d B y $.
+  rmts378.1 $e |- ( A = B -> ( ph <-> ps ) ) $.
+  $( Shared derivation using ralbidv, ralbidv. $)
+  rmts378 $p |- ( A = B -> ( A. y e. .|| A. x e. C ph <-> A. y e. .|| A. x e.
+    C ps ) ) $=
+    cA cB wceq wph vx cC wral wps vx cC wral vy c.pa cA cB wceq wph wps vx cC
+      rmts378.1 ralbidv ralbidv $.
+$}
+
 
 ${
   $d j k m z $.
@@ -37,11 +50,9 @@ ${
     ZZ>= ` k ) A. z e. A ps <-> E. j e. NN A. k e. ( ZZ>= ` j ) A. m e. ( ZZ>=
     ` k ) A. z e. B ps ) ) $=
     cA cB wceq wps vz cA wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral wps
-      vz cB wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn cA cB wceq
-      wps vz cA wral vm vk cv cuz cfv wral wps vz cB wral vm vk cv cuz cfv
-      wral vk vj cv cuz cfv cA cB wceq wps vz cA wral wps vz cB wral vm vk cv
-      cuz cfv cA cB wceq wps vz cA cB cA cB wceq id raleqdv ralbidv ralbidv
-      rexbidv $.
+      vz cB wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wps vz cA
+      wral wps vz cB wral vm vk cA cB vk cv cuz cfv vj cv cuz cfv cA cB wceq
+      wps vz cA cB cA cB wceq id raleqdv rmts378 rexbidv $.
 $}
 
 ${
@@ -67,30 +78,28 @@ ${
       wral vv cS wral vk vj cv cuz cfv wral vj cn wrex wph wps vz vv cv wral
       vm vk cv cuz cfv wral vv cS wral vk vj cv cuz cfv wral vj cz wrex wps vz
       vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cz wrex vv cS
-      wral wph wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral
-      vj cn wrex vv cS wral wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv
-      cuz cfv wral vj cz wrex vv cS wral rmrtfincau.h wps vz vv cv wral vm vk
-      cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wps vz vv cv wral vm vk
-      cv cuz cfv wral vk vj cv cuz cfv wral vj cz wrex vv cS c1 cz wcel wps vz
-      vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wps vz
-      vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cz wrex wb 1z
-      wps vz vv cv wral vm vk cv cuz cfv wral vj vk c1 cn nnuz rexuz3 ax-mp
-      ralbii sylib wph cS cfn wcel wps vz vv cv wral vm vk cv cuz cfv wral vv
-      cS wral vk vj cv cuz cfv wral vj cz wrex wps vz vv cv wral vm vk cv cuz
-      cfv wral vk vj cv cuz cfv wral vj cz wrex vv cS wral wb rmrtfincau.f wps
-      vz vv cv wral vm vk cv cuz cfv wral cS vj vk vv rexfiuz syl mpbird c1 cz
-      wcel wps vz vv cv wral vm vk cv cuz cfv wral vv cS wral vk vj cv cuz cfv
-      wral vj cn wrex wps vz vv cv wral vm vk cv cuz cfv wral vv cS wral vk vj
-      cv cuz cfv wral vj cz wrex wb 1z wps vz vv cv wral vm vk cv cuz cfv wral
-      vv cS wral vj vk c1 cn nnuz rexuz3 ax-mp sylibr wps vz vv cv wral vm vk
-      cv cuz cfv wral vv cS wral vk vj cv cuz cfv wral wps vz cS cuni wral vm
-      vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wps vz vv cv wral vm vk
-      cv cuz cfv wral vv cS wral wps vz cS cuni wral vm vk cv cuz cfv wral vk
-      vj cv cuz cfv wps vz vv cv wral vm vk cv cuz cfv wral vv cS wral wps vz
-      vv cv wral vv cS wral vm vk cv cuz cfv wral wps vz cS cuni wral vm vk cv
-      cuz cfv wral wps vz vv cv wral vv vm cS vk cv cuz cfv ralcom wps vz vv
-      cv wral vv cS wral wps vz cS cuni wral vm vk cv cuz cfv wps vz vv cS
-      rmrtraluni ralimi sylbi ralimi reximi syl $.
+      wral cS cfn wcel wph wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv
+      cuz cfv wral vj cn wrex vv cS wral wps vz vv cv wral vm vk cv cuz cfv
+      wral vk vj cv cuz cfv wral vj cz wrex vv cS wral rmrtfincau.h wps vz vv
+      cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wps vz vv
+      cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cz wrex vv cS c1
+      cz wcel wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj
+      cn wrex wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj
+      cz wrex wb 1z wps vz vv cv wral vm vk cv cuz cfv wral vj vk c1 cn nnuz
+      rexuz3 ax-mp ralbii sylib rmrtfincau.f wps vz vv cv wral vm vk cv cuz
+      cfv wral cS vj vk vv rexfiuz rmut134 c1 cz wcel wps vz vv cv wral vm vk
+      cv cuz cfv wral vv cS wral vk vj cv cuz cfv wral vj cn wrex wps vz vv cv
+      wral vm vk cv cuz cfv wral vv cS wral vk vj cv cuz cfv wral vj cz wrex
+      wb 1z wps vz vv cv wral vm vk cv cuz cfv wral vv cS wral vj vk c1 cn
+      nnuz rexuz3 ax-mp sylibr wps vz vv cv wral vm vk cv cuz cfv wral vv cS
+      wral vk vj cv cuz cfv wral wps vz cS cuni wral vm vk cv cuz cfv wral vk
+      vj cv cuz cfv wral vj cn wps vz vv cv wral vm vk cv cuz cfv wral vv cS
+      wral wps vz cS cuni wral vm vk cv cuz cfv wral vk vj cv cuz cfv wps vz
+      vv cv wral vm vk cv cuz cfv wral vv cS wral wps vz vv cv wral vv cS wral
+      vm vk cv cuz cfv wral wps vz cS cuni wral vm vk cv cuz cfv wral wps vz
+      vv cv wral vv vm cS vk cv cuz cfv ralcom wps vz vv cv wral vv cS wral
+      wps vz cS cuni wral vm vk cv cuz cfv wps vz vv cS rmrtraluni ralimi
+      sylbi ralimi reximi syl $.
 $}
 
 ${
@@ -129,39 +138,34 @@ ${
       cpw cfn cin wcel wa cJ cuni vs cv cuni wceq wps vz vv cv wral vm vk cv
       cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa wa wps vz
       cX wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wps vz vs
-      cv cuni wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wph
-      vs cv cJ cpw cfn cin wcel wa cJ cuni vs cv cuni wceq wps vz vv cv wral
-      vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa
-      wa wps vz vv vs cv vj vk vm wph vs cv cJ cpw cfn cin wcel wa cJ cuni vs
-      cv cuni wceq wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv
-      wral vj cn wrex vv vs cv wral wa wa cJ cpw cfn vs cv wph vs cv cJ cpw
-      cfn cin wcel cJ cuni vs cv cuni wceq wps vz vv cv wral vm vk cv cuz cfv
-      wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa simplr elin2d wph
-      vs cv cJ cpw cfn cin wcel wa cJ cuni vs cv cuni wceq wps vz vv cv wral
-      vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral
-      simprr rmrtfincau wph vs cv cJ cpw cfn cin wcel wa cJ cuni vs cv cuni
-      wceq wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn
-      wrex vv vs cv wral wa wa cX vs cv cuni wceq wps vz cX wral vm vk cv cuz
-      cfv wral vk vj cv cuz cfv wral vj cn wrex wps vz vs cv cuni wral vm vk
-      cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wb wph vs cv cJ cpw cfn
-      cin wcel wa cJ cuni vs cv cuni wceq wps vz vv cv wral vm vk cv cuz cfv
-      wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa wa cX cJ cuni vs
-      cv cuni wph cX cJ cuni wceq vs cv cJ cpw cfn cin wcel cJ cuni vs cv cuni
-      wceq wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn
-      wrex vv vs cv wral wa rmrtcmpcau.x ad2antrr wph vs cv cJ cpw cfn cin
+      cv cuni wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex cX
+      vs cv cuni wceq wph vs cv cJ cpw cfn cin wcel wa cJ cuni vs cv cuni wceq
+      wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex
+      vv vs cv wral wa wa wps vz vv vs cv vj vk vm wph vs cv cJ cpw cfn cin
       wcel wa cJ cuni vs cv cuni wceq wps vz vv cv wral vm vk cv cuz cfv wral
-      vk vj cv cuz cfv wral vj cn wrex vv vs cv wral simprl eqtrd wps vz cX vs
-      cv cuni vj vk vm rmrtcaucongr syl mpbird wph cJ ccmp wcel vx cv vv cv
+      vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa wa cJ cpw cfn vs cv
+      wph vs cv cJ cpw cfn cin wcel cJ cuni vs cv cuni wceq wps vz vv cv wral
+      vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa
+      simplr elin2d wph vs cv cJ cpw cfn cin wcel wa cJ cuni vs cv cuni wceq
+      wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex
+      vv vs cv wral simprr rmrtfincau wph vs cv cJ cpw cfn cin wcel wa cJ cuni
+      vs cv cuni wceq wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv
+      wral vj cn wrex vv vs cv wral wa wa cX cJ cuni vs cv cuni wph cX cJ cuni
+      wceq vs cv cJ cpw cfn cin wcel cJ cuni vs cv cuni wceq wps vz vv cv wral
+      vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa
+      rmrtcmpcau.x ad2antrr wph vs cv cJ cpw cfn cin wcel wa cJ cuni vs cv
+      cuni wceq wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral
+      vj cn wrex vv vs cv wral simprl eqtrd wps vz cX vs cv cuni vj vk vm
+      rmrtcaucongr rmut134 wph cJ ccmp wcel vx cv vv cv wcel wps vz vv cv wral
+      vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wa vv cJ wrex vx
+      cJ cuni wral cJ cuni vs cv cuni wceq wps vz vv cv wral vm vk cv cuz cfv
+      wral vk vj cv cuz cfv wral vj cn wrex vv vs cv wral wa vs cJ cpw cfn cin
+      wrex rmrtcmpcau.c wph vx cv vv cv wcel wps vz vv cv wral vm vk cv cuz
+      cfv wral vk vj cv cuz cfv wral vj cn wrex wa vv cJ wrex vx cX wral vx cv
+      vv cv wcel wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral
+      vj cn wrex wa vv cJ wrex vx cJ cuni wral rmrtcmpcau.l wph vx cv vv cv
       wcel wps vz vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn
-      wrex wa vv cJ wrex vx cJ cuni wral cJ cuni vs cv cuni wceq wps vz vv cv
-      wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vv vs cv
-      wral wa vs cJ cpw cfn cin wrex rmrtcmpcau.c wph vx cv vv cv wcel wps vz
-      vv cv wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex wa vv
-      cJ wrex vx cX wral vx cv vv cv wcel wps vz vv cv wral vm vk cv cuz cfv
-      wral vk vj cv cuz cfv wral vj cn wrex wa vv cJ wrex vx cJ cuni wral
-      rmrtcmpcau.l wph vx cv vv cv wcel wps vz vv cv wral vm vk cv cuz cfv
-      wral vk vj cv cuz cfv wral vj cn wrex wa vv cJ wrex vx cX cJ cuni
-      rmrtcmpcau.x raleqdv mpbid wps vz vv cv wral vm vk cv cuz cfv wral vk vj
-      cv cuz cfv wral vj cn wrex vx vv cJ cJ cuni vs cJ cuni eqid cmpcov2
-      syl2anc r19.29a $.
+      wrex wa vv cJ wrex vx cX cJ cuni rmrtcmpcau.x raleqdv mpbid wps vz vv cv
+      wral vm vk cv cuz cfv wral vk vj cv cuz cfv wral vj cn wrex vx vv cJ cJ
+      cuni vs cJ cuni eqid cmpcov2 syl2anc r19.29a $.
 $}

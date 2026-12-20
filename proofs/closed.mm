@@ -62,6 +62,25 @@ ${
       crn ctg cfv cS crest co toponuni syl rmexsup.ne eqnetrrd cncmpmax simp1d
       cS rnresi eleqtrdi eqeltrrd $.
 $}
+${
+  rmgd094.1 $e |- ( ph -> B : A --> ( 0 [,] 1 ) ) $.
+  rmgd094.2 $e |- ( ph -> C e. A ) $.
+  $( Shared derivation using supiccub, 0red, 1red, adantr, ad2antrr. $)
+  rmgd094 $p |- ( ( ( ( ph /\ ps ) /\ ch ) /\ x e. A ) -> ( B ` x ) <_ sup (
+    ran B , RR , < ) ) $=
+    wph wps wa wch wa vx cv cA wcel wa cB crn cc0 c1 vx cv cB cfv wph wps wa
+      wch wa vx cv cA wcel wa 0red wph wps wa wch wa vx cv cA wcel wa 1red wph
+      wps wa wch wa cB crn cc0 c1 cicc co wss vx cv cA wcel wph cB crn cc0 c1
+      cicc co wss wps wch wph cA cc0 c1 cicc co cB rmgd094.1 frnd ad2antrr
+      adantr wph wps wa wch wa cB crn c0 wne vx cv cA wcel wph cB crn c0 wne
+      wps wch wph cB crn cC cB cfv wph cA cC cB wph cA cc0 c1 cicc co cB
+      rmgd094.1 ffnd rmgd094.2 fnfvelrnd ne0d ad2antrr adantr wph wps wa wch
+      wa vx cv cA wcel wa cA vx cv cB wph wps wa wch wa cB cA wfn vx cv cA
+      wcel wph cB cA wfn wps wch wph cA cc0 c1 cicc co cB rmgd094.1 ffnd
+      ad2antrr adantr wph wps wa wch wa vx cv cA wcel simpr fnfvelrnd supiccub
+      $.
+$}
+
 
 ${
   $d f ph $.
@@ -81,33 +100,18 @@ ${
       vg cC wral vf cC wph vf cv cC wcel wa vf cv cM cfv cM crn cr clt csup
       wceq wa vg cv cM cfv vf cv cM cfv cle wbr vg cC wph vf cv cC wcel wa vf
       cv cM cfv cM crn cr clt csup wceq wa vg cv cC wcel wa vg cv cM cfv cM
-      crn cr clt csup vf cv cM cfv cle wph vf cv cC wcel wa vf cv cM cfv cM
-      crn cr clt csup wceq wa vg cv cC wcel wa cM crn cc0 c1 vg cv cM cfv wph
-      vf cv cC wcel wa vf cv cM cfv cM crn cr clt csup wceq wa vg cv cC wcel
-      wa 0red wph vf cv cC wcel wa vf cv cM cfv cM crn cr clt csup wceq wa vg
-      cv cC wcel wa 1red wph vf cv cC wcel wa vf cv cM cfv cM crn cr clt csup
-      wceq wa cM crn cc0 c1 cicc co wss vg cv cC wcel wph cM crn cc0 c1 cicc
-      co wss vf cv cC wcel vf cv cM cfv cM crn cr clt csup wceq wph cC cc0 c1
-      cicc co cM rmexatt.eval frnd ad2antrr adantr wph vf cv cC wcel wa vf cv
-      cM cfv cM crn cr clt csup wceq wa cM crn c0 wne vg cv cC wcel wph cM crn
-      c0 wne vf cv cC wcel vf cv cM cfv cM crn cr clt csup wceq wph cM crn cH
-      cM cfv wph cC cH cM wph cC cc0 c1 cicc co cM rmexatt.eval ffnd
-      rmexatt.test fnfvelrnd ne0d ad2antrr adantr wph vf cv cC wcel wa vf cv
-      cM cfv cM crn cr clt csup wceq wa vg cv cC wcel wa cC vg cv cM wph vf cv
-      cC wcel wa vf cv cM cfv cM crn cr clt csup wceq wa cM cC wfn vg cv cC
-      wcel wph cM cC wfn vf cv cC wcel vf cv cM cfv cM crn cr clt csup wceq
-      wph cC cc0 c1 cicc co cM rmexatt.eval ffnd ad2antrr adantr wph vf cv cC
-      wcel wa vf cv cM cfv cM crn cr clt csup wceq wa vg cv cC wcel simpr
-      fnfvelrnd supiccub wph vf cv cC wcel wa vf cv cM cfv cM crn cr clt csup
-      wceq wa vf cv cM cfv cM crn cr clt csup wceq vg cv cC wcel wph vf cv cC
-      wcel wa vf cv cM cfv cM crn cr clt csup wceq simpr adantr breqtrrd
-      ralrimiva wph cM crn cr clt csup cM crn wcel vf cv cM cfv cM crn cr clt
-      csup wceq vf cC wrex wph cM crn wph cC cc0 c1 cicc co cM rmexatt.eval
-      frnd rmexatt.cl wph cM crn cH cM cfv wph cC cH cM wph cC cc0 c1 cicc co
-      cM rmexatt.eval ffnd rmexatt.test fnfvelrnd ne0d rmexsup wph cM cC wfn
-      cM crn cr clt csup cM crn wcel vf cv cM cfv cM crn cr clt csup wceq vf
-      cC wrex wb wph cC cc0 c1 cicc co cM rmexatt.eval ffnd vf cC cM crn cr
-      clt csup cM fvelrnb syl mpbid reximddv3 $.
+      crn cr clt csup vf cv cM cfv cle wph vf cv cC wcel vf cv cM cfv cM crn
+      cr clt csup wceq vg cC cM cH rmexatt.eval rmexatt.test rmgd094 wph vf cv
+      cC wcel wa vf cv cM cfv cM crn cr clt csup wceq wa vf cv cM cfv cM crn
+      cr clt csup wceq vg cv cC wcel wph vf cv cC wcel wa vf cv cM cfv cM crn
+      cr clt csup wceq simpr adantr breqtrrd ralrimiva wph cM crn cr clt csup
+      cM crn wcel vf cv cM cfv cM crn cr clt csup wceq vf cC wrex wph cM crn
+      wph cC cc0 c1 cicc co cM rmexatt.eval frnd rmexatt.cl wph cM crn cH cM
+      cfv wph cC cH cM wph cC cc0 c1 cicc co cM rmexatt.eval ffnd rmexatt.test
+      fnfvelrnd ne0d rmexsup wph cM cC wfn cM crn cr clt csup cM crn wcel vf
+      cv cM cfv cM crn cr clt csup wceq vf cC wrex wb wph cC cc0 c1 cicc co cM
+      rmexatt.eval ffnd vf cC cM crn cr clt csup cM fvelrnb syl mpbid
+      reximddv3 $.
 $}
 
 ${

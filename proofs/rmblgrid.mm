@@ -15,35 +15,26 @@ ${
     ( A + B ) + C ) - ( ( D + E ) + F ) ) + ( _i x. ( J - G ) ) ) ) $=
     wph cA cD cmin co ci cH cG cmin co cmul co caddc co cB cE cmin co ci cI cH
       cmin co cmul co caddc co caddc co cC cF cmin co ci cJ cI cmin co cmul co
-      caddc co caddc co cA cB caddc co cD cE caddc co cmin co ci cI cG cmin co
-      cmul co caddc co cC cF cmin co ci cJ cI cmin co cmul co caddc co caddc
-      co cA cB caddc co cC caddc co cD cE caddc co cF caddc co cmin co ci cJ
-      cG cmin co cmul co caddc co wph cA cD cmin co ci cH cG cmin co cmul co
-      caddc co cB cE cmin co ci cI cH cmin co cmul co caddc co caddc co cA cB
-      caddc co cD cE caddc co cmin co ci cI cG cmin co cmul co caddc co cC cF
-      cmin co ci cJ cI cmin co cmul co caddc co caddc wph cA cD cH cG cB cE cI
+      caddc co caddc cA cB caddc co cD cE caddc co cmin co ci cI cG cmin co
+      cmul co caddc co cA cB caddc co cC caddc co cD cE caddc co cF caddc co
+      cmin co ci cJ cG cmin co cmul co caddc co wph cA cD cH cG cB cE cI
       rmblrow.1 rmblrow.4 rmblrow.8 rmblrow.7 rmblrow.2 rmblrow.5 rmblrow.9
-      rmbljoinh oveq1d wph cA cB caddc co cD cE caddc co cI cG cC cF cJ wph cA
-      cB rmblrow.1 rmblrow.2 addcld wph cD cE rmblrow.4 rmblrow.5 addcld
-      rmblrow.9 rmblrow.7 rmblrow.3 rmblrow.6 rmblrow.10 rmbljoinh eqtrd $.
+      rmbljoinh wph cA cB caddc co cD cE caddc co cI cG cC cF cJ wph cA cB
+      rmblrow.1 rmblrow.2 addcld wph cD cE rmblrow.4 rmblrow.5 addcld
+      rmblrow.9 rmblrow.7 rmblrow.3 rmblrow.6 rmblrow.10 rmbljoinh rmut248 $.
   $( Cancel both internal horizontal edges of a column of three rectangles. $)
   rmblcol $p |- ( ph -> ( ( ( ( A - B ) + ( _i x. ( E - H ) ) ) + ( ( B - C )
     + ( _i x. ( F - I ) ) ) ) + ( ( C - D ) + ( _i x. ( G - J ) ) ) ) = ( ( A
     - D ) + ( _i x. ( ( ( E + F ) + G ) - ( ( H + I ) + J ) ) ) ) ) $=
     wph cA cB cmin co ci cE cH cmin co cmul co caddc co cB cC cmin co ci cF cI
       cmin co cmul co caddc co caddc co cC cD cmin co ci cG cJ cmin co cmul co
-      caddc co caddc co cA cC cmin co ci cE cF caddc co cH cI caddc co cmin co
-      cmul co caddc co cC cD cmin co ci cG cJ cmin co cmul co caddc co caddc
-      co cA cD cmin co ci cE cF caddc co cG caddc co cH cI caddc co cJ caddc
-      co cmin co cmul co caddc co wph cA cB cmin co ci cE cH cmin co cmul co
-      caddc co cB cC cmin co ci cF cI cmin co cmul co caddc co caddc co cA cC
-      cmin co ci cE cF caddc co cH cI caddc co cmin co cmul co caddc co cC cD
-      cmin co ci cG cJ cmin co cmul co caddc co caddc wph cA cB cE cH cC cF cI
+      caddc co caddc cA cC cmin co ci cE cF caddc co cH cI caddc co cmin co
+      cmul co caddc co cA cD cmin co ci cE cF caddc co cG caddc co cH cI caddc
+      co cJ caddc co cmin co cmul co caddc co wph cA cB cE cH cC cF cI
       rmblrow.1 rmblrow.2 rmblrow.5 rmblrow.8 rmblrow.3 rmblrow.6 rmblrow.9
-      rmbljoinv oveq1d wph cA cC cE cF caddc co cH cI caddc co cD cG cJ
-      rmblrow.1 rmblrow.3 wph cE cF rmblrow.5 rmblrow.6 addcld wph cH cI
-      rmblrow.8 rmblrow.9 addcld rmblrow.4 rmblrow.7 rmblrow.10 rmbljoinv
-      eqtrd $.
+      rmbljoinv wph cA cC cE cF caddc co cH cI caddc co cD cG cJ rmblrow.1
+      rmblrow.3 wph cE cF rmblrow.5 rmblrow.6 addcld wph cH cI rmblrow.8
+      rmblrow.9 addcld rmblrow.4 rmblrow.7 rmblrow.10 rmbljoinv rmut248 $.
 $}
 
 ${
@@ -86,46 +77,35 @@ ${
       cS cmin co cmul co caddc co caddc co caddc co cG cJ cmin co ci cV cU
       cmin co cmul co caddc co cH cK cmin co ci cW cV cmin co cmul co caddc co
       caddc co cI cL cmin co ci cX cW cmin co cmul co caddc co caddc co caddc
-      co cA cB caddc co cC caddc co cD cE caddc co cF caddc co cmin co ci cP
-      cM cmin co cmul co caddc co cD cE caddc co cF caddc co cG cH caddc co cI
+      cA cB caddc co cC caddc co cD cE caddc co cF caddc co cmin co ci cP cM
+      cmin co cmul co caddc co cD cE caddc co cF caddc co cG cH caddc co cI
       caddc co cmin co ci cT cQ cmin co cmul co caddc co caddc co cG cH caddc
       co cI caddc co cJ cK caddc co cL caddc co cmin co ci cX cU cmin co cmul
-      co caddc co caddc co cA cB caddc co cC caddc co cJ cK caddc co cL caddc
-      co cmin co ci cP cT caddc co cX caddc co cM cQ caddc co cU caddc co cmin
-      co cmul co caddc co wph cA cD cmin co ci cN cM cmin co cmul co caddc co
-      cB cE cmin co ci cO cN cmin co cmul co caddc co caddc co cC cF cmin co
-      ci cP cO cmin co cmul co caddc co caddc co cD cG cmin co ci cR cQ cmin
-      co cmul co caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co
-      caddc co cF cI cmin co ci cT cS cmin co cmul co caddc co caddc co caddc
-      co cA cB caddc co cC caddc co cD cE caddc co cF caddc co cmin co ci cP
-      cM cmin co cmul co caddc co cD cE caddc co cF caddc co cG cH caddc co cI
-      caddc co cmin co ci cT cQ cmin co cmul co caddc co caddc co cG cJ cmin
-      co ci cV cU cmin co cmul co caddc co cH cK cmin co ci cW cV cmin co cmul
-      co caddc co caddc co cI cL cmin co ci cX cW cmin co cmul co caddc co
-      caddc co cG cH caddc co cI caddc co cJ cK caddc co cL caddc co cmin co
-      ci cX cU cmin co cmul co caddc co caddc wph cA cD cmin co ci cN cM cmin
-      co cmul co caddc co cB cE cmin co ci cO cN cmin co cmul co caddc co
-      caddc co cC cF cmin co ci cP cO cmin co cmul co caddc co caddc co cA cB
-      caddc co cC caddc co cD cE caddc co cF caddc co cmin co ci cP cM cmin co
-      cmul co caddc co cD cG cmin co ci cR cQ cmin co cmul co caddc co cE cH
-      cmin co ci cS cR cmin co cmul co caddc co caddc co cF cI cmin co ci cT
-      cS cmin co cmul co caddc co caddc co cD cE caddc co cF caddc co cG cH
-      caddc co cI caddc co cmin co ci cT cQ cmin co cmul co caddc co caddc wph
-      cA cB cC cD cE cF cM cN cO cP rmblgrid.1 rmblgrid.2 rmblgrid.3
-      rmblgrid.4 rmblgrid.5 rmblgrid.6 rmblgrid.13 rmblgrid.14 rmblgrid.15
-      rmblgrid.16 rmblrow wph cD cE cF cG cH cI cQ cR cS cT rmblgrid.4
-      rmblgrid.5 rmblgrid.6 rmblgrid.7 rmblgrid.8 rmblgrid.9 rmblgrid.17
-      rmblgrid.18 rmblgrid.19 rmblgrid.20 rmblrow oveq12d wph cG cH cI cJ cK
-      cL cU cV cW cX rmblgrid.7 rmblgrid.8 rmblgrid.9 rmblgrid.10 rmblgrid.11
-      rmblgrid.12 rmblgrid.21 rmblgrid.22 rmblgrid.23 rmblgrid.24 rmblrow
-      oveq12d wph cA cB caddc co cC caddc co cD cE caddc co cF caddc co cG cH
-      caddc co cI caddc co cJ cK caddc co cL caddc co cP cT cX cM cQ cU wph cA
-      cB caddc co cC wph cA cB rmblgrid.1 rmblgrid.2 addcld rmblgrid.3 addcld
-      wph cD cE caddc co cF wph cD cE rmblgrid.4 rmblgrid.5 addcld rmblgrid.6
-      addcld wph cG cH caddc co cI wph cG cH rmblgrid.7 rmblgrid.8 addcld
-      rmblgrid.9 addcld wph cJ cK caddc co cL wph cJ cK rmblgrid.10
-      rmblgrid.11 addcld rmblgrid.12 addcld rmblgrid.16 rmblgrid.20
-      rmblgrid.24 rmblgrid.13 rmblgrid.17 rmblgrid.21 rmblcol eqtrd $.
+      co caddc co cA cB caddc co cC caddc co cJ cK caddc co cL caddc co cmin
+      co ci cP cT caddc co cX caddc co cM cQ caddc co cU caddc co cmin co cmul
+      co caddc co wph cA cD cmin co ci cN cM cmin co cmul co caddc co cB cE
+      cmin co ci cO cN cmin co cmul co caddc co caddc co cC cF cmin co ci cP
+      cO cmin co cmul co caddc co caddc co cA cB caddc co cC caddc co cD cE
+      caddc co cF caddc co cmin co ci cP cM cmin co cmul co caddc co cD cG
+      cmin co ci cR cQ cmin co cmul co caddc co cE cH cmin co ci cS cR cmin co
+      cmul co caddc co caddc co cF cI cmin co ci cT cS cmin co cmul co caddc
+      co caddc co cD cE caddc co cF caddc co cG cH caddc co cI caddc co cmin
+      co ci cT cQ cmin co cmul co caddc co caddc wph cA cB cC cD cE cF cM cN
+      cO cP rmblgrid.1 rmblgrid.2 rmblgrid.3 rmblgrid.4 rmblgrid.5 rmblgrid.6
+      rmblgrid.13 rmblgrid.14 rmblgrid.15 rmblgrid.16 rmblrow wph cD cE cF cG
+      cH cI cQ cR cS cT rmblgrid.4 rmblgrid.5 rmblgrid.6 rmblgrid.7 rmblgrid.8
+      rmblgrid.9 rmblgrid.17 rmblgrid.18 rmblgrid.19 rmblgrid.20 rmblrow
+      oveq12d wph cG cH cI cJ cK cL cU cV cW cX rmblgrid.7 rmblgrid.8
+      rmblgrid.9 rmblgrid.10 rmblgrid.11 rmblgrid.12 rmblgrid.21 rmblgrid.22
+      rmblgrid.23 rmblgrid.24 rmblrow wph cA cB caddc co cC caddc co cD cE
+      caddc co cF caddc co cG cH caddc co cI caddc co cJ cK caddc co cL caddc
+      co cP cT cX cM cQ cU wph cA cB caddc co cC wph cA cB rmblgrid.1
+      rmblgrid.2 addcld rmblgrid.3 addcld wph cD cE caddc co cF wph cD cE
+      rmblgrid.4 rmblgrid.5 addcld rmblgrid.6 addcld wph cG cH caddc co cI wph
+      cG cH rmblgrid.7 rmblgrid.8 addcld rmblgrid.9 addcld wph cJ cK caddc co
+      cL wph cJ cK rmblgrid.10 rmblgrid.11 addcld rmblgrid.12 addcld
+      rmblgrid.16 rmblgrid.20 rmblgrid.24 rmblgrid.13 rmblgrid.17 rmblgrid.21
+      rmblcol rmrg398 $.
   rmblhole.1 $e |- ( ph -> ( ( A - D ) + ( _i x. ( N - M ) ) ) = 0 ) $.
   rmblhole.2 $e |- ( ph -> ( ( B - E ) + ( _i x. ( O - N ) ) ) = 0 ) $.
   rmblhole.3 $e |- ( ph -> ( ( C - F ) + ( _i x. ( P - O ) ) ) = 0 ) $.
@@ -161,68 +141,45 @@ ${
       cS cmin co cmul co caddc co caddc co caddc co cG cJ cmin co ci cV cU
       cmin co cmul co caddc co cH cK cmin co ci cW cV cmin co cmul co caddc co
       caddc co cI cL cmin co ci cX cW cmin co cmul co caddc co caddc co caddc
-      co cc0 cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cc0
-      caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co wph cA cD cmin
-      co ci cN cM cmin co cmul co caddc co cB cE cmin co ci cO cN cmin co cmul
-      co caddc co caddc co cC cF cmin co ci cP cO cmin co cmul co caddc co
-      caddc co cD cG cmin co ci cR cQ cmin co cmul co caddc co cE cH cmin co
-      ci cS cR cmin co cmul co caddc co caddc co cF cI cmin co ci cT cS cmin
-      co cmul co caddc co caddc co caddc co cc0 cE cH cmin co ci cS cR cmin co
-      cmul co caddc co caddc co cG cJ cmin co ci cV cU cmin co cmul co caddc
-      co cH cK cmin co ci cW cV cmin co cmul co caddc co caddc co cI cL cmin
-      co ci cX cW cmin co cmul co caddc co caddc co cc0 caddc wph cA cD cmin
-      co ci cN cM cmin co cmul co caddc co cB cE cmin co ci cO cN cmin co cmul
-      co caddc co caddc co cC cF cmin co ci cP cO cmin co cmul co caddc co
-      caddc co cc0 cD cG cmin co ci cR cQ cmin co cmul co caddc co cE cH cmin
-      co ci cS cR cmin co cmul co caddc co caddc co cF cI cmin co ci cT cS
-      cmin co cmul co caddc co caddc co cE cH cmin co ci cS cR cmin co cmul co
-      caddc co caddc wph cA cD cmin co ci cN cM cmin co cmul co caddc co cB cE
-      cmin co ci cO cN cmin co cmul co caddc co caddc co cC cF cmin co ci cP
-      cO cmin co cmul co caddc co caddc co cc0 cc0 caddc co cc0 caddc co cc0
+      cc0 cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cc0 cE cH
+      cmin co ci cS cR cmin co cmul co caddc co wph cA cD cmin co ci cN cM
+      cmin co cmul co caddc co cB cE cmin co ci cO cN cmin co cmul co caddc co
+      caddc co cC cF cmin co ci cP cO cmin co cmul co caddc co caddc co cc0 cD
+      cG cmin co ci cR cQ cmin co cmul co caddc co cE cH cmin co ci cS cR cmin
+      co cmul co caddc co caddc co cF cI cmin co ci cT cS cmin co cmul co
+      caddc co caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co caddc
       wph cA cD cmin co ci cN cM cmin co cmul co caddc co cB cE cmin co ci cO
-      cN cmin co cmul co caddc co caddc co cc0 cc0 caddc co cC cF cmin co ci
-      cP cO cmin co cmul co caddc co cc0 caddc wph cA cD cmin co ci cN cM cmin
-      co cmul co caddc co cc0 cB cE cmin co ci cO cN cmin co cmul co caddc co
-      cc0 caddc rmblhole.1 rmblhole.2 oveq12d rmblhole.3 oveq12d wph cc0 cc0
-      caddc co cc0 caddc co cc0 cc0 caddc co cc0 wph cc0 cc0 caddc co cc0 cc0
-      caddc wph cc0 cc0 cc wcel wph 0cn a1i addlidd oveq1d wph cc0 cc0 cc wcel
-      wph 0cn a1i addridd eqtrd eqtrd wph cD cG cmin co ci cR cQ cmin co cmul
-      co caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cF
-      cI cmin co ci cT cS cmin co cmul co caddc co caddc co cc0 cE cH cmin co
-      ci cS cR cmin co cmul co caddc co caddc co cc0 caddc co cE cH cmin co ci
-      cS cR cmin co cmul co caddc co wph cD cG cmin co ci cR cQ cmin co cmul
-      co caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cc0
-      cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cF cI cmin co
-      ci cT cS cmin co cmul co caddc co cc0 caddc wph cD cG cmin co ci cR cQ
+      cN cmin co cmul co caddc co caddc co cC cF cmin co ci cP cO cmin co cmul
+      co caddc co caddc cc0 cc0 caddc co cc0 cc0 wph cA cD cmin co ci cN cM
+      cmin co cmul co caddc co cc0 cB cE cmin co ci cO cN cmin co cmul co
+      caddc co cc0 caddc rmblhole.1 rmblhole.2 oveq12d rmblhole.3 wph cc0 cc0
+      caddc co cc0 caddc cc0 cc0 wph cc0 cc0 cc wcel wph 0cn a1i addlidd wph
+      cc0 cc0 cc wcel wph 0cn a1i addridd rmut248 rmrg398 wph cD cG cmin co ci
+      cR cQ cmin co cmul co caddc co cE cH cmin co ci cS cR cmin co cmul co
+      caddc co caddc co cF cI cmin co ci cT cS cmin co cmul co caddc co caddc
+      cc0 cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cc0 cE cH
+      cmin co ci cS cR cmin co cmul co caddc co wph cD cG cmin co ci cR cQ
       cmin co cmul co caddc co cc0 cE cH cmin co ci cS cR cmin co cmul co
       caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co caddc
       rmblhole.4 wph cE cH cmin co ci cS cR cmin co cmul co caddc co eqidd
-      oveq12d rmblhole.5 oveq12d wph cc0 cE cH cmin co ci cS cR cmin co cmul
-      co caddc co caddc co cc0 caddc co cE cH cmin co ci cS cR cmin co cmul co
-      caddc co cc0 caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co
-      wph cc0 cE cH cmin co ci cS cR cmin co cmul co caddc co caddc co cE cH
-      cmin co ci cS cR cmin co cmul co caddc co cc0 caddc wph cE cH cmin co ci
-      cS cR cmin co cmul co caddc co wph cE cH cS cR rmblgrid.5 rmblgrid.8
-      rmblgrid.19 rmblgrid.18 rmblor addlidd oveq1d wph cE cH cmin co ci cS cR
+      oveq12d rmblhole.5 wph cc0 cE cH cmin co ci cS cR cmin co cmul co caddc
+      co caddc co cc0 caddc cE cH cmin co ci cS cR cmin co cmul co caddc co cE
+      cH cmin co ci cS cR cmin co cmul co caddc co wph cE cH cmin co ci cS cR
       cmin co cmul co caddc co wph cE cH cS cR rmblgrid.5 rmblgrid.8
-      rmblgrid.19 rmblgrid.18 rmblor addridd eqtrd eqtrd oveq12d wph cG cJ
-      cmin co ci cV cU cmin co cmul co caddc co cH cK cmin co ci cW cV cmin co
-      cmul co caddc co caddc co cI cL cmin co ci cX cW cmin co cmul co caddc
-      co caddc co cc0 cc0 caddc co cc0 caddc co cc0 wph cG cJ cmin co ci cV cU
-      cmin co cmul co caddc co cH cK cmin co ci cW cV cmin co cmul co caddc co
-      caddc co cc0 cc0 caddc co cI cL cmin co ci cX cW cmin co cmul co caddc
-      co cc0 caddc wph cG cJ cmin co ci cV cU cmin co cmul co caddc co cc0 cH
-      cK cmin co ci cW cV cmin co cmul co caddc co cc0 caddc rmblhole.6
-      rmblhole.7 oveq12d rmblhole.8 oveq12d wph cc0 cc0 caddc co cc0 caddc co
-      cc0 cc0 caddc co cc0 wph cc0 cc0 caddc co cc0 cc0 caddc wph cc0 cc0 cc
-      wcel wph 0cn a1i addlidd oveq1d wph cc0 cc0 cc wcel wph 0cn a1i addridd
-      eqtrd eqtrd oveq12d wph cc0 cE cH cmin co ci cS cR cmin co cmul co caddc
-      co caddc co cc0 caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co
-      cc0 caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co wph cc0 cE
-      cH cmin co ci cS cR cmin co cmul co caddc co caddc co cE cH cmin co ci
-      cS cR cmin co cmul co caddc co cc0 caddc wph cE cH cmin co ci cS cR cmin
+      rmblgrid.19 rmblgrid.18 rmblor addlidd wph cE cH cmin co ci cS cR cmin
       co cmul co caddc co wph cE cH cS cR rmblgrid.5 rmblgrid.8 rmblgrid.19
-      rmblgrid.18 rmblor addlidd oveq1d wph cE cH cmin co ci cS cR cmin co
-      cmul co caddc co wph cE cH cS cR rmblgrid.5 rmblgrid.8 rmblgrid.19
-      rmblgrid.18 rmblor addridd eqtrd eqtrd eqtr3d $.
+      rmblgrid.18 rmblor addridd rmut248 rmrg398 oveq12d wph cG cJ cmin co ci
+      cV cU cmin co cmul co caddc co cH cK cmin co ci cW cV cmin co cmul co
+      caddc co caddc co cI cL cmin co ci cX cW cmin co cmul co caddc co caddc
+      cc0 cc0 caddc co cc0 cc0 wph cG cJ cmin co ci cV cU cmin co cmul co
+      caddc co cc0 cH cK cmin co ci cW cV cmin co cmul co caddc co cc0 caddc
+      rmblhole.6 rmblhole.7 oveq12d rmblhole.8 wph cc0 cc0 caddc co cc0 caddc
+      cc0 cc0 wph cc0 cc0 cc wcel wph 0cn a1i addlidd wph cc0 cc0 cc wcel wph
+      0cn a1i addridd rmut248 rmrg398 wph cc0 cE cH cmin co ci cS cR cmin co
+      cmul co caddc co caddc co cc0 caddc cE cH cmin co ci cS cR cmin co cmul
+      co caddc co cE cH cmin co ci cS cR cmin co cmul co caddc co wph cE cH
+      cmin co ci cS cR cmin co cmul co caddc co wph cE cH cS cR rmblgrid.5
+      rmblgrid.8 rmblgrid.19 rmblgrid.18 rmblor addlidd wph cE cH cmin co ci
+      cS cR cmin co cmul co caddc co wph cE cH cS cR rmblgrid.5 rmblgrid.8
+      rmblgrid.19 rmblgrid.18 rmblor addridd rmut248 rmrg398 eqtr3d $.
 $}

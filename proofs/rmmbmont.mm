@@ -44,38 +44,32 @@ ${
     wph vm cn vm cv cF cfv cB cres cc cB cmap co wph vm cv cn wcel wa vm cv cF
       cfv cB cres cc cB cmap co wcel cB cc vm cv cF cfv cB cres wf wph vm cv
       cn wcel wa cA cc cB vm cv cF cfv wph vm cv cn wcel wa vm cv cF cfv cc cA
-      cmap co wcel cA cc vm cv cF cfv wf wph vm cv cn wcel wa cn cc cA cmap co
-      vm cv cF wph cn cc cA cmap co cF wf vm cv cn wcel rmmbus.4 adantr wph vm
-      cv cn wcel simpr ffvelcdmd vm cv cF cfv cc cA elmapi syl wph cB cA wss
-      vm cv cn wcel rmmbus.3 adantr fssresd wph vm cv cn wcel wa cc cB vm cv
-      cF cfv cB cres cvv ccnfld ctopn cfv cc cvv wcel wph vm cv cn wcel wa
-      cnex a1i wph cB ccnfld ctopn cfv wcel vm cv cn wcel rmmbus.2 adantr
-      elmapd mpbird fmpttd $.
+      cmap co wcel cA cc vm cv cF cfv wf wph vm cn cc cA cmap co cF rmmbus.4
+      rmts034 vm cv cF cfv cc cA elmapi syl wph cB cA wss vm cv cn wcel
+      rmmbus.3 adantr fssresd wph vm cv cn wcel wa cc cB vm cv cF cfv cB cres
+      cvv ccnfld ctopn cfv cc cvv wcel wph vm cv cn wcel wa cnex a1i wph cB
+      ccnfld ctopn cfv wcel vm cv cn wcel rmmbus.2 adantr elmapd mpbird fmpttd $.
   $( The nth term of the restricted sequence is the restriction of the nth
     term. $)
   rmmbusv $p |- ( ( ph /\ n e. NN ) -> ( ( m e. NN |-> ( ( F ` m ) |` B ) ) `
     n ) = ( ( F ` n ) |` B ) ) $=
     wph vn cv cn wcel wa vm vn cv vm cv cF cfv cB cres vn cv cF cfv cB cres cn
-      vm cn vm cv cF cfv cB cres cmpt cvv vm cn vm cv cF cfv cB cres cmpt eqid
-      vm cv vn cv wceq vm cv cF cfv vn cv cF cfv cB vm cv vn cv cF fveq2
+      cvv vm cv vn cv wceq vm cv cF cfv vn cv cF cfv cB vm cv vn cv cF fveq2
       reseq1d wph vn cv cn wcel simpr vn cv cF cfv cB cres cvv wcel wph vn cv
-      cn wcel wa vn cv cF cfv cB vn cv cF fvex resex a1i fvmptd3 $.
+      cn wcel wa vn cv cF cfv cB vn cv cF fvex resex a1i rmctrl208 $.
   $( The derivative sequence on the smaller open set is the sequence of
     restricted derivatives. $)
   rmmbusd $p |- ( ph -> ( n e. NN |-> ( CC _D ( ( m e. NN |-> ( ( F ` m ) |` B
     ) ) ` n ) ) ) = ( n e. NN |-> ( ( CC _D ( F ` n ) ) |` B ) ) ) $=
     wph vn cn cc vn cv vm cn vm cv cF cfv cB cres cmpt cfv cdv co cc vn cv cF
       cfv cdv co cB cres wph vn cv cn wcel wa cc vn cv vm cn vm cv cF cfv cB
-      cres cmpt cfv cdv co cc vn cv cF cfv cB cres cdv co cc vn cv cF cfv cdv
-      co cB cres wph vn cv cn wcel wa vn cv vm cn vm cv cF cfv cB cres cmpt
-      cfv vn cv cF cfv cB cres cc cdv wph cA cB vm vn cF rmmbus.1 rmmbus.2
-      rmmbus.3 rmmbus.4 rmmbusv oveq2d wph vn cv cn wcel wa cA cB vn cv cF cfv
-      wph cA ccnfld ctopn cfv wcel vn cv cn wcel rmmbus.1 adantr wph cB ccnfld
-      ctopn cfv wcel vn cv cn wcel rmmbus.2 adantr wph vn cv cn wcel wa vn cv
-      cF cfv cc cA cmap co wcel cA cc vn cv cF cfv wf wph vn cv cn wcel wa cn
-      cc cA cmap co vn cv cF wph cn cc cA cmap co cF wf vn cv cn wcel rmmbus.4
-      adantr wph vn cv cn wcel simpr ffvelcdmd vn cv cF cfv cc cA elmapi syl
-      rmmbud eqtrd mpteq2dva $.
+      cres cmpt cfv cdv vn cv cF cfv cB cres cc vn cv cF cfv cdv co cB cres
+      wph cA cB vm vn cF rmmbus.1 rmmbus.2 rmmbus.3 rmmbus.4 rmmbusv wph vn cv
+      cn wcel wa cA cB vn cv cF cfv wph cA ccnfld ctopn cfv wcel vn cv cn wcel
+      rmmbus.1 adantr wph cB ccnfld ctopn cfv wcel vn cv cn wcel rmmbus.2
+      adantr wph vn cv cn wcel wa vn cv cF cfv cc cA cmap co wcel cA cc vn cv
+      cF cfv wf wph vn cn cc cA cmap co cF rmmbus.4 rmts034 vn cv cF cfv cc cA
+      elmapi syl rmmbud rmcs300 mpteq2dva $.
 $}
 
 ${
@@ -294,20 +288,16 @@ ${
       cfv cc0 c1 cabs cmin ccom cbl cfv co cA cmap co wcel cA cc0 c1 cabs cmin
       ccom cbl cfv co vn cv cF cfv wf wph vn cv cn wcel wa vn cv cF cfv cc0 c1
       cabs cmin ccom cbl cfv co cA cmap co wcel cc0 vn cv cF cfv cfv cc0 wceq
-      cA cc vn cv cF cfv cdv co cdm wss wa wph vn cv cn wcel wa vn cv cF cfv
-      cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab wcel vn cv cF cfv cc0 c1 cabs cmin ccom
-      cbl cfv co cA cmap co wcel cc0 vn cv cF cfv cfv cc0 wceq cA cc vn cv cF
-      cfv cdv co cdm wss wa wa wph vn cv cn wcel wa cn cc0 vr cv cfv cc0 wceq
+      cA cc vn cv cF cfv cdv co cdm wss wa vn cv cF cfv cc0 vr cv cfv cc0 wceq
       cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA
-      cmap co crab vn cv cF wph cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co
-      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cF wf vn
-      cv cn wcel rmmbnfseq.2 adantr wph vn cv cn wcel simpr ffvelcdmd cA vn cv
-      cF cfv vr rmmbnf sylib simpld vn cv cF cfv cc0 c1 cabs cmin ccom cbl cfv
-      co cA elmapi syl cc0 c1 cabs cmin ccom cbl cfv co cc wss wph vn cv cn
-      wcel wa rmdkbss a1i fssd wph vn cv cn wcel wa cc cA vn cv cF cfv cvv
-      ccnfld ctopn cfv cc cvv wcel wph vn cv cn wcel wa cnex a1i wph cA ccnfld
-      ctopn cfv wcel vn cv cn wcel rmmbnfseq.1 adantr elmapd mpbird fmpttd $.
+      cmap co crab wph vn cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss
+      wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cF rmmbnfseq.2
+      rmts034 cA vn cv cF cfv vr rmmbnf rmwt063 vn cv cF cfv cc0 c1 cabs cmin
+      ccom cbl cfv co cA elmapi syl cc0 c1 cabs cmin ccom cbl cfv co cc wss
+      wph vn cv cn wcel wa rmdkbss a1i fssd wph vn cv cn wcel wa cc cA vn cv
+      cF cfv cvv ccnfld ctopn cfv cc cvv wcel wph vn cv cn wcel wa cnex a1i
+      wph cA ccnfld ctopn cfv wcel vn cv cn wcel rmmbnfseq.1 adantr elmapd
+      mpbird fmpttd $.
   $( The disk-valued family is contained in the complex function space. $)
   rmmbnfmap $p |- ( ph -> F : NN --> ( CC ^m A ) ) $=
     wph cn cc cA cmap co cF wf cn cc cA cmap co vn cn vn cv cF cfv cmpt wf wph
@@ -322,19 +312,14 @@ ${
       cF cfv cfv cc0 wph vn cv cn wcel wa cc0 vn cv cF cfv cfv cc0 wceq cA cc
       vn cv cF cfv cdv co cdm wss wph vn cv cn wcel wa vn cv cF cfv cc0 c1
       cabs cmin ccom cbl cfv co cA cmap co wcel cc0 vn cv cF cfv cfv cc0 wceq
-      cA cc vn cv cF cfv cdv co cdm wss wa wph vn cv cn wcel wa vn cv cF cfv
-      cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab wcel vn cv cF cfv cc0 c1 cabs cmin ccom
-      cbl cfv co cA cmap co wcel cc0 vn cv cF cfv cfv cc0 wceq cA cc vn cv cF
-      cfv cdv co cdm wss wa wa wph vn cv cn wcel wa cn cc0 vr cv cfv cc0 wceq
+      cA cc vn cv cF cfv cdv co cdm wss wa vn cv cF cfv cc0 vr cv cfv cc0 wceq
       cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA
-      cmap co crab vn cv cF wph cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co
-      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cF wf vn
-      cv cn wcel rmmbnfseq.2 adantr wph vn cv cn wcel simpr ffvelcdmd cA vn cv
-      cF cfv vr rmmbnf sylib simprd simpld mpteq2dva vn cn cc0 fconstmpt
-      eqtr4di cc0 cc wcel c1 cz wcel cn cc0 csn cxp cc0 cli wbr 0cn 1z cc0 c1
-      cn c1 cn wcel c1 cuz cfv cn wss 1nn c1 uznnssnn ax-mp nnex climconst2
-      mp2an eqbrtrdi $.
+      cmap co crab wcel wph vn cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co
+      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cF
+      rmmbnfseq.2 rmts034 cA vn cv cF cfv vr rmmbnf rmfsx066 simpld mpteq2dva
+      vn cn cc0 fconstmpt eqtr4di cc0 cc wcel c1 cz wcel cn cc0 csn cxp cc0
+      cli wbr 0cn 1z cc0 c1 cn c1 cn wcel c1 cuz cfv cn wss 1nn c1 uznnssnn
+      ax-mp nnex climconst2 mp2an eqbrtrdi $.
 $}
 
 ${

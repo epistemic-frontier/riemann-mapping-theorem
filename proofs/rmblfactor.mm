@@ -67,10 +67,9 @@ ${
       cQ ccom cF vq cv cQ cG coeq2 eqeq1d 3anbi123d wph cQ cc0 c1 cabs cmin
       ccom cbl cfv co cA cmap co wcel cA cc0 c1 cabs cmin ccom cbl cfv co cQ
       wf rmblrex.2 wph cc0 c1 cabs cmin ccom cbl cfv co cA cQ ccnfld ctopn cfv
-      ccnfld ctopn cfv cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel
-      wph rmdkbop a1i rmblrex.1 elmapd mpbird wph cc0 cQ cfv cc0 wceq cA cc cQ
-      cdv co cdm wss cG cQ ccom cF wceq rmblrex.3 rmblrex.4 rmblrex.5 3jca
-      rspcedvdw $.
+      ccnfld ctopn cfv wph rmts206 rmblrex.1 elmapd mpbird wph cc0 cQ cfv cc0
+      wceq cA cc cQ cdv co cdm wss cG cQ ccom cF wceq rmblrex.3 rmblrex.4
+      rmblrex.5 3jca rspcedvdw $.
 $}
 
 ${
@@ -85,13 +84,11 @@ ${
   rmblspec.all $e |- ( ph -> A. u e. A ( ( H ` u ) ^ 2 ) = ( G ` u ) ) $.
   $( Specialization of the square-root identity at a point of the source. $)
   rmblspec $p |- ( ( ph /\ x e. A ) -> ( ( H ` x ) ^ 2 ) = ( G ` x ) ) $=
-    wph vx cv cA wcel wa vu cv cH cfv c2 cexp co vu cv cG cfv wceq vx cv cH
-      cfv c2 cexp co vx cv cG cfv wceq vu cA vx cv vu cv vx cv wceq vu cv cH
-      cfv c2 cexp co vx cv cH cfv c2 cexp co vu cv cG cfv vx cv cG cfv vu cv
-      vx cv wceq vu cv cH cfv vx cv cH cfv c2 cexp vu cv vx cv cH fveq2 oveq1d
-      vu cv vx cv cG fveq2 eqeq12d wph vu cv cH cfv c2 cexp co vu cv cG cfv
-      wceq vu cA wral vx cv cA wcel rmblspec.all adantr wph vx cv cA wcel
-      simpr rspcdva $.
+    wph vx cv cA wcel vu cv cH cfv c2 cexp co vu cv cG cfv wceq vx cv cH cfv
+      c2 cexp co vx cv cG cfv wceq vu cA vx cv vu cv vx cv wceq vu cv cH cfv
+      c2 cexp co vx cv cH cfv c2 cexp co vu cv cG cfv vx cv cG cfv vu cv vx cv
+      wceq vu cv cH cfv vx cv cH cfv c2 cexp vu cv vx cv cH fveq2 oveq1d vu cv
+      vx cv cG fveq2 eqeq12d rmblspec.all wph vx cv cA wcel simpr rmcs084 $.
 $}
 
 ${
@@ -105,9 +102,8 @@ ${
     wph vx cv cA wcel wa vx cv cG cfv cG crn wcel vx cv cG cfv cc0 wne wph vx
       cv cA wcel wa cA vx cv cG wph cG cA wfn vx cv cA wcel wph cA cc cG
       rmblnf.1 ffnd adantr wph vx cv cA wcel simpr fnfvelrnd wph vx cv cG cfv
-      cG crn wcel vx cv cG cfv cc0 wne wi vx cv cA wcel wph cc0 cG crn wcel wn
-      vx cv cG cfv cG crn wcel vx cv cG cfv cc0 wne wi rmblnf.2 cc0 cG crn vx
-      cv cG cfv nelelne syl adantr mpd $.
+      cG crn wcel vx cv cG cfv cc0 wne wi vx cv cA wcel cc0 cG crn wcel wn
+      rmblnf.2 cc0 cG crn vx cv cG cfv nelelne rmctrl088 mpd $.
 $}
 
 ${
@@ -219,32 +215,136 @@ ${
       co c1 cR caddc co cdiv co cC vt cv cmul co cmin co c1 c2 cR csqrt cfv
       cmul co c1 cR caddc co cdiv co cC vt cv cmul co cmul co cmin co cdiv co
       cmul co cmpt vq rmblbr.8 wph vx vt cA cC cR cF cH rmblbr.1 rmblbr.2
-      rmblbr.3 rmblbr.4 rmblbr.5 rmblbr.6 wph cH cA cc ccncf co wcel cA cc cH
-      wf rmblbrlift.1 cA cc cH cncff syl wph vx cv cA wcel wa vx cv cH cfv c2
-      cexp co vx cv cG cfv cR cC vx cv cF cfv cmul co cmin co c1 cR cC vx cv
-      cF cfv cmul co cmul co cmin co cdiv co wph vx vu cA cG cH rmblbrlift.2
-      rmblspec rmblbr.val eqtrd rmblxf wph vx vt cA cC cR cF cH rmblbr.1
-      rmblbr.2 rmblbr.3 rmblbr.4 rmblbr.5 rmblbr.6 wph cH cA cc ccncf co wcel
-      cA cc cH wf rmblbrlift.1 cA cc cH cncff syl wph vx cv cA wcel wa vx cv
-      cH cfv c2 cexp co vx cv cG cfv cR cC vx cv cF cfv cmul co cmin co c1 cR
-      cC vx cv cF cfv cmul co cmul co cmin co cdiv co wph vx vu cA cG cH
+      rmblbr.3 rmblbr.4 rmblbr.5 rmblbr.6 wph cH cA cc rmblbrlift.1 rmut148
+      wph vx cv cA wcel wa vx cv cH cfv c2 cexp co vx cv cG cfv cR cC vx cv cF
+      cfv cmul co cmin co c1 cR cC vx cv cF cfv cmul co cmul co cmin co cdiv
+      co wph vx vu cA cG cH rmblbrlift.2 rmblspec rmblbr.val eqtrd rmblxf wph
+      vx vt cA cC cR cF cH rmblbr.1 rmblbr.2 rmblbr.3 rmblbr.4 rmblbr.5
+      rmblbr.6 wph cH cA cc rmblbrlift.1 rmut148 wph vx cv cA wcel wa vx cv cH
+      cfv c2 cexp co vx cv cG cfv cR cC vx cv cF cfv cmul co cmin co c1 cR cC
+      vx cv cF cfv cmul co cmul co cmin co cdiv co wph vx vu cA cG cH
       rmblbrlift.2 rmblspec rmblbr.val eqtrd wph vx cA cG cH rmblbr.8
       rmblbrlift.1 rmblbr.9 rmblbr.10 wph vx vu cA cG cH rmblbrlift.2 rmblspec
       wph vx cA cG rmblbr.9 rmblbr.11 rmblnf rmmbhol rmblbr.7 rmblbrlift.3
       rmblx0 wph vx vt cA cC cR cF cH rmblbr.1 rmblbr.2 rmblbr.3 rmblbr.4
-      rmblbr.5 rmblbr.6 wph cH cA cc ccncf co wcel cA cc cH wf rmblbrlift.1 cA
-      cc cH cncff syl wph vx cv cA wcel wa vx cv cH cfv c2 cexp co vx cv cG
-      cfv cR cC vx cv cF cfv cmul co cmin co c1 cR cC vx cv cF cfv cmul co
-      cmul co cmin co cdiv co wph vx vu cA cG cH rmblbrlift.2 rmblspec
-      rmblbr.val eqtrd wph vx cA cG cH rmblbr.8 rmblbrlift.1 rmblbr.9
-      rmblbr.10 wph vx vu cA cG cH rmblbrlift.2 rmblspec wph vx cA cG rmblbr.9
-      rmblbr.11 rmblnf rmmbhol rmblxhol wph vx vt cA cC cR cF cH rmblbr.1
-      rmblbr.2 rmblbr.3 rmblbr.4 rmblbr.5 rmblbr.6 wph cH cA cc ccncf co wcel
-      cA cc cH wf rmblbrlift.1 cA cc cH cncff syl wph vx cv cA wcel wa vx cv
-      cH cfv c2 cexp co vx cv cG cfv cR cC vx cv cF cfv cmul co cmin co c1 cR
-      cC vx cv cF cfv cmul co cmul co cmin co cdiv co wph vx vu cA cG cH
-      rmblbrlift.2 rmblspec rmblbr.val eqtrd rmblxri rmblrex $.
+      rmblbr.5 rmblbr.6 wph cH cA cc rmblbrlift.1 rmut148 wph vx cv cA wcel wa
+      vx cv cH cfv c2 cexp co vx cv cG cfv cR cC vx cv cF cfv cmul co cmin co
+      c1 cR cC vx cv cF cfv cmul co cmul co cmin co cdiv co wph vx vu cA cG cH
+      rmblbrlift.2 rmblspec rmblbr.val eqtrd wph vx cA cG cH rmblbr.8
+      rmblbrlift.1 rmblbr.9 rmblbr.10 wph vx vu cA cG cH rmblbrlift.2 rmblspec
+      wph vx cA cG rmblbr.9 rmblbr.11 rmblnf rmmbhol rmblxhol wph vx vt cA cC
+      cR cF cH rmblbr.1 rmblbr.2 rmblbr.3 rmblbr.4 rmblbr.5 rmblbr.6 wph cH cA
+      cc rmblbrlift.1 rmut148 wph vx cv cA wcel wa vx cv cH cfv c2 cexp co vx
+      cv cG cfv cR cC vx cv cF cfv cmul co cmin co c1 cR cC vx cv cF cfv cmul
+      co cmul co cmin co cdiv co wph vx vu cA cG cH rmblbrlift.2 rmblspec
+      rmblbr.val eqtrd rmblxri rmblrex $.
 $}
+${
+  $d A v $.
+  $d A w $.
+  $d A x $.
+  $d B v $.
+  $d B w $.
+  $d B x $.
+  $d B y $.
+  $d B z $.
+  $d C v $.
+  $d C w $.
+  $d C y $.
+  $d C z $.
+  $d D v $.
+  $d D w $.
+  $d D y $.
+  $d D z $.
+  $d P v $.
+  $d P w $.
+  $d P y $.
+  $d P z $.
+  $d ph v $.
+  $d ph w $.
+  $d ph y $.
+  $d ps v $.
+  $d ps w $.
+  $d v w $.
+  $d v x $.
+  $d v y $.
+  $d v z $.
+  $d w x $.
+  $d w y $.
+  $d w z $.
+  $d x y $.
+  $d x z $.
+  $d y z $.
+  rmgd009.1 $e |- ( ph -> C e. RR ) $.
+  rmgd009.2 $e |- ( ph -> 0 < C ) $.
+  rmgd009.3 $e |- ( ph -> C < 1 ) $.
+  rmgd009.4 $e |- ( ph -> D e. CC ) $.
+  rmgd009.5 $e |- ( ph -> ( abs ` D ) = 1 ) $.
+  rmgd009.6 $e |- ( ph -> P : B --> ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
+  rmgd009.7 $e |- ( ph -> 0 e. B ) $.
+  rmgd009.8 $e |- ( ph -> B e. ( TopOpen ` CCfld ) ) $.
+  rmgd009.9 $e |- ( ph -> A : B --> CC ) $.
+  rmgd009.10 $e |- ( ph -> B C_ dom ( CC _D A ) ) $.
+  rmgd009.11 $e |- ( ph -> -. 0 e. ran A ) $.
+  rmgd009.12 $e |- ( ( ( ph /\ y e. ( B -cn-> CC ) ) /\ ( ( ps /\ A. x e. B (
+    ( y ` x ) ^ 2 ) = ( A ` x ) ) /\ ( y ` 0 ) = ( sqrt ` C ) ) ) -> ph ) $.
+  rmgd009.13 $e |- ( ( ph /\ v e. B ) -> ( A ` v ) = ( ( C - ( D x. ( P ` v )
+    ) ) / ( 1 - ( C x. ( D x. ( P ` v ) ) ) ) ) ) $.
+  $( Shared derivation using rmjointcut266, rmblbranch, ad2antrr, ad2antrr,
+    ad2antrr. $)
+  rmgd009 $p |- ( ph -> ( E. y e. ( B -cn-> CC ) ( ( ps /\ A. x e. B ( ( y ` x
+    ) ^ 2 ) = ( A ` x ) ) /\ ( y ` 0 ) = ( sqrt ` C ) ) -> E. z e. ( ( 0 (
+    ball ` ( abs o. - ) ) 1 ) ^m B ) ( ( z ` 0 ) = 0 /\ B C_ dom ( CC _D z )
+    /\ ( ( w e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( w x. ( ( ( ( 2 x. ( sqrt
+    ` C ) ) / ( 1 + C ) ) - ( D x. w ) ) / ( 1 - ( ( ( 2 x. ( sqrt ` C ) ) / (
+    1 + C ) ) x. ( D x. w ) ) ) ) ) ) o. z ) = P ) ) ) $=
+    wph wps vx cv vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy
+      cv cfv cC csqrt cfv wceq wa cc0 vz cv cfv cc0 wceq cB cc vz cv cdv co
+      cdm wss vw cc0 c1 cabs cmin ccom cbl cfv co vw cv c2 cC csqrt cfv cmul
+      co c1 cC caddc co cdiv co cD vw cv cmul co cmin co c1 c2 cC csqrt cfv
+      cmul co c1 cC caddc co cdiv co cD vw cv cmul co cmul co cmin co cdiv co
+      cmul co cmpt vz cv ccom cP wceq vz vy cc0 c1 cabs cmin ccom cbl cfv co
+      cB cmap co cB cc ccncf co wph vy cv cB cc ccncf co wcel wa wps vx cv vy
+      cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt
+      cfv wceq wa wa vv vx vw cB cD cC cP cA vy cv vz wph cC cr wcel vy cv cB
+      cc ccncf co wcel wps vx cv vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB
+      wral wa cc0 vy cv cfv cC csqrt cfv wceq wa rmgd009.1 ad2antrr wph cc0 cC
+      clt wbr vy cv cB cc ccncf co wcel wps vx cv vy cv cfv c2 cexp co vx cv
+      cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt cfv wceq wa rmgd009.2
+      ad2antrr wph cC c1 clt wbr vy cv cB cc ccncf co wcel wps vx cv vy cv cfv
+      c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt cfv
+      wceq wa rmgd009.3 ad2antrr wph cD cc wcel vy cv cB cc ccncf co wcel wps
+      vx cv vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv
+      cC csqrt cfv wceq wa rmgd009.4 ad2antrr wph cD cabs cfv c1 wceq vy cv cB
+      cc ccncf co wcel wps vx cv vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB
+      wral wa cc0 vy cv cfv cC csqrt cfv wceq wa rmgd009.5 ad2antrr wph cB cc0
+      c1 cabs cmin ccom cbl cfv co cP wf vy cv cB cc ccncf co wcel wps vx cv
+      vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC
+      csqrt cfv wceq wa rmgd009.6 ad2antrr wph cc0 cB wcel vy cv cB cc ccncf
+      co wcel wps vx cv vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa
+      cc0 vy cv cfv cC csqrt cfv wceq wa rmgd009.7 ad2antrr wph cB ccnfld
+      ctopn cfv wcel vy cv cB cc ccncf co wcel wps vx cv vy cv cfv c2 cexp co
+      vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt cfv wceq wa
+      rmgd009.8 ad2antrr wph cB cc cA wf vy cv cB cc ccncf co wcel wps vx cv
+      vy cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC
+      csqrt cfv wceq wa rmgd009.9 ad2antrr wph cB cc cA cdv co cdm wss vy cv
+      cB cc ccncf co wcel wps vx cv vy cv cfv c2 cexp co vx cv cA cfv wceq vx
+      cB wral wa cc0 vy cv cfv cC csqrt cfv wceq wa rmgd009.10 ad2antrr wph
+      cc0 cA crn wcel wn vy cv cB cc ccncf co wcel wps vx cv vy cv cfv c2 cexp
+      co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt cfv wceq wa
+      rmgd009.11 ad2antrr wph vy cv cB cc ccncf co wcel wa wps vx cv vy cv cfv
+      c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt cfv
+      wceq wa wa wph vv cv cB wcel vv cv cA cfv cC cD vv cv cP cfv cmul co
+      cmin co c1 cC cD vv cv cP cfv cmul co cmul co cmin co cdiv co wceq
+      rmgd009.12 rmgd009.13 sylan wph vy cv cB cc ccncf co wcel wps vx cv vy
+      cv cfv c2 cexp co vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt
+      cfv wceq wa simplr wph vy cv cB cc ccncf co wcel wa wps vx cv vy cv cfv
+      c2 cexp co vx cv cA cfv wceq vx cB wral cc0 vy cv cfv cC csqrt cfv wceq
+      simprlr wph vy cv cB cc ccncf co wcel wa wps vx cv vy cv cfv c2 cexp co
+      vx cv cA cfv wceq vx cB wral wa cc0 vy cv cfv cC csqrt cfv wceq simprr
+      rmblbranch rmjointcut266 $.
+$}
+
 
 ${
   $d u h v z $.
@@ -314,89 +414,16 @@ ${
       cA cmap co wrex wph vz vv vu cA cC cR vh cF rmblfactor.1 rmblfactor.2
       rmblfactor.3 rmblfactor.4 rmblfactor.5 rmblfactor.6 rmblfactor.7
       rmblfactor.8 rmblfactor.9 rmblfactor.10 rmblfactor.11 rmblfactor.12
-      rmblfactor.13 rmblcov wph cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2
-      cexp co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF
-      cfv cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa cc0 vh
-      cv cfv cR csqrt cfv wceq wa cc0 vq cv cfv cc0 wceq cA cc vq cv cdv co
-      cdm wss vt cc0 c1 cabs cmin ccom cbl cfv co vt cv c2 cR csqrt cfv cmul
-      co c1 cR caddc co cdiv co cC vt cv cmul co cmin co c1 c2 cR csqrt cfv
-      cmul co c1 cR caddc co cdiv co cC vt cv cmul co cmul co cmin co cdiv co
-      cmul co cmpt vq cv ccom cF wceq w3a vq cc0 c1 cabs cmin ccom cbl cfv co
-      cA cmap co wrex vh cA cc ccncf co wph vh cv cA cc ccncf co wcel wa cA cc
-      cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv
-      cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co
-      cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa
-      cc0 vq cv cfv cc0 wceq cA cc vq cv cdv co cdm wss vt cc0 c1 cabs cmin
-      ccom cbl cfv co vt cv c2 cR csqrt cfv cmul co c1 cR caddc co cdiv co cC
-      vt cv cmul co cmin co c1 c2 cR csqrt cfv cmul co c1 cR caddc co cdiv co
-      cC vt cv cmul co cmul co cmin co cdiv co cmul co cmpt vq cv ccom cF wceq
-      w3a vq cc0 c1 cabs cmin ccom cbl cfv co cA cmap co wrex wph vh cv cA cc
-      ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co
-      vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF cfv
-      cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv
-      cfv cR csqrt cfv wceq wa wa vx vu vt cA cC cR cF vv cA cR cC vv cv cF
-      cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv
-      co cmpt vh cv vq wph cR cr wcel vh cv cA cc ccncf co wcel cA cc cc0 csn
-      cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv
-      cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv co
-      cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa
-      rmblfactor.1 ad2antrr wph cc0 cR clt wbr vh cv cA cc ccncf co wcel cA cc
-      cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv
-      cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co
-      cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa
-      rmblfactor.2 ad2antrr wph cR c1 clt wbr vh cv cA cc ccncf co wcel cA cc
-      cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv
-      cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co
-      cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa
-      rmblfactor.3 ad2antrr wph cC cc wcel vh cv cA cc ccncf co wcel cA cc cc0
-      csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv cF
-      cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv
-      co cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa
-      rmblfactor.4 ad2antrr wph cC cabs cfv c1 wceq vh cv cA cc ccncf co wcel
-      cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC
-      vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin
-      co cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq
-      wa rmblfactor.5 ad2antrr wph cA cc0 c1 cabs cmin ccom cbl cfv co cF wf
-      vh cv cA cc ccncf co wcel cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2
-      cexp co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF
-      cfv cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa cc0 vh
-      cv cfv cR csqrt cfv wceq wa rmblfactor.6 ad2antrr wph cc0 cA wcel vh cv
-      cA cc ccncf co wcel cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp
-      co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF cfv
-      cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv
-      cfv cR csqrt cfv wceq wa rmblfactor.8 ad2antrr wph cA ccnfld ctopn cfv
-      wcel vh cv cA cc ccncf co wcel cA cc cc0 csn cdif vh cv wf vu cv vh cv
-      cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC
-      vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa
-      cc0 vh cv cfv cR csqrt cfv wceq wa rmblfactor.11 ad2antrr wph cA cc vv
+      rmblfactor.13 rmblcov wph cA cc cc0 csn cdif vh cv wf vu vh vq vt vx vv
       cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul
-      co cmin co cdiv co cmpt wf vh cv cA cc ccncf co wcel cA cc cc0 csn cdif
-      vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv cmul
-      co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt
-      cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa wph vv cA cC
-      cR cF rmblfactor.1 rmblfactor.2 rmblfactor.3 rmblfactor.4 rmblfactor.5
-      rmblfactor.6 rmblradf ad2antrr wph cA cc vv cA cR cC vv cv cF cfv cmul
-      co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt
-      cdv co cdm wss vh cv cA cc ccncf co wcel cA cc cc0 csn cdif vh cv wf vu
-      cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co
-      c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt cfv wceq vu
-      cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa wph vv cA cC cR cF
+      co cmin co cdiv co cmpt cA cR cC cF rmblfactor.1 rmblfactor.2
+      rmblfactor.3 rmblfactor.4 rmblfactor.5 rmblfactor.6 rmblfactor.8
+      rmblfactor.11 wph vv cA cC cR cF rmblfactor.1 rmblfactor.2 rmblfactor.3
+      rmblfactor.4 rmblfactor.5 rmblfactor.6 rmblradf wph vv cA cC cR cF
       rmblfactor.1 rmblfactor.2 rmblfactor.3 rmblfactor.4 rmblfactor.5
-      rmblfactor.6 rmblfactor.7 rmblradh ad2antrr wph cc0 vv cA cR cC vv cv cF
-      cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv
-      co cmpt crn wcel wn vh cv cA cc ccncf co wcel cA cc cc0 csn cdif vh cv
-      wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv cmul co
-      cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt cfv
-      wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa wph vv cA cC cR cF
-      rmblfactor.1 rmblfactor.2 rmblfactor.3 rmblfactor.4 rmblfactor.5
-      rmblfactor.6 rmblfactor.7 rmblfactor.10 rmblradnr ad2antrr wph vh cv cA
-      cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp
-      co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF cfv
-      cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv
-      cfv cR csqrt cfv wceq wa wa wph vx cv cA wcel vx cv vv cA cR cC vv cv cF
-      cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv
-      co cmpt cfv cR cC vx cv cF cfv cmul co cmin co c1 cR cC vx cv cF cfv
-      cmul co cmul co cmin co cdiv co wceq wph vh cv cA cc ccncf co wcel cA cc
+      rmblfactor.6 rmblfactor.7 rmblradh wph vv cA cC cR cF rmblfactor.1
+      rmblfactor.2 rmblfactor.3 rmblfactor.4 rmblfactor.5 rmblfactor.6
+      rmblfactor.7 rmblfactor.10 rmblradnr wph vh cv cA cc ccncf co wcel cA cc
       cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv
       cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co cmin co
       cdiv co cmpt cfv wceq vu cA wral wa cc0 vh cv cfv cR csqrt cfv wceq wa
@@ -405,17 +432,6 @@ ${
       adantr wph cR c1 clt wbr vx cv cA wcel rmblfactor.3 adantr wph cC cc
       wcel vx cv cA wcel rmblfactor.4 adantr wph cC cabs cfv c1 wceq vx cv cA
       wcel rmblfactor.5 adantr wph cA cc0 c1 cabs cmin ccom cbl cfv co cF wf
-      vx cv cA wcel rmblfactor.6 adantr wph vx cv cA wcel simpr rmblrv sylan
-      wph vh cv cA cc ccncf co wcel cA cc cc0 csn cdif vh cv wf vu cv vh cv
-      cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co c1 cR cC
-      vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt cfv wceq vu cA wral wa
-      cc0 vh cv cfv cR csqrt cfv wceq wa simplr wph vh cv cA cc ccncf co wcel
-      wa cA cc cc0 csn cdif vh cv wf vu cv vh cv cfv c2 cexp co vu cv vv cA cR
-      cC vv cv cF cfv cmul co cmin co c1 cR cC vv cv cF cfv cmul co cmul co
-      cmin co cdiv co cmpt cfv wceq vu cA wral cc0 vh cv cfv cR csqrt cfv wceq
-      simprlr wph vh cv cA cc ccncf co wcel wa cA cc cc0 csn cdif vh cv wf vu
-      cv vh cv cfv c2 cexp co vu cv vv cA cR cC vv cv cF cfv cmul co cmin co
-      c1 cR cC vv cv cF cfv cmul co cmul co cmin co cdiv co cmpt cfv wceq vu
-      cA wral wa cc0 vh cv cfv cR csqrt cfv wceq simprr rmblbranch ex
-      rexlimdva mpd $.
+      vx cv cA wcel rmblfactor.6 adantr wph vx cv cA wcel simpr rmblrv rmgd009
+      mpd $.
 $}

@@ -12,13 +12,11 @@ ${
       rmanres.1 rmanres.2 rmanf jca wph cA cc wss cS cc wss wph cA cF
       rmanres.2 rmanss wph cS cA cc rmanres.3 wph cA cF rmanres.2 rmanss sstrd
       jca cA cS cc ccnfld ctopn cfv cF ccnfld ctopn cfv ccnfld ctopn cfv eqid
-      ccnfld ctopn cfv cc crest co ccnfld ctopn cfv ccnfld ctopn cfv ctop wcel
-      ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eqcomi dvres syl2anc wph cS ccnfld ctopn cfv cnt cfv cfv cS cc cF
-      cdv co wph ccnfld ctopn cfv ctop wcel cS ccnfld ctopn cfv wcel cS ccnfld
-      ctopn cfv cnt cfv cfv cS wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid
-      cnfldtop rmanres.4 cS ccnfld ctopn cfv isopn3i sylancr reseq2d eqtrd $.
+      ccnfld ctopn cfv cc crest co ccnfld ctopn cfv rmfsx033 eqcomi dvres
+      syl2anc wph cS ccnfld ctopn cfv cnt cfv cfv cS cc cF cdv co wph ccnfld
+      ctopn cfv ctop wcel cS ccnfld ctopn cfv wcel cS ccnfld ctopn cfv cnt cfv
+      cfv cS wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop rmanres.4 cS
+      ccnfld ctopn cfv isopn3i sylancr reseq2d eqtrd $.
   $( Holomorphicity is preserved by restriction to an open subset. $)
   rmanres $p |- ( ph -> S C_ dom ( CC _D ( F |` S ) ) ) $=
     wph cS cS cc cF cS cres cdv co cdm cS ssid wph cc cF cS cres cdv co cdm cc
@@ -46,16 +44,14 @@ ${
       rmanbhres.3 rmanbhres.2 wph ccnfld ctopn cfv ctop wcel cA ccnfld ctopn
       cfv wcel cS ccnfld ctopn cfv cA crest co wcel cS ccnfld ctopn cfv wcel
       cS cA wss wa wb ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop wph cA
-      cB cF wph cA cB cF wf1o cA cB cF wf wph cA cB cF wf1o cA cc cF cdv co
-      cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp1d cA cB cF f1of
-      syl wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm
-      wss rmanbhres.1 simp2d rmanop cA cS ccnfld ctopn cfv restopn2 sylancr
-      mpbir2and cS cF ccnfld ctopn cfv cA crest co ccnfld ctopn cfv cB crest
-      co hmeoima syl2anc wph ccnfld ctopn cfv ctop wcel cB ccnfld ctopn cfv
-      wcel cF cS cima ccnfld ctopn cfv cB crest co wcel cF cS cima ccnfld
-      ctopn cfv wcel cF cS cima cB wss wa wb ccnfld ctopn cfv ccnfld ctopn cfv
-      eqid cnfldtop wph cA cB cF rmanbhres.1 rmanbhop cB cF cS cima ccnfld
-      ctopn cfv restopn2 sylancr mpbid simpld $.
+      cB cF wph cA cB cF rmanbhres.1 rmctrl243 wph cA cB cF wf1o cA cc cF cdv
+      co cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp2d rmanop cA cS
+      ccnfld ctopn cfv restopn2 sylancr mpbir2and cS cF ccnfld ctopn cfv cA
+      crest co ccnfld ctopn cfv cB crest co hmeoima syl2anc wph ccnfld ctopn
+      cfv ctop wcel cB ccnfld ctopn cfv wcel cF cS cima ccnfld ctopn cfv cB
+      crest co wcel cF cS cima ccnfld ctopn cfv wcel cF cS cima cB wss wa wb
+      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop wph cA cB cF rmanbhres.1
+      rmanbhop cB cF cS cima ccnfld ctopn cfv restopn2 sylancr mpbid simpld $.
   $( Restrict a biholomorphism to an open subset, with its actual image as
     target. $)
   rmanbhres $p |- ( ph -> ( ( F |` S ) : S -1-1-onto-> ( F " S ) /\ S C_ dom (
@@ -65,24 +61,21 @@ ${
       cS cima cF cS cres wf1o wph cA cB cF wf1o cA cB cF wf1 wph cA cB cF wf1o
       cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp1d
       cA cB cF f1of1 syl rmanbhres.2 cA cB cS cF f1ores syl2anc wph cA cB cS
-      cF wph cA cB cF wf1o cA cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm
-      wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp1d cA cB cF f1of syl
-      wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss
-      rmanbhres.1 simp2d rmanbhres.2 rmanbhres.3 rmanres wph cF cS cima cc cF
-      ccnv cF cS cima cres cdv co cdm cc cF cS cres ccnv cdv co cdm wph cB cA
-      cF cS cima cF ccnv wph cB cA cF ccnv wf1o cB cA cF ccnv wf wph cA cB cF
-      wf1o cB cA cF ccnv wf1o wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc
-      cF ccnv cdv co cdm wss rmanbhres.1 simp1d cA cB cF f1ocnv syl cB cA cF
-      ccnv f1of syl wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv
-      cdv co cdm wss rmanbhres.1 simp3d wph cA cB cF cS wph cA cB cF wf1o cA
-      cB cF wf wph cA cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co
-      cdm wss rmanbhres.1 simp1d cA cB cF f1of syl fimassd wph cA cB cS cF
-      rmanbhres.1 rmanbhres.2 rmanbhres.3 rmanbhima rmanres wph cc cF cS cres
-      ccnv cdv co cc cF ccnv cF cS cima cres cdv co wph cF cS cres ccnv cF
-      ccnv cF cS cima cres cc cdv wph cF ccnv wfun cF cS cres ccnv cF ccnv cF
-      cS cima cres wceq wph cB cA cF ccnv wph cB cA cF ccnv wf1o cB cA cF ccnv
-      wf wph cA cB cF wf1o cB cA cF ccnv wf1o wph cA cB cF wf1o cA cc cF cdv
-      co cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp1d cA cB cF
-      f1ocnv syl cB cA cF ccnv f1of syl ffund cS cF funcnvres syl oveq2d dmeqd
-      sseqtrrd 3jca $.
+      cF wph cA cB cF rmanbhres.1 rmctrl243 wph cA cB cF wf1o cA cc cF cdv co
+      cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp2d rmanbhres.2
+      rmanbhres.3 rmanres wph cF cS cima cc cF ccnv cF cS cima cres cdv co cdm
+      cc cF cS cres ccnv cdv co cdm wph cB cA cF cS cima cF ccnv wph cB cA cF
+      ccnv wf1o cB cA cF ccnv wf wph cA cB cF wf1o cB cA cF ccnv wf1o wph cA
+      cB cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss
+      rmanbhres.1 simp1d cA cB cF f1ocnv syl cB cA cF ccnv f1of syl wph cA cB
+      cF wf1o cA cc cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1
+      simp3d wph cA cB cF cS wph cA cB cF rmanbhres.1 rmctrl243 fimassd wph cA
+      cB cS cF rmanbhres.1 rmanbhres.2 rmanbhres.3 rmanbhima rmanres wph cc cF
+      cS cres ccnv cdv co cc cF ccnv cF cS cima cres cdv co wph cF cS cres
+      ccnv cF ccnv cF cS cima cres cc cdv wph cF ccnv wfun cF cS cres ccnv cF
+      ccnv cF cS cima cres wceq wph cB cA cF ccnv wph cB cA cF ccnv wf1o cB cA
+      cF ccnv wf wph cA cB cF wf1o cB cA cF ccnv wf1o wph cA cB cF wf1o cA cc
+      cF cdv co cdm wss cB cc cF ccnv cdv co cdm wss rmanbhres.1 simp1d cA cB
+      cF f1ocnv syl cB cA cF ccnv f1of syl ffund cS cF funcnvres syl oveq2d
+      dmeqd sseqtrrd 3jca $.
 $}

@@ -52,9 +52,8 @@ ${
       ccom cbl cfv co wcel vg cC wph vg cv cC wcel wa cA cc0 c1 cabs cmin ccom
       cbl cfv co cX vg cv wph vg cv cC wcel wa cA cc0 c1 cabs cmin ccom cbl
       cfv co cC vg cv vd vl rmreadre.d wph cA ccnfld ctopn cfv wcel vg cv cC
-      wcel rmreadre.op adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn
-      cfv wcel wph vg cv cC wcel wa rmdkbop a1i wph vg cv cC wcel simpr
-      rmcandf wph cX cA wcel vg cv cC wcel rmreadre.x adantr ffvelcdmd
+      wcel rmreadre.op adantr wph vg cv cC wcel wa rmts206 wph vg cv cC wcel
+      simpr rmcandf wph cX cA wcel vg cv cC wcel rmreadre.x adantr ffvelcdmd
       ralrimiva rmexbnd cc0 c1 cicc co cr wss wph cc0 cr wcel c1 cr wcel cc0
       c1 cicc co cr wss 0re 1re cc0 c1 iccssre mp2an a1i fssd $.
 $}

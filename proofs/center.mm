@@ -13,28 +13,22 @@ ${
     wph vz c2 cR cmul co c2 cS cmul co cS cneg cS cneg cR cneg cR cneg wph cS
       cneg cS cneg c2 cS cmul co caddc co cicc co cR cneg cR cneg c2 cR cmul
       co caddc co cicc co wss cS cneg cS cicc co cR cneg cR cicc co wss wph cR
-      cneg cr wcel cR cr wcel wa cR cneg cS cneg cle wbr cS cR cle wbr wa cS
-      cneg cS cicc co cR cneg cR cicc co wss wph cR cneg cr wcel cR cr wcel
-      wph cR wph cR rmrtsqmono.2 rpred renegcld wph cR rmrtsqmono.2 rpred jca
-      wph cR cneg cS cneg cle wbr cS cR cle wbr wph cS cR cle wbr cR cneg cS
-      cneg cle wbr rmrtsqmono.3 wph cS cR wph cS rmrtsqmono.1 rpred wph cR
-      rmrtsqmono.2 rpred lenegd mpbid rmrtsqmono.3 jca cR cneg cR cS cneg cS
-      iccss syl2anc wph cS cneg cS cneg c2 cS cmul co caddc co cicc co cS cneg
-      cS cicc co cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg cR
-      cicc co wph cS rmrtsqmono.1 rmrtcenterint wph cR rmrtsqmono.2
-      rmrtcenterint sseq12d mpbird wph cS cneg cS cneg c2 cS cmul co caddc co
-      cicc co cR cneg cR cneg c2 cR cmul co caddc co cicc co wss cS cneg cS
-      cicc co cR cneg cR cicc co wss wph cR cneg cr wcel cR cr wcel wa cR cneg
-      cS cneg cle wbr cS cR cle wbr wa cS cneg cS cicc co cR cneg cR cicc co
-      wss wph cR cneg cr wcel cR cr wcel wph cR wph cR rmrtsqmono.2 rpred
-      renegcld wph cR rmrtsqmono.2 rpred jca wph cR cneg cS cneg cle wbr cS cR
-      cle wbr wph cS cR cle wbr cR cneg cS cneg cle wbr rmrtsqmono.3 wph cS cR
-      wph cS rmrtsqmono.1 rpred wph cR rmrtsqmono.2 rpred lenegd mpbid
-      rmrtsqmono.3 jca cR cneg cR cS cneg cS iccss syl2anc wph cS cneg cS cneg
-      c2 cS cmul co caddc co cicc co cS cneg cS cicc co cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR cneg cR cicc co wph cS rmrtsqmono.1
-      rmrtcenterint wph cR rmrtsqmono.2 rmrtcenterint sseq12d mpbird rmrtsqss
-      $.
+      cneg cR cS cneg cS wph cR wph cR rmrtsqmono.2 rpred renegcld wph cR
+      rmrtsqmono.2 rpred wph cS cR cle wbr cR cneg cS cneg cle wbr
+      rmrtsqmono.3 wph cS cR wph cS rmrtsqmono.1 rpred wph cR rmrtsqmono.2
+      rpred lenegd mpbid rmrtsqmono.3 rmfsx384 wph cS cneg cS cneg c2 cS cmul
+      co caddc co cicc co cS cneg cS cicc co cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co cR cneg cR cicc co wph cS rmrtsqmono.1 rmrtcenterint
+      wph cR rmrtsqmono.2 rmrtcenterint sseq12d mpbird wph cS cneg cS cneg c2
+      cS cmul co caddc co cicc co cR cneg cR cneg c2 cR cmul co caddc co cicc
+      co wss cS cneg cS cicc co cR cneg cR cicc co wss wph cR cneg cR cS cneg
+      cS wph cR wph cR rmrtsqmono.2 rpred renegcld wph cR rmrtsqmono.2 rpred
+      wph cS cR cle wbr cR cneg cS cneg cle wbr rmrtsqmono.3 wph cS cR wph cS
+      rmrtsqmono.1 rpred wph cR rmrtsqmono.2 rpred lenegd mpbid rmrtsqmono.3
+      rmfsx384 wph cS cneg cS cneg c2 cS cmul co caddc co cicc co cS cneg cS
+      cicc co cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg cR cicc
+      co wph cS rmrtsqmono.1 rmrtcenterint wph cR rmrtsqmono.2 rmrtcenterint
+      sseq12d mpbird rmrtsqss $.
 $}
 
 ${
@@ -49,20 +43,18 @@ ${
   rmrtsqrad $p |- ( ph -> ( ( abs ` A ) ^ 2 ) <_ ( 2 x. ( R ^ 2 ) ) ) $=
     wph cA cR rmrtsqrad.1 wph cA cc wcel cA cre cfv cR cneg cR cneg c2 cR cmul
       co caddc co cicc co wcel cA cim cfv cR cneg cR cneg c2 cR cmul co caddc
-      co cicc co wcel wa wph cA vz cv cre cfv cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co wcel vz cv cim cfv cR cneg cR cneg c2 cR cmul co caddc
-      co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre cfv cR cneg cR cneg
+      co cicc co wcel wa cA vz cv cre cfv cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co wcel vz cv cim cfv cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co wcel wa vz cc crab rmrtsqrad.2 vz cA c2 cR cmul co cR cneg cR
+      cneg rmrtsqel rmwt063 wph cA cre cfv cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co cR cneg cR cicc co wph cA cc wcel cA cre cfv cR cneg cR cneg
       c2 cR cmul co caddc co cicc co wcel cA cim cfv cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co wcel wa wa rmrtsqrad.2 vz cA c2 cR cmul co cR
-      cneg cR cneg rmrtsqel sylib simpld wph cA cre cfv cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR cneg cR cicc co wph cA cc wcel cA cre cfv cR
+      cmul co caddc co cicc co wcel wph cA vz cv cre cfv cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co wcel vz cv cim cfv cR cneg cR cneg c2 cR cmul
+      co caddc co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre cfv cR
       cneg cR cneg c2 cR cmul co caddc co cicc co wcel cA cim cfv cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co wcel wph cA vz cv cre cfv cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co wcel vz cv cim cfv cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre
-      cfv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel cA cim cfv cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa wa rmrtsqrad.2 vz cA
-      c2 cR cmul co cR cneg cR cneg rmrtsqel sylib simprld wph cR rmrtsqrad.1
+      cneg c2 cR cmul co caddc co cicc co wcel wa wa rmrtsqrad.2 vz cA c2 cR
+      cmul co cR cneg cR cneg rmrtsqel sylib simprld wph cR rmrtsqrad.1
       rmrtcenterint eleqtrd wph cA cim cfv cR cneg cR cneg c2 cR cmul co caddc
       co cicc co cR cneg cR cicc co wph cA cc wcel cA cre cfv cR cneg cR cneg
       c2 cR cmul co caddc co cicc co wcel cA cim cfv cR cneg cR cneg c2 cR
@@ -78,13 +70,11 @@ ${
   rmrtsqabs $p |- ( ph -> ( abs ` A ) <_ ( 2 x. R ) ) $=
     wph cA cR rmrtsqrad.1 wph cA cc wcel cA cre cfv cR cneg cR cneg c2 cR cmul
       co caddc co cicc co wcel cA cim cfv cR cneg cR cneg c2 cR cmul co caddc
-      co cicc co wcel wa wph cA vz cv cre cfv cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co wcel vz cv cim cfv cR cneg cR cneg c2 cR cmul co caddc
-      co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre cfv cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co wcel cA cim cfv cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co wcel wa wa rmrtsqrad.2 vz cA c2 cR cmul co cR
-      cneg cR cneg rmrtsqel sylib simpld wph vz cA cR rmrtsqrad.1 rmrtsqrad.2
-      rmrtsqrad rmrtsqtwice $.
+      co cicc co wcel wa cA vz cv cre cfv cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co wcel vz cv cim cfv cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co wcel wa vz cc crab rmrtsqrad.2 vz cA c2 cR cmul co cR cneg cR
+      cneg rmrtsqel rmwt063 wph vz cA cR rmrtsqrad.1 rmrtsqrad.2 rmrtsqrad
+      rmrtsqtwice $.
 $}
 
 ${
@@ -99,66 +89,53 @@ ${
       co wcel wph cA cc wcel cA cabs cfv c1 clt wbr wph cA cc wcel cA cre cfv
       c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co
       cicc co wcel cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
-      cdiv co cmul co caddc co cicc co wcel wa wph cA vz cv cre cfv c1 c2 cdiv
-      co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co
-      wcel vz cv cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre
+      cdiv co cmul co caddc co cicc co wcel wa cA vz cv cre cfv c1 c2 cdiv co
+      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
+      vz cv cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
+      cmul co caddc co cicc co wcel wa vz cc crab rmrtsqunitpt.1 vz cA c2 c1
+      c2 cdiv co cmul co c1 c2 cdiv co cneg c1 c2 cdiv co cneg rmrtsqel
+      rmwt063 wph cA cabs cfv c1 clt wbr cA cabs cfv c2 cexp co c1 c2 cexp co
+      clt wbr wph cA cabs cfv c2 cexp co c1 c1 c2 cexp co clt wph cA cabs cfv
+      c2 cexp co c1 c2 cdiv co c1 wph cA cabs cfv wph cA wph cA cc wcel cA cre
       cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
       co cicc co wcel cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
-      c2 cdiv co cmul co caddc co cicc co wcel wa wa rmrtsqunitpt.1 vz cA c2
+      c2 cdiv co cmul co caddc co cicc co wcel wa cA vz cv cre cfv c1 c2 cdiv
+      co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co
+      wcel vz cv cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv
+      co cmul co caddc co cicc co wcel wa vz cc crab rmrtsqunitpt.1 vz cA c2
       c1 c2 cdiv co cmul co c1 c2 cdiv co cneg c1 c2 cdiv co cneg rmrtsqel
-      sylib simpld wph cA cabs cfv c1 clt wbr cA cabs cfv c2 cexp co c1 c2
-      cexp co clt wbr wph cA cabs cfv c2 cexp co c1 c1 c2 cexp co clt wph cA
-      cabs cfv c2 cexp co c1 c2 cdiv co c1 wph cA cabs cfv wph cA wph cA cc
-      wcel cA cre cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv
-      co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel wa wph cA vz cv
-      cre cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel vz cv cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co
-      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel wa vz cc crab wcel
+      rmwt063 abscld resqcld c1 c2 cdiv co cr wcel wph halfre a1i wph 1red wph
+      cA cabs cfv c2 cexp co c2 c1 c2 cdiv co c2 cexp co cmul co c1 c2 cdiv co
+      cle wph vz cA c1 c2 cdiv co wph c1 c1 crp wcel wph 1rp a1i rphalfcld
+      rmrtsqunitpt.1 rmrtsqrad wph c2 c1 c2 cdiv co c2 cexp co cmul co c2 c1
+      c2 cdiv co cmul co c1 c2 cdiv co cmul co c1 c1 c2 cdiv co cmul co c1 c2
+      cdiv co wph c2 c1 c2 cdiv co c2 cexp co cmul co c2 c1 c2 cdiv co c1 c2
+      cdiv co cmul co cmul co c2 c1 c2 cdiv co cmul co c1 c2 cdiv co cmul co
+      wph c1 c2 cdiv co c2 cexp co c1 c2 cdiv co c1 c2 cdiv co cmul co c2 cmul
+      wph c1 c2 cdiv co c1 c2 cdiv co cc wcel wph halfcn a1i sqvald oveq2d wph
+      c2 c1 c2 cdiv co c1 c2 cdiv co wph 2cnd c1 c2 cdiv co cc wcel wph halfcn
+      a1i c1 c2 cdiv co cc wcel wph halfcn a1i mulassd eqtr4d wph c2 c1 c2
+      cdiv co cmul co c1 c1 c2 cdiv co cmul c2 c1 c2 cdiv co cmul co c1 wceq
+      wph 2thalfe1 a1i oveq1d wph c1 c2 cdiv co c1 c2 cdiv co cc wcel wph
+      halfcn a1i mullidd 3eqtrd breqtrd c1 c2 cdiv co c1 clt wbr wph halflt1
+      a1i lelttrd c1 c2 cexp co c1 wceq wph sq1 a1i breqtrrd wph cA cabs cfv
+      c1 wph cA wph cA cc wcel cA cre cfv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel cA cim cfv c1 c2
+      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
+      co wcel wa cA vz cv cre cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1
+      c2 cdiv co cmul co caddc co cicc co wcel vz cv cim cfv c1 c2 cdiv co
+      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
+      wa vz cc crab rmrtsqunitpt.1 vz cA c2 c1 c2 cdiv co cmul co c1 c2 cdiv
+      co cneg c1 c2 cdiv co cneg rmrtsqel rmwt063 abscld wph 1red wph cA wph
       cA cc wcel cA cre cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2
       cdiv co cmul co caddc co cicc co wcel cA cim cfv c1 c2 cdiv co cneg c1
-      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel wa wa
+      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel wa cA vz
+      cv cre cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul
+      co caddc co cicc co wcel vz cv cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co
+      cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel wa vz cc crab
       rmrtsqunitpt.1 vz cA c2 c1 c2 cdiv co cmul co c1 c2 cdiv co cneg c1 c2
-      cdiv co cneg rmrtsqel sylib simpld abscld resqcld c1 c2 cdiv co cr wcel
-      wph halfre a1i wph 1red wph cA cabs cfv c2 cexp co c2 c1 c2 cdiv co c2
-      cexp co cmul co c1 c2 cdiv co cle wph vz cA c1 c2 cdiv co wph c1 c1 crp
-      wcel wph 1rp a1i rphalfcld rmrtsqunitpt.1 rmrtsqrad wph c2 c1 c2 cdiv co
-      c2 cexp co cmul co c2 c1 c2 cdiv co cmul co c1 c2 cdiv co cmul co c1 c1
-      c2 cdiv co cmul co c1 c2 cdiv co wph c2 c1 c2 cdiv co c2 cexp co cmul co
-      c2 c1 c2 cdiv co c1 c2 cdiv co cmul co cmul co c2 c1 c2 cdiv co cmul co
-      c1 c2 cdiv co cmul co wph c1 c2 cdiv co c2 cexp co c1 c2 cdiv co c1 c2
-      cdiv co cmul co c2 cmul wph c1 c2 cdiv co c1 c2 cdiv co cc wcel wph
-      halfcn a1i sqvald oveq2d wph c2 c1 c2 cdiv co c1 c2 cdiv co wph 2cnd c1
-      c2 cdiv co cc wcel wph halfcn a1i c1 c2 cdiv co cc wcel wph halfcn a1i
-      mulassd eqtr4d wph c2 c1 c2 cdiv co cmul co c1 c1 c2 cdiv co cmul c2 c1
-      c2 cdiv co cmul co c1 wceq wph 2thalfe1 a1i oveq1d wph c1 c2 cdiv co c1
-      c2 cdiv co cc wcel wph halfcn a1i mullidd 3eqtrd breqtrd c1 c2 cdiv co
-      c1 clt wbr wph halflt1 a1i lelttrd c1 c2 cexp co c1 wceq wph sq1 a1i
-      breqtrrd wph cA cabs cfv c1 wph cA wph cA cc wcel cA cre cfv c1 c2 cdiv
-      co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co
-      wcel cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co
-      cmul co caddc co cicc co wcel wa wph cA vz cv cre cfv c1 c2 cdiv co cneg
-      c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz cv
-      cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co
-      caddc co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre cfv c1 c2
-      cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc
-      co wcel cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv
-      co cmul co caddc co cicc co wcel wa wa rmrtsqunitpt.1 vz cA c2 c1 c2
-      cdiv co cmul co c1 c2 cdiv co cneg c1 c2 cdiv co cneg rmrtsqel sylib
-      simpld abscld wph 1red wph cA wph cA cc wcel cA cre cfv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul
-      co caddc co cicc co wcel wa wph cA vz cv cre cfv c1 c2 cdiv co cneg c1
-      c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel vz cv cim
-      cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc
-      co cicc co wcel wa vz cc crab wcel cA cc wcel cA cre cfv c1 c2 cdiv co
-      cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul co caddc co cicc co wcel
-      cA cim cfv c1 c2 cdiv co cneg c1 c2 cdiv co cneg c2 c1 c2 cdiv co cmul
-      co caddc co cicc co wcel wa wa rmrtsqunitpt.1 vz cA c2 c1 c2 cdiv co
-      cmul co c1 c2 cdiv co cneg c1 c2 cdiv co cneg rmrtsqel sylib simpld
-      absge0d cc0 c1 cle wbr wph 0le1 a1i lt2sqd mpbird jca cA rmdkbel sylibr
-      $.
+      cdiv co cneg rmrtsqel rmwt063 absge0d cc0 c1 cle wbr wph 0le1 a1i lt2sqd
+      mpbird jca cA rmdkbel sylibr $.
 $}
 
 ${

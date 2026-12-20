@@ -39,12 +39,11 @@ ${
   rmanwpt $p |- ( ph -> Z e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) \ { 0 } ) ) $=
     wph cZ cc0 c1 cabs cmin ccom cbl cfv co cc0 wph cZ cc wcel cZ cabs cfv c1
       clt wbr cZ cc0 c1 cabs cmin ccom cbl cfv co wcel rmanwpt.3 wph cZ cabs
-      cfv c2 cR cmul co c1 wph cZ rmanwpt.3 abscld wph c2 cR cmul co wph c2 cR
-      c2 crp wcel wph 2rp a1i rmanwpt.1 rpmulcld rpred wph 1red rmanwpt.5
-      rmanwpt.2 lelttrd cZ rmdkbel sylanbrc wph cZ cc0 wne cc0 cZ cabs cfv clt
-      wbr wph cZ cabs cfv wph cZ cabs cfv cR wph cZ rmanwpt.3 abscld rmanwpt.1
-      rmanwpt.4 rpgecld rpgt0d wph cZ cc wcel cZ cc0 wne cc0 cZ cabs cfv clt
-      wbr wb rmanwpt.3 cZ absgt0 syl mpbird eldifsnd $.
+      cfv c2 cR cmul co c1 wph cZ rmanwpt.3 abscld wph c2 cR cmul co wph cR
+      2rp rmanwpt.1 rmctrl086 rpred wph 1red rmanwpt.5 rmanwpt.2 lelttrd cZ
+      rmdkbel sylanbrc wph cZ cc0 wne cc0 cZ cabs cfv clt wbr cZ cc wcel wph
+      cZ cabs cfv wph cZ cabs cfv cR wph cZ rmanwpt.3 abscld rmanwpt.1
+      rmanwpt.4 rpgecld rpgt0d rmanwpt.3 cZ absgt0 rmut134 eldifsnd $.
 $}
 
 ${
@@ -86,43 +85,37 @@ ${
       cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx
       cv cdiv co cmul co cmin co cmpt cfv cabs cfv cT cZ cabs cfv cdiv co cle
       wbr wph cZ cabs cfv c2 cR cmul co cD wph cZ rmanwub.3 abscld wph c2 cR
-      cmul co wph c2 cR c2 crp wcel wph 2rp a1i rmanwub.1 rpmulcld rpred wph
-      cD rmanwub.7 rpred rmanwub.5 rmanwub.8 lelttrd wph vj cv cabs cfv cD clt
-      wbr vj cv vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF cfv
-      cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx
-      cv cdiv co cmul co cmin co cmpt cfv cabs cfv cT vj cv cabs cfv cdiv co
-      cle wbr wi cZ cabs cfv cD clt wbr cZ vx cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 csn cdif vx cv cF cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co
-      cc0 cc cF cdv co cfv c1 vx cv cdiv co cmul co cmin co cmpt cfv cabs cfv
-      cT cZ cabs cfv cdiv co cle wbr wi vj cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 csn cdif cZ vj cv cZ wceq vj cv cabs cfv cD clt wbr cZ cabs cfv cD
-      clt wbr vj cv vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF
-      cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1
-      vx cv cdiv co cmul co cmin co cmpt cfv cabs cfv cT vj cv cabs cfv cdiv
-      co cle wbr cZ vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF
-      cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1
-      vx cv cdiv co cmul co cmin co cmpt cfv cabs cfv cT cZ cabs cfv cdiv co
-      cle wbr vj cv cZ wceq vj cv cabs cfv cZ cabs cfv cD clt vj cv cZ cabs
-      fveq2 breq1d vj cv cZ wceq vj cv vx cc0 c1 cabs cmin ccom cbl cfv co cc0
-      csn cdif vx cv cF cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc
-      cF cdv co cfv c1 vx cv cdiv co cmul co cmin co cmpt cfv cabs cfv cZ vx
-      cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv
-      cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx cv cdiv co
-      cmul co cmin co cmpt cfv cabs cfv cT vj cv cabs cfv cdiv co cT cZ cabs
-      cfv cdiv co cle vj cv cZ wceq vj cv vx cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 csn cdif vx cv cF cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co
-      cc0 cc cF cdv co cfv c1 vx cv cdiv co cmul co cmin co cmpt cfv cZ vx cc0
+      cmul co wph cR 2rp rmanwub.1 rmctrl086 rpred wph cD rmanwub.7 rpred
+      rmanwub.5 rmanwub.8 lelttrd wph vj cv cabs cfv cD clt wbr vj cv vx cc0
       c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv cmin
       co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx cv cdiv co cmul
-      co cmin co cmpt cfv cabs vj cv cZ vx cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 csn cdif vx cv cF cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co
-      cc0 cc cF cdv co cfv c1 vx cv cdiv co cmul co cmin co cmpt fveq2 fveq2d
-      vj cv cZ wceq vj cv cabs cfv cZ cabs cfv cT cdiv vj cv cZ cabs fveq2
-      oveq2d breq12d imbi12d rmanwub.9 wph cR cZ rmanwub.1 rmanwub.2 rmanwub.3
-      rmanwub.4 rmanwub.5 rmanwpt rspcdva mpd wph cR cZ cabs cfv cT rmanwub.1
-      wph cZ cabs cfv cR wph cZ rmanwub.3 abscld rmanwub.1 rmanwub.4 rpgecld
-      wph cT rmanwub.6 rpred wph cT rmanwub.6 rpge0d rmanwub.4 lediv2ad letrd
-      $.
+      co cmin co cmpt cfv cabs cfv cT vj cv cabs cfv cdiv co cle wbr wi cZ
+      cabs cfv cD clt wbr cZ vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif
+      vx cv cF cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv
+      co cfv c1 vx cv cdiv co cmul co cmin co cmpt cfv cabs cfv cT cZ cabs cfv
+      cdiv co cle wbr wi vj cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif cZ
+      vj cv cZ wceq vj cv cabs cfv cD clt wbr cZ cabs cfv cD clt wbr vj cv vx
+      cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv
+      cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx cv cdiv co
+      cmul co cmin co cmpt cfv cabs cfv cT vj cv cabs cfv cdiv co cle wbr cZ
+      vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv
+      cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx cv cdiv co
+      cmul co cmin co cmpt cfv cabs cfv cT cZ cabs cfv cdiv co cle wbr vj cv
+      cZ wceq vj cv cabs cfv cZ cabs cfv cD clt vj cv cZ cabs fveq2 breq1d vj
+      cv cZ wceq vj cv vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv
+      cF cfv cc0 cF cfv cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv
+      c1 vx cv cdiv co cmul co cmin co cmpt cfv cabs cZ vx cc0 c1 cabs cmin
+      ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv cmin co vx cv c2
+      cexp co cdiv co cc0 cc cF cdv co cfv c1 vx cv cdiv co cmul co cmin co
+      cmpt cfv cT vj cv cabs cfv cdiv co cT cZ cabs cfv cdiv co cle vj cv cZ
+      vx cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv
+      cmin co vx cv c2 cexp co cdiv co cc0 cc cF cdv co cfv c1 vx cv cdiv co
+      cmul co cmin co cmpt fveq2 vj cv cZ wceq vj cv cabs cfv cZ cabs cfv cT
+      cdiv vj cv cZ cabs fveq2 oveq2d rmrg379 imbi12d rmanwub.9 wph cR cZ
+      rmanwub.1 rmanwub.2 rmanwub.3 rmanwub.4 rmanwub.5 rmanwpt rspcdva mpd
+      wph cR cZ cabs cfv cT rmanwub.1 wph cZ cabs cfv cR wph cZ rmanwub.3
+      abscld rmanwub.1 rmanwub.4 rpgecld wph cT rmanwub.6 rpred wph cT
+      rmanwub.6 rpge0d rmanwub.4 lediv2ad letrd $.
 $}
 
 ${

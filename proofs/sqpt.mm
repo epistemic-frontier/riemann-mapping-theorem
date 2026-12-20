@@ -25,6 +25,14 @@ ${
       cicc co vz cv cA cre fveq2 eleq1d vz cv cA wceq vz cv cim cfv cA cim cfv
       cY cY cR caddc co cicc co vz cv cA cim fveq2 eleq1d anbi12d elrab $.
 $}
+${
+  rmut039.1 $e |- ( ph -> A e. RR ) $.
+  rmut039.2 $e |- ( ph -> B e. RR+ ) $.
+  $( Shared derivation using readdcld, rpred. $)
+  rmut039 $p |- ( ph -> ( A + B ) e. RR ) $=
+    wph cA cB rmut039.1 wph cB rmut039.2 rpred readdcld $.
+$}
+
 
 ${
   $d z X $.
@@ -54,27 +62,26 @@ ${
       wceq vz cv cim cfv cU ci cV cmul co caddc co cim cfv cY cY cR caddc co
       cicc co vz cv cU ci cV cmul co caddc co cim fveq2 eleq1d anbi12d wph cU
       cV wph cX cr wcel cX cR caddc co cr wcel cU cX cX cR caddc co cicc co
-      wcel cU cr wcel rmrtsqpt.1 wph cX cR rmrtsqpt.1 wph cR rmrtsqpt.3 rpred
-      readdcld rmrtsqpt.4 cX cX cR caddc co cU eliccre syl3anc wph cY cr wcel
-      cY cR caddc co cr wcel cV cY cY cR caddc co cicc co wcel cV cr wcel
-      rmrtsqpt.2 wph cY cR rmrtsqpt.2 wph cR rmrtsqpt.3 rpred readdcld
-      rmrtsqpt.5 cY cY cR caddc co cV eliccre syl3anc rmrtpoint wph cU ci cV
-      cmul co caddc co cre cfv cX cX cR caddc co cicc co wcel cU ci cV cmul co
-      caddc co cim cfv cY cY cR caddc co cicc co wcel wph cU ci cV cmul co
-      caddc co cre cfv cU cX cX cR caddc co cicc co wph cU cV wph cX cr wcel
-      cX cR caddc co cr wcel cU cX cX cR caddc co cicc co wcel cU cr wcel
-      rmrtsqpt.1 wph cX cR rmrtsqpt.1 wph cR rmrtsqpt.3 rpred readdcld
+      wcel cU cr wcel rmrtsqpt.1 wph cX cR rmrtsqpt.1 rmrtsqpt.3 rmut039
       rmrtsqpt.4 cX cX cR caddc co cU eliccre syl3anc wph cY cr wcel cY cR
       caddc co cr wcel cV cY cY cR caddc co cicc co wcel cV cr wcel rmrtsqpt.2
-      wph cY cR rmrtsqpt.2 wph cR rmrtsqpt.3 rpred readdcld rmrtsqpt.5 cY cY
-      cR caddc co cV eliccre syl3anc crred rmrtsqpt.4 eqeltrd wph cU ci cV
+      wph cY cR rmrtsqpt.2 rmrtsqpt.3 rmut039 rmrtsqpt.5 cY cY cR caddc co cV
+      eliccre syl3anc rmrtpoint wph cU ci cV cmul co caddc co cre cfv cX cX cR
+      caddc co cicc co wcel cU ci cV cmul co caddc co cim cfv cY cY cR caddc
+      co cicc co wcel wph cU ci cV cmul co caddc co cre cfv cU cX cX cR caddc
+      co cicc co wph cU cV wph cX cr wcel cX cR caddc co cr wcel cU cX cX cR
+      caddc co cicc co wcel cU cr wcel rmrtsqpt.1 wph cX cR rmrtsqpt.1
+      rmrtsqpt.3 rmut039 rmrtsqpt.4 cX cX cR caddc co cU eliccre syl3anc wph
+      cY cr wcel cY cR caddc co cr wcel cV cY cY cR caddc co cicc co wcel cV
+      cr wcel rmrtsqpt.2 wph cY cR rmrtsqpt.2 rmrtsqpt.3 rmut039 rmrtsqpt.5 cY
+      cY cR caddc co cV eliccre syl3anc crred rmrtsqpt.4 eqeltrd wph cU ci cV
       cmul co caddc co cim cfv cV cY cY cR caddc co cicc co wph cU cV wph cX
       cr wcel cX cR caddc co cr wcel cU cX cX cR caddc co cicc co wcel cU cr
-      wcel rmrtsqpt.1 wph cX cR rmrtsqpt.1 wph cR rmrtsqpt.3 rpred readdcld
-      rmrtsqpt.4 cX cX cR caddc co cU eliccre syl3anc wph cY cr wcel cY cR
-      caddc co cr wcel cV cY cY cR caddc co cicc co wcel cV cr wcel rmrtsqpt.2
-      wph cY cR rmrtsqpt.2 wph cR rmrtsqpt.3 rpred readdcld rmrtsqpt.5 cY cY
-      cR caddc co cV eliccre syl3anc crimd rmrtsqpt.5 eqeltrd jca elrabd $.
+      wcel rmrtsqpt.1 wph cX cR rmrtsqpt.1 rmrtsqpt.3 rmut039 rmrtsqpt.4 cX cX
+      cR caddc co cU eliccre syl3anc wph cY cr wcel cY cR caddc co cr wcel cV
+      cY cY cR caddc co cicc co wcel cV cr wcel rmrtsqpt.2 wph cY cR
+      rmrtsqpt.2 rmrtsqpt.3 rmut039 rmrtsqpt.5 cY cY cR caddc co cV eliccre
+      syl3anc crimd rmrtsqpt.5 eqeltrd jca elrabd $.
 $}
 
 ${

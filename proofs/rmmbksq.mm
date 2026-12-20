@@ -165,71 +165,71 @@ ${
       cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif
       c1 vx cv cdiv co cmpt cfv citg cre cfv vt cR cneg cR cneg c2 cR cmul co
       caddc co cicc co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1
-      vx cv cdiv co cmpt cfv citg cre cfv cmin co caddc co vt cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc
-      co cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt
-      cv c2 cexp co cR c2 cexp co caddc co cdiv co citg caddc co vt cR cneg cR
+      vx cv cdiv co cmpt cfv citg cre cfv cmin co caddc vt cR cneg cR cneg c2
+      cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co
+      cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv
+      c2 cexp co cR c2 cexp co caddc co cdiv co citg caddc co vt cR cneg cR
       cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co
       caddc co cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co
-      cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg caddc co caddc
-      co wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR
-      cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
-      vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg c2 cR
-      cmul co caddc co cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
-      cmpt cfv citg cmin co ci vt cR cneg cR cneg c2 cR cmul co caddc co cicc
-      co cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx cc cc0
-      csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1
-      vx cv cdiv co cmpt cfv citg cmin co cmul co caddc co cim cfv vt cR cneg
-      cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co caddc co
-      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2
-      cR cmul co caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul
-      co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cmin co
-      cim cfv ci vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2
-      cR cmul co caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx
-      cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc
-      co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
-      cmpt cfv citg cmin co cmul co cim cfv caddc co vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc
-      co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cmin co cim cfv vt
-      cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR cmul co
-      caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
-      cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg
-      ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv
-      citg cmin co cre cfv caddc co vt cR cneg cR cneg c2 cR cmul co caddc co
-      cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv
-      cdiv co cmpt cfv citg cim cfv vt cR cneg cR cneg c2 cR cmul co caddc co
-      cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc co vx cc
-      cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cim cfv cmin co vt cR cneg
-      cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR cmul co caddc co ci
-      vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
-      cre cfv vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt
-      cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
-      cre cfv cmin co caddc co wph vt cR cneg cR cneg c2 cR cmul co caddc co
-      cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv
-      cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co
-      vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv citg cmin co ci vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cmin co cmul co wph vt cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co
+      cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg caddc co wph vt
+      cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co
       caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR
       cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc
       co cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
-      wph vx vt cR rmmbkiv.1 rmmbke1c wph vx vt cR rmmbkiv.1 rmmbke2c subcld
-      wph ci vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR
-      cmul co caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv
-      cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co
-      cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
-      cmpt cfv citg cmin co ci cc wcel wph axicn a1i wph vt cR cneg cR cneg c2
-      cR cmul co caddc co cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul
-      co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg
-      cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul co caddc co
-      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg wph vx vt cR rmmbkiv.1
+      cmin co ci vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2
+      cR cmul co caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx
+      cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc
+      co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
+      cmpt cfv citg cmin co cmul co caddc co cim cfv vt cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn
+      cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc
+      co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cmin co cim cfv ci
+      vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR cmul co
+      caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
+      cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg
+      ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv
+      citg cmin co cmul co cim cfv caddc co vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1
+      vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc co vx cc
+      cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cmin co cim cfv vt cR cneg
+      cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR cmul co caddc co ci
+      vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
+      vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul
+      co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cmin co
+      cre cfv caddc co vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv
+      ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv
+      citg cim cfv vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci
+      cR cneg c2 cR cmul co caddc co cmul co caddc co vx cc cc0 csn cdif c1 vx
+      cv cdiv co cmpt cfv citg cim cfv cmin co vt cR cneg cR cneg c2 cR cmul
+      co caddc co cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul co
+      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cre cfv vt cR
+      cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul co
+      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cre cfv cmin
+      co caddc co wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv
+      ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv
+      citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg
+      c2 cR cmul co caddc co cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv
+      co cmpt cfv citg cmin co ci vt cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx cc
+      cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn
+      cdif c1 vx cv cdiv co cmpt cfv citg cmin co cmul co wph vt cR cneg cR
+      cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co caddc co vx
+      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul co
+      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg wph vx vt cR
+      rmmbkiv.1 rmmbke1c wph vx vt cR rmmbkiv.1 rmmbke2c subcld wph ci vt cR
+      cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR cmul co caddc
+      co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt
+      cfv citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt
+      cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
+      cmin co ci cc wcel wph axicn a1i wph vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc
+      co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg vt cR cneg cR cneg
+      c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul co caddc co vx cc
+      cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg wph vx vt cR rmmbkiv.1
       rmmbke3c wph vx vt cR rmmbkiv.1 rmmbke4c subcld mulcld imaddd wph ci vt
       cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg c2 cR cmul co
       caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
@@ -308,82 +308,52 @@ ${
       cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cim cfv vt cR cneg cR cneg
       c2 cR cmul co caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co
       cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cim
-      cfv cmin co vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv
-      c2 cexp co cR c2 cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
-      co citg caddc co vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR
-      cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx cc cc0 csn cdif
-      c1 vx cv cdiv co cmpt cfv citg cre cfv vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1
-      vx cv cdiv co cmpt cfv citg cre cfv cmin co vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
-      co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2
-      cexp co cR c2 cexp co caddc co cdiv co citg caddc co caddc wph vt cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cim cfv vt cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg c2 cR cmul
-      co caddc co cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt
-      cfv citg cim cfv cmin co vt cR cneg cR cneg c2 cR cmul co caddc co cicc
-      co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg vt cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co
-      caddc co cdiv co citg cneg cmin co vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg
-      vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR
-      c2 cexp co caddc co cdiv co citg caddc co wph vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv citg cim cfv vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
-      co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR
-      cneg c2 cR cmul co caddc co cmul co caddc co vx cc cc0 csn cdif c1 vx cv
-      cdiv co cmpt cfv citg cim cfv vt cR cneg cR cneg c2 cR cmul co caddc co
-      cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg cneg
-      cmin wph vx vt cR rmmbkiv.1 rmmbke1p wph vt cR cneg cR cneg c2 cR cmul
-      co caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cim cfv vt cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2
-      cexp co caddc co cdiv co cneg citg vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg
-      cneg wph vx vt cR rmmbkiv.1 rmmbke2p wph vt cR rmmbkiv.1 rmmbkneg eqtr4d
-      oveq12d wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv
-      c2 cexp co cR c2 cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
-      co citg wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv
-      c2 cexp co cR c2 cexp co caddc co cdiv co citg wph vt cR rmmbkiv.1
-      rmmbkreal recnd wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR
-      vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg wph vt cR rmmbkiv.1
-      rmmbkreal recnd subnegd eqtrd wph vt cR cneg cR cneg c2 cR cmul co caddc
-      co cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cre cfv vt cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cre cfv cmin co vt cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2
-      cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co
-      cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg cneg
-      cmin co vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2
+      cfv cmin vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2
       cexp co cR c2 cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR
       cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
-      co citg caddc co wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co
-      cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv citg cre cfv vt cR cneg cR cneg c2 cR
+      co citg cneg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv
+      c2 cexp co cR c2 cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR
       cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
-      co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt
-      cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg
-      cre cfv vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2
-      cexp co cR c2 cexp co caddc co cdiv co citg cneg cmin wph vx vt cR
-      rmmbkiv.1 rmmbke3p wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co
-      cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
-      cmpt cfv citg cre cfv vt cR cneg cR cneg c2 cR cmul co caddc co cicc co
-      cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co cneg citg vt cR cneg
-      cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co
-      caddc co cdiv co citg cneg wph vx vt cR rmmbkiv.1 rmmbke4p wph vt cR
-      rmmbkiv.1 rmmbkneg eqtr4d oveq12d wph vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg
-      vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR
-      c2 cexp co caddc co cdiv co citg wph vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg
-      wph vt cR rmmbkiv.1 rmmbkreal recnd wph vt cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg
-      wph vt cR rmmbkiv.1 rmmbkreal recnd subnegd eqtrd oveq12d eqtrd $.
+      co citg caddc co wph vx vt cR rmmbkiv.1 rmmbke1p wph vt cR cneg cR cneg
+      c2 cR cmul co caddc co cicc co vt cv ci cR cneg c2 cR cmul co caddc co
+      cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cim
+      cfv vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp
+      co cR c2 cexp co caddc co cdiv co cneg citg vt cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv
+      co citg cneg wph vx vt cR rmmbkiv.1 rmmbke2p wph vt cR rmmbkiv.1
+      rmmbkneg eqtr4d wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR
+      vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg vt cR cneg cR cneg
+      c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc
+      co cdiv co citg wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR
+      vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg wph vt cR rmmbkiv.1
+      rmmbkreal recnd wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR
+      vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg wph vt cR rmmbkiv.1
+      rmmbkreal recnd subnegd rmrg398 wph vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc
+      co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cre cfv vt cR cneg
+      cR cneg c2 cR cmul co caddc co cicc co cR cneg ci vt cv cmul co caddc co
+      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv citg cre cfv cmin vt cR
+      cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2
+      cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg cneg vt
+      cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2
+      cexp co caddc co cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co citg caddc co
+      wph vx vt cR rmmbkiv.1 rmmbke3p wph vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1
+      vx cv cdiv co cmpt cfv citg cre cfv vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co cdiv co cneg
+      citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv c2 cexp
+      co cR c2 cexp co caddc co cdiv co citg cneg wph vx vt cR rmmbkiv.1
+      rmmbke4p wph vt cR rmmbkiv.1 rmmbkneg eqtr4d wph vt cR cneg cR cneg c2
+      cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co
+      cdiv co citg vt cR cneg cR cneg c2 cR cmul co caddc co cicc co cR vt cv
+      c2 cexp co cR c2 cexp co caddc co cdiv co citg wph vt cR cneg cR cneg c2
+      cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc co
+      cdiv co citg wph vt cR rmmbkiv.1 rmmbkreal recnd wph vt cR cneg cR cneg
+      c2 cR cmul co caddc co cicc co cR vt cv c2 cexp co cR c2 cexp co caddc
+      co cdiv co citg wph vt cR rmmbkiv.1 rmmbkreal recnd subnegd rmrg398
+      rmts267 $.
   $( The imaginary part of the positively oriented contour integral is at
     least four. $)
   rmmbkim4 $p |- ( ph -> 4 <_ ( Im ` ( ( S. ( -u R [,] ( -u R + ( 2 x. R ) ) )

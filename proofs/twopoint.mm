@@ -40,18 +40,17 @@ ${
       cmin co cdiv co cmul co cabs cfv cZ cabs cfv clt wph cW cZ cT cD cZ cmul
       co cmin co c1 cT cD cZ cmul co cmul co cmin co cdiv co cmul co cabs
       rmexblw.2 fveq2d wph cD cT cZ rmexbl.1 rmexbl.2 rmexbl.3 rmexbl.4
-      rmexbl.5 rmexbl.6 rmexbl.7 wph cZ cc0 wne cc0 cZ cabs cfv clt wbr wph
-      cc0 cZ cT cD cZ cmul co cmin co c1 cT cD cZ cmul co cmul co cmin co cdiv
-      co cmul co cabs cfv cZ cabs cfv wph 0red wph cZ cT cD cZ cmul co cmin co
-      c1 cT cD cZ cmul co cmul co cmin co cdiv co cmul co wph cD cT cZ
-      rmexbl.1 rmexbl.2 rmexbl.3 rmexbl.4 rmexbl.5 rmexbl.6 rmexbl.7 rmblcl
-      abscld wph cZ rmexbl.6 abscld wph cc0 cW cabs cfv cZ cT cD cZ cmul co
-      cmin co c1 cT cD cZ cmul co cmul co cmin co cdiv co cmul co cabs cfv clt
-      rmexblw.1 wph cW cZ cT cD cZ cmul co cmin co c1 cT cD cZ cmul co cmul co
-      cmin co cdiv co cmul co cabs rmexblw.2 fveq2d breqtrd wph cD cT cZ
-      rmexbl.1 rmexbl.2 rmexbl.3 rmexbl.4 rmexbl.5 rmexbl.6 rmexbl.7 rmblas
-      ltletrd wph cZ cc wcel cZ cc0 wne cc0 cZ cabs cfv clt wbr wb rmexbl.6 cZ
-      absgt0 syl mpbird rmblstr eqbrtrd $.
+      rmexbl.5 rmexbl.6 rmexbl.7 wph cZ cc0 wne cc0 cZ cabs cfv clt wbr cZ cc
+      wcel wph cc0 cZ cT cD cZ cmul co cmin co c1 cT cD cZ cmul co cmul co
+      cmin co cdiv co cmul co cabs cfv cZ cabs cfv wph 0red wph cZ cT cD cZ
+      cmul co cmin co c1 cT cD cZ cmul co cmul co cmin co cdiv co cmul co wph
+      cD cT cZ rmexbl.1 rmexbl.2 rmexbl.3 rmexbl.4 rmexbl.5 rmexbl.6 rmexbl.7
+      rmblcl abscld wph cZ rmexbl.6 abscld wph cc0 cW cabs cfv cZ cT cD cZ
+      cmul co cmin co c1 cT cD cZ cmul co cmul co cmin co cdiv co cmul co cabs
+      cfv clt rmexblw.1 wph cW cZ cT cD cZ cmul co cmin co c1 cT cD cZ cmul co
+      cmul co cmin co cdiv co cmul co cabs rmexblw.2 fveq2d breqtrd wph cD cT
+      cZ rmexbl.1 rmexbl.2 rmexbl.3 rmexbl.4 rmexbl.5 rmexbl.6 rmexbl.7 rmblas
+      ltletrd rmexbl.6 cZ absgt0 rmut134 rmblstr eqbrtrd $.
 $}
 
 ${
@@ -132,6 +131,24 @@ ${
       rmexpos.all rmexpos.mem rspcdva rmexdisk simpld rmexpos.ne absrpcld
       rpgt0d wph cC vh cH cM cX rmexpos.read rmexpos.mem rmexval breqtrrd $.
 $}
+${
+  $d A x $.
+  rmgd084.1 $e |- B = { x e. CC | ( abs ` x ) < 1 } $.
+  rmgd084.2 $e |- ( ph -> A e. B ) $.
+  rmgd084.3 $e |- ( ph -> ( A e. CC /\ ( abs ` A ) < 1 ) ) $.
+  $( Shared derivation using sylibr, 3jca, abscld, simpld, rmexdisk. $)
+  rmgd084 $p |- ( ph -> ( abs ` A ) e. ( 0 [,] 1 ) ) $=
+    wph cA cabs cfv cr wcel cc0 cA cabs cfv cle wbr cA cabs cfv c1 cle wbr w3a
+      cA cabs cfv cc0 c1 cicc co wcel wph cA cabs cfv cr wcel cc0 cA cabs cfv
+      cle wbr cA cabs cfv c1 cle wbr wph cA wph cA cc wcel cA cabs cfv c1 clt
+      wbr wph vx cB cA rmgd084.1 rmgd084.2 rmexdisk simpld abscld wph cA wph
+      cA cc wcel cA cabs cfv c1 clt wbr wph vx cB cA rmgd084.1 rmgd084.2
+      rmexdisk simpld absge0d wph cA cabs cfv c1 wph cA wph cA cc wcel cA cabs
+      cfv c1 clt wbr rmgd084.3 simpld abscld wph 1red wph cA cc wcel cA cabs
+      cfv c1 clt wbr wph vx cB cA rmgd084.1 rmgd084.2 rmexdisk simprd ltled
+      3jca cA cabs cfv elicc01 sylibr $.
+$}
+
 
 ${
   $d h ph $.
@@ -149,37 +166,14 @@ ${
   $( The second-point modulus of a disk-valued family takes values in the
     closed unit interval. $)
   rmexbnd $p |- ( ph -> M : C --> ( 0 [,] 1 ) ) $=
-    wph vh cC cX vh cv cfv cabs cfv cc0 c1 cicc co cM wph vh cv cC wcel wa cX
-      vh cv cfv cabs cfv cr wcel cc0 cX vh cv cfv cabs cfv cle wbr cX vh cv
-      cfv cabs cfv c1 cle wbr w3a cX vh cv cfv cabs cfv cc0 c1 cicc co wcel
-      wph vh cv cC wcel wa cX vh cv cfv cabs cfv cr wcel cc0 cX vh cv cfv cabs
-      cfv cle wbr cX vh cv cfv cabs cfv c1 cle wbr wph vh cv cC wcel wa cX vh
-      cv cfv wph vh cv cC wcel wa cX vh cv cfv cc wcel cX vh cv cfv cabs cfv
-      c1 clt wbr wph vh cv cC wcel wa vz cB cX vh cv cfv rmexbnd.def wph vh cv
-      cC wcel wa cX vg cv cfv cB wcel cX vh cv cfv cB wcel vg cC vh cv vg cv
-      vh cv wceq cX vg cv cfv cX vh cv cfv cB cX vg cv vh cv fveq1 eleq1d wph
-      cX vg cv cfv cB wcel vg cC wral vh cv cC wcel rmexbnd.all adantr wph vh
-      cv cC wcel simpr rspcdva rmexdisk simpld abscld wph vh cv cC wcel wa cX
-      vh cv cfv wph vh cv cC wcel wa cX vh cv cfv cc wcel cX vh cv cfv cabs
-      cfv c1 clt wbr wph vh cv cC wcel wa vz cB cX vh cv cfv rmexbnd.def wph
-      vh cv cC wcel wa cX vg cv cfv cB wcel cX vh cv cfv cB wcel vg cC vh cv
-      vg cv vh cv wceq cX vg cv cfv cX vh cv cfv cB cX vg cv vh cv fveq1
-      eleq1d wph cX vg cv cfv cB wcel vg cC wral vh cv cC wcel rmexbnd.all
-      adantr wph vh cv cC wcel simpr rspcdva rmexdisk simpld absge0d wph vh cv
-      cC wcel wa cX vh cv cfv cabs cfv c1 wph vh cv cC wcel wa cX vh cv cfv
-      wph vh cv cC wcel wa cX vh cv cfv cc wcel cX vh cv cfv cabs cfv c1 clt
-      wbr wph vh cv cC wcel wa vz cB cX vh cv cfv rmexbnd.def wph vh cv cC
-      wcel wa cX vg cv cfv cB wcel cX vh cv cfv cB wcel vg cC vh cv vg cv vh
-      cv wceq cX vg cv cfv cX vh cv cfv cB cX vg cv vh cv fveq1 eleq1d wph cX
-      vg cv cfv cB wcel vg cC wral vh cv cC wcel rmexbnd.all adantr wph vh cv
-      cC wcel simpr rspcdva rmexdisk simpld abscld wph vh cv cC wcel wa 1red
-      wph vh cv cC wcel wa cX vh cv cfv cc wcel cX vh cv cfv cabs cfv c1 clt
-      wbr wph vh cv cC wcel wa vz cB cX vh cv cfv rmexbnd.def wph vh cv cC
-      wcel wa cX vg cv cfv cB wcel cX vh cv cfv cB wcel vg cC vh cv vg cv vh
-      cv wceq cX vg cv cfv cX vh cv cfv cB cX vg cv vh cv fveq1 eleq1d wph cX
-      vg cv cfv cB wcel vg cC wral vh cv cC wcel rmexbnd.all adantr wph vh cv
-      cC wcel simpr rspcdva rmexdisk simprd ltled 3jca cX vh cv cfv cabs cfv
-      elicc01 sylibr rmexbnd.read fmptd $.
+    wph vh cC cX vh cv cfv cabs cfv cc0 c1 cicc co cM wph vh cv cC wcel wa vz
+      cX vh cv cfv cB rmexbnd.def wph vh cv cC wcel cX vg cv cfv cB wcel cX vh
+      cv cfv cB wcel vg cC vh cv vg cv vh cv wceq cX vg cv cfv cX vh cv cfv cB
+      cX vg cv vh cv fveq1 eleq1d rmexbnd.all wph vh cv cC wcel simpr rmcs084
+      wph vh cv cC wcel wa vz cB cX vh cv cfv rmexbnd.def wph vh cv cC wcel cX
+      vg cv cfv cB wcel cX vh cv cfv cB wcel vg cC vh cv vg cv vh cv wceq cX
+      vg cv cfv cX vh cv cfv cB cX vg cv vh cv fveq1 eleq1d rmexbnd.all wph vh
+      cv cC wcel simpr rmcs084 rmexdisk rmgd084 rmexbnd.read fmptd $.
 $}
 
 ${

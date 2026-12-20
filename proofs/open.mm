@@ -41,14 +41,13 @@ ${
     wph cc0 cR cabs cmin ccom cbl cfv co cA cR c2 cdiv co rmrthalfin.i wph cR
       c2 cdiv co cc0 cR cabs cmin ccom cbl cfv co wcel cR c2 cdiv co cc0 cmin
       co cabs cfv cR clt wbr wph cR c2 cdiv co cc0 cmin co cabs cfv cR c2 cdiv
-      co cR clt wph cR c2 cdiv co cc0 cmin co cabs cfv cR c2 cdiv co cabs cfv
-      cR c2 cdiv co wph cR c2 cdiv co cc0 cmin co cR c2 cdiv co cabs wph cR c2
-      cdiv co wph cR c2 cdiv co wph cR rmrthalfin.r rphalfcld rpcnd subid1d
-      fveq2d wph cR c2 cdiv co wph cR c2 cdiv co wph cR rmrthalfin.r rphalfcld
-      rpred wph cR c2 cdiv co wph cR rmrthalfin.r rphalfcld rpge0d absidd
-      eqtrd wph cR rmrthalfin.r rphalfltd eqbrtrd wph cc0 cR cR c2 cdiv co wph
-      0cnd rmrthalfin.r wph cR c2 cdiv co wph cR rmrthalfin.r rphalfcld rpcnd
-      rmrtelball mpbird sseldd $.
+      co cR clt wph cR c2 cdiv co cc0 cmin co cabs cR c2 cdiv co cR c2 cdiv co
+      wph cR c2 cdiv co wph cR c2 cdiv co wph cR rmrthalfin.r rphalfcld rpcnd
+      subid1d wph cR c2 cdiv co wph cR c2 cdiv co wph cR rmrthalfin.r
+      rphalfcld rpred wph cR c2 cdiv co wph cR rmrthalfin.r rphalfcld rpge0d
+      absidd rmctrl217 wph cR rmrthalfin.r rphalfltd eqbrtrd wph cc0 cR cR c2
+      cdiv co wph 0cnd rmrthalfin.r wph cR c2 cdiv co wph cR rmrthalfin.r
+      rphalfcld rpcnd rmrtelball mpbird sseldd $.
 $}
 
 ${

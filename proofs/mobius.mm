@@ -1,3 +1,11 @@
+
+${
+  rmws319.1 $e |- ( ph -> A e. ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
+  $( Shared derivation using rmwt063, rmdkbel. $)
+  rmws319 $p |- ( ph -> A e. CC ) $=
+    wph cA cc wcel cA cabs cfv c1 clt wbr cA cc0 c1 cabs cmin ccom cbl cfv co
+      rmws319.1 cA rmdkbel rmwt063 $.
+$}
 ${
   rmanmc.1 $e |- ( ph -> T e. ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
   rmanmc.2 $e |- ( ph -> Z e. ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
@@ -9,61 +17,36 @@ ${
       cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co cc0 c1 cabs cmin
       ccom cbl cfv co wcel wph cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co
       cdiv co cc wcel cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co
-      cabs cfv c1 clt wbr wph cT ccj cfv cT cZ wph cT cc wcel cT cabs cfv c1
-      clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs
-      cfv c1 clt wbr wa rmanmc.1 cT rmdkbel sylib simpld wph cT wph cT cc wcel
-      cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT
-      cc wcel cT cabs cfv c1 clt wbr wa rmanmc.1 cT rmdkbel sylib simpld cjcld
-      wph cT ccj cfv eqidd wph cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0 c1
-      cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa
-      rmanmc.2 cZ rmdkbel sylib simpld wph cT cc wcel cT cabs cfv c1 clt wbr
-      wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1
-      clt wbr wa rmanmc.1 cT rmdkbel sylib simprd wph cZ cc wcel cZ cabs cfv
-      c1 clt wbr wph cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ
-      cabs cfv c1 clt wbr wa rmanmc.2 cZ rmdkbel sylib simprd rmmbccl wph cT
-      ccj cfv cT cZ wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs
-      cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmc.1
-      cT rmdkbel sylib simpld wph cT wph cT cc wcel cT cabs cfv c1 clt wbr wph
-      cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt
-      wbr wa rmanmc.1 cT rmdkbel sylib simpld cjcld wph cT ccj cfv eqidd wph
-      cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0 c1 cabs cmin ccom cbl cfv
-      co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa rmanmc.2 cZ rmdkbel sylib
-      simpld wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin
-      ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmc.1 cT
-      rmdkbel sylib simprd wph cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0 c1
-      cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa
-      rmanmc.2 cZ rmdkbel sylib simprd rmmbclt jca cT cZ cmin co c1 cT ccj cfv
-      cZ cmul co cmin co cdiv co rmdkbel sylibr $.
+      cabs cfv c1 clt wbr wph cT ccj cfv cT cZ wph cT rmanmc.1 rmws319 wph cT
+      wph cT rmanmc.1 rmws319 cjcld wph cT ccj cfv eqidd wph cZ rmanmc.2
+      rmws319 wph cT cc wcel cT cabs cfv c1 clt wbr cT cc0 c1 cabs cmin ccom
+      cbl cfv co wcel rmanmc.1 cT rmdkbel rmfsx066 wph cZ cc wcel cZ cabs cfv
+      c1 clt wbr cZ cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmc.2 cZ rmdkbel
+      rmfsx066 rmmbccl wph cT ccj cfv cT cZ wph cT rmanmc.1 rmws319 wph cT wph
+      cT rmanmc.1 rmws319 cjcld wph cT ccj cfv eqidd wph cZ rmanmc.2 rmws319
+      wph cT cc wcel cT cabs cfv c1 clt wbr cT cc0 c1 cabs cmin ccom cbl cfv
+      co wcel rmanmc.1 cT rmdkbel rmfsx066 wph cZ cc wcel cZ cabs cfv c1 clt
+      wbr cZ cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmc.2 cZ rmdkbel
+      rmfsx066 rmmbclt jca cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv
+      co rmdkbel sylibr $.
   $( The denominator is nonzero throughout the disk. $)
   rmanmcd $p |- ( ph -> ( 1 - ( ( * ` T ) x. Z ) ) =/= 0 ) $=
-    wph cT ccj cfv cT cZ wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1
-      cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa
-      rmanmc.1 cT rmdkbel sylib simpld wph cT wph cT cc wcel cT cabs cfv c1
-      clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs
-      cfv c1 clt wbr wa rmanmc.1 cT rmdkbel sylib simpld cjcld wph cT ccj cfv
-      eqidd wph cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0 c1 cabs cmin ccom
-      cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa rmanmc.2 cZ rmdkbel
-      sylib simpld wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs
-      cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmc.1
-      cT rmdkbel sylib simprd wph cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0
-      c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa
-      rmanmc.2 cZ rmdkbel sylib simprd rmmbcden $.
+    wph cT ccj cfv cT cZ wph cT rmanmc.1 rmws319 wph cT wph cT rmanmc.1
+      rmws319 cjcld wph cT ccj cfv eqidd wph cZ rmanmc.2 rmws319 wph cT cc
+      wcel cT cabs cfv c1 clt wbr cT cc0 c1 cabs cmin ccom cbl cfv co wcel
+      rmanmc.1 cT rmdkbel rmfsx066 wph cZ cc wcel cZ cabs cfv c1 clt wbr cZ
+      cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmc.2 cZ rmdkbel rmfsx066
+      rmmbcden $.
   $( Applying the same disk transformation twice recovers the input. $)
   rmanmci $p |- ( ph -> ( ( T - ( ( T - Z ) / ( 1 - ( ( * ` T ) x. Z ) ) ) ) /
     ( 1 - ( ( * ` T ) x. ( ( T - Z ) / ( 1 - ( ( * ` T ) x. Z ) ) ) ) ) ) = Z
     ) $=
-    wph cT ccj cfv cT cZ wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1
-      cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa
-      rmanmc.1 cT rmdkbel sylib simpld wph cT wph cT cc wcel cT cabs cfv c1
-      clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs
-      cfv c1 clt wbr wa rmanmc.1 cT rmdkbel sylib simpld cjcld wph cT ccj cfv
-      eqidd wph cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0 c1 cabs cmin ccom
-      cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa rmanmc.2 cZ rmdkbel
-      sylib simpld wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs
-      cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmc.1
-      cT rmdkbel sylib simprd wph cZ cc wcel cZ cabs cfv c1 clt wbr wph cZ cc0
-      c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr wa
-      rmanmc.2 cZ rmdkbel sylib simprd rmmbcinv $.
+    wph cT ccj cfv cT cZ wph cT rmanmc.1 rmws319 wph cT wph cT rmanmc.1
+      rmws319 cjcld wph cT ccj cfv eqidd wph cZ rmanmc.2 rmws319 wph cT cc
+      wcel cT cabs cfv c1 clt wbr cT cc0 c1 cabs cmin ccom cbl cfv co wcel
+      rmanmc.1 cT rmdkbel rmfsx066 wph cZ cc wcel cZ cabs cfv c1 clt wbr cZ
+      cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmc.2 cZ rmdkbel rmfsx066
+      rmmbcinv $.
 $}
 
 ${
@@ -78,20 +61,11 @@ ${
     ) x. Z ) ) ) ) $=
     wph vx cZ cT vx cv cmin co c1 cT ccj cfv vx cv cmul co cmin co cdiv co cT
       cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co cc0 c1 cabs cmin
-      ccom cbl cfv co vx cc0 c1 cabs cmin ccom cbl cfv co cT vx cv cmin co c1
-      cT ccj cfv vx cv cmul co cmin co cdiv co cmpt cc vx cc0 c1 cabs cmin
-      ccom cbl cfv co cT vx cv cmin co c1 cT ccj cfv vx cv cmul co cmin co
-      cdiv co cmpt eqid vx cv cZ wceq cT vx cv cmin co cT cZ cmin co c1 cT ccj
-      cfv vx cv cmul co cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv vx cv cZ
-      cT cmin oveq2 vx cv cZ wceq cT ccj cfv vx cv cmul co cT ccj cfv cZ cmul
-      co c1 cmin vx cv cZ cT ccj cfv cmul oveq2 oveq2d oveq12d rmanmcfv.2 wph
-      cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co cc wcel cT cZ
-      cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co cabs cfv c1 clt wbr wph
-      cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co cc0 c1 cabs cmin
-      ccom cbl cfv co wcel cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv
-      co cc wcel cT cZ cmin co c1 cT ccj cfv cZ cmul co cmin co cdiv co cabs
-      cfv c1 clt wbr wa wph cT cZ rmanmcfv.1 rmanmcfv.2 rmanmccl cT cZ cmin co
-      c1 cT ccj cfv cZ cmul co cmin co cdiv co rmdkbel sylib simpld fvmptd3 $.
+      ccom cbl cfv co cc vx cv cZ wceq cT vx cv cmin co cT cZ cmin co c1 cT
+      ccj cfv vx cv cmul co cmin cT ccj cfv cZ cmul co cdiv vx cv cZ cT cmin
+      oveq2 vx cv cZ cT ccj cfv cmul oveq2 rmut143 rmanmcfv.2 wph cT cZ cmin
+      co c1 cT ccj cfv cZ cmul co cmin co cdiv co wph cT cZ rmanmcfv.1
+      rmanmcfv.2 rmanmccl rmws319 rmctrl208 $.
 $}
 
 ${
@@ -117,14 +91,10 @@ ${
     wph cT vx cc0 c1 cabs cmin ccom cbl cfv co cT vx cv cmin co c1 cT ccj cfv
       vx cv cmul co cmin co cdiv co cmpt cfv cT cT cmin co c1 cT ccj cfv cT
       cmul co cmin co cdiv co cc0 wph vx cT cT rmanmob.t rmanmob.t rmanmcfv
-      wph cT ccj cfv cT wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1
-      cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa
-      rmanmob.t cT rmdkbel sylib simpld wph cT wph cT cc wcel cT cabs cfv c1
-      clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs
-      cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld wph cT ccj cfv
-      eqidd wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom
-      cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmob.t cT
-      rmdkbel sylib simprd rmmbct eqtrd $.
+      wph cT ccj cfv cT wph cT rmanmob.t rmws319 wph cT wph cT rmanmob.t
+      rmws319 cjcld wph cT ccj cfv eqidd wph cT cc wcel cT cabs cfv c1 clt wbr
+      cT cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmob.t cT rmdkbel rmfsx066
+      rmmbct eqtrd $.
   $( The square of the complex-parameter disk map under composition is the
     restricted identity. $)
   rmanmobid $p |- ( ph -> ( ( x e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( ( T -
@@ -282,102 +252,60 @@ ${
       cc0 cT ccj cfv c1 cmul co cmin co cc cc cc0 c1 cabs cmin ccom cbl cfv co
       cc cr cc cpr wcel wph cnelprrecn a1i wph vx cv cc0 c1 cabs cmin ccom cbl
       cfv co wcel wa cT vx cv wph cT cc wcel vx cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs
-      cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmob.t
-      cT rmdkbel sylib simpld adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv
-      co wcel wa vx cv cc wcel vx cv cabs cfv c1 clt wbr wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc wcel vx cv cabs cfv c1 clt wbr wa wph vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel simpr vx cv rmdkbel sylib simpld subcld wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa cc0 c1 wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa 0cnd wph vx cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wa 1cnd subcld wph vx cT cc0 vx cv c1 cc cc cc cc0 c1 cabs
-      cmin ccom cbl cfv co cc cr cc cpr wcel wph cnelprrecn a1i wph cT cc wcel
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cT cc wcel cT cabs cfv
-      c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT
-      cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld adantr wph vx
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 0cnd wph vx cc0 c1 cabs cmin
-      ccom cbl cfv co cT cc cc cr cc cpr wcel wph cnelprrecn a1i cc0 c1 cabs
-      cmin ccom cbl cfv co ccnfld ctopn cfv cc crest co wcel wph cc0 c1 cabs
-      cmin ccom cbl cfv co ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmdkbop ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrri a1i wph cT cc wcel cT
-      cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc
-      wcel cT cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld
-      dvmptconst wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc
-      wcel vx cv cabs cfv c1 clt wbr wph vx cv cc0 c1 cabs cmin ccom cbl cfv
-      co wcel wa vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx
-      cv cabs cfv c1 clt wbr wa wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel simpr vx cv rmdkbel sylib simpld wph vx cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wa 1cnd wph vx cc0 c1 cabs cmin ccom cbl cfv co cc cc cr
+      cfv co wcel wph cT rmanmob.t rmws319 adantr wph vx cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel wa vx cv wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel simpr rmws319 subcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel wa cc0 c1 wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 0cnd
+      wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd subcld wph vx cT
+      cc0 vx cv c1 cc cc cc cc0 c1 cabs cmin ccom cbl cfv co cc cr cc cpr wcel
+      wph cnelprrecn a1i wph cT cc wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel wph cT rmanmob.t rmws319 adantr wph vx cv cc0 c1 cabs cmin ccom cbl
+      cfv co wcel wa 0cnd wph vx cc0 c1 cabs cmin ccom cbl cfv co cT cc cc cr
       cc cpr wcel wph cnelprrecn a1i cc0 c1 cabs cmin ccom cbl cfv co ccnfld
       ctopn cfv cc crest co wcel wph cc0 c1 cabs cmin ccom cbl cfv co ccnfld
-      ctopn cfv ccnfld ctopn cfv cc crest co rmdkbop ccnfld ctopn cfv ctop
-      wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eleqtrri a1i dvmptidg dvmptsub wph vx cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wa c1 cT ccj cfv vx cv cmul co cmin co cc cc0 wph vx cv cc0
-      c1 cabs cmin ccom cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co wph vx
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa cT ccj cfv vx cv wph cT ccj cfv cc wcel vx
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cT wph cT cc wcel cT cabs
-      cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel
-      cT cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld adantr
-      wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc wcel vx cv
-      cabs cfv c1 clt wbr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv
-      c1 clt wbr wa wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vx
-      cv rmdkbel sylib simpld mulcld subcld wph vx cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wa cT vx cv wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmob.t adantr wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel simpr rmanmcd eldifsnd wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa cc0 cT ccj cfv c1 cmul co wph
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 0cnd wph vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wa cT ccj cfv c1 wph cT ccj cfv cc wcel
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cT wph cT cc wcel cT
-      cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc
-      wcel cT cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld
-      adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd mulcld
-      subcld wph vx c1 cc0 cT ccj cfv vx cv cmul co cT ccj cfv c1 cmul co cc
-      cc cc cc0 c1 cabs cmin ccom cbl cfv co cc cr cc cpr wcel wph cnelprrecn
-      a1i wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa 0cnd wph vx cc0 c1 cabs cmin
-      ccom cbl cfv co c1 cc cc cr cc cpr wcel wph cnelprrecn a1i cc0 c1 cabs
-      cmin ccom cbl cfv co ccnfld ctopn cfv cc crest co wcel wph cc0 c1 cabs
-      cmin ccom cbl cfv co ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmdkbop ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrri a1i wph 1cnd dvmptconst
-      wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT ccj cfv vx cv wph
-      cT ccj cfv cc wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cT
-      wph cT cc wcel cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl
-      cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel
-      sylib simpld cjcld adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel wa vx cv cc wcel vx cv cabs cfv c1 clt wbr wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc wcel vx cv cabs cfv c1 clt wbr wa wph vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel simpr vx cv rmdkbel sylib simpld mulcld wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT ccj cfv c1 wph cT ccj cfv cc
-      wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wph cT wph cT cc wcel
-      cT cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT
-      cc wcel cT cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld
-      cjcld adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd
-      mulcld wph vx vx cv c1 cT ccj cfv cc cc cc0 c1 cabs cmin ccom cbl cfv co
-      cc cr cc cpr wcel wph cnelprrecn a1i wph vx cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wa vx cv cc wcel vx cv cabs cfv c1 clt wbr wph vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr wa wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel simpr vx cv rmdkbel sylib simpld wph vx cv cc0
-      c1 cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cc0 c1 cabs cmin ccom
-      cbl cfv co cc cc cr cc cpr wcel wph cnelprrecn a1i cc0 c1 cabs cmin ccom
-      cbl cfv co ccnfld ctopn cfv cc crest co wcel wph cc0 c1 cabs cmin ccom
-      cbl cfv co ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmdkbop ccnfld
-      ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq
-      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrri a1i dvmptidg wph cT wph cT cc wcel cT
-      cabs cfv c1 clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc
-      wcel cT cabs cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld
+      ctopn cfv ccnfld ctopn cfv cc crest co rmdkbop rmfsx033 eleqtrri a1i wph
+      cT rmanmob.t rmws319 dvmptconst wph vx cv cc0 c1 cabs cmin ccom cbl cfv
+      co wcel wa vx cv wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr
+      rmws319 wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx
+      cc0 c1 cabs cmin ccom cbl cfv co cc cc cr cc cpr wcel wph cnelprrecn a1i
+      cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv cc crest co wcel wph
+      cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv ccnfld ctopn cfv cc
+      crest co rmdkbop rmfsx033 eleqtrri a1i dvmptidg dvmptsub wph vx cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co cmin co
+      cc cc0 wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa c1 cT ccj cfv
+      vx cv cmul co wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd
+      wph vx cc0 c1 cabs cmin ccom cbl cfv co cT ccj cfv vx cv wph cT wph cT
+      rmanmob.t rmws319 cjcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wa vx cv wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr rmws319
+      rmctrl111 subcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT
+      vx cv wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel rmanmob.t adantr wph vx cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel simpr rmanmcd eldifsnd wph vx cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel wa cc0 cT ccj cfv c1 cmul co wph vx cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel wa 0cnd wph vx cc0 c1 cabs cmin ccom cbl cfv
+      co cT ccj cfv c1 wph cT wph cT rmanmob.t rmws319 cjcld wph vx cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wa 1cnd rmctrl111 subcld wph vx c1 cc0 cT
+      ccj cfv vx cv cmul co cT ccj cfv c1 cmul co cc cc cc cc0 c1 cabs cmin
+      ccom cbl cfv co cc cr cc cpr wcel wph cnelprrecn a1i wph vx cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel wa 0cnd wph vx cc0 c1 cabs cmin ccom cbl cfv co c1 cc cc
+      cr cc cpr wcel wph cnelprrecn a1i cc0 c1 cabs cmin ccom cbl cfv co
+      ccnfld ctopn cfv cc crest co wcel wph cc0 c1 cabs cmin ccom cbl cfv co
+      ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmdkbop rmfsx033 eleqtrri
+      a1i wph 1cnd dvmptconst wph vx cc0 c1 cabs cmin ccom cbl cfv co cT ccj
+      cfv vx cv wph cT wph cT rmanmob.t rmws319 cjcld wph vx cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel wa vx cv wph vx cv cc0 c1 cabs cmin ccom cbl
+      cfv co wcel simpr rmws319 rmctrl111 wph vx cc0 c1 cabs cmin ccom cbl cfv
+      co cT ccj cfv c1 wph cT wph cT rmanmob.t rmws319 cjcld wph vx cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wa 1cnd rmctrl111 wph vx vx cv c1 cT ccj
+      cfv cc cc cc0 c1 cabs cmin ccom cbl cfv co cc cr cc cpr wcel wph
+      cnelprrecn a1i wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv
+      wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr rmws319 wph vx cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cc0 c1 cabs cmin
+      ccom cbl cfv co cc cc cr cc cpr wcel wph cnelprrecn a1i cc0 c1 cabs cmin
+      ccom cbl cfv co ccnfld ctopn cfv cc crest co wcel wph cc0 c1 cabs cmin
+      ccom cbl cfv co ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmdkbop
+      rmfsx033 eleqtrri a1i dvmptidg wph cT wph cT rmanmob.t rmws319 cjcld
       dvmptcmul dvmptsub dvmptdiv $.
   $( The complex-parameter Mobius involution is holomorphic on the unit disk.
     $)
@@ -418,65 +346,39 @@ ${
       cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 0cnd wph vx cv cc0 c1 cabs
       cmin ccom cbl cfv co wcel wa 1cnd subcld wph vx cv cc0 c1 cabs cmin ccom
       cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa 1cnd wph vx cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wa cT ccj cfv vx cv wph cT ccj cfv cc wcel vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wph cT wph cT cc wcel cT cabs cfv c1 clt wbr
-      wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1
-      clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld adantr wph vx cv cc0
-      c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc wcel vx cv cabs cfv c1 clt
-      wbr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr wa wph
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vx cv rmdkbel sylib
-      simpld mulcld subcld mulcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel wa cc0 cT ccj cfv c1 cmul co cmin co cT vx cv cmin co wph vx cv cc0
-      c1 cabs cmin ccom cbl cfv co wcel wa cc0 cT ccj cfv c1 cmul co wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa 0cnd wph vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel wa cT ccj cfv c1 wph cT ccj cfv cc wcel vx cv cc0
-      c1 cabs cmin ccom cbl cfv co wcel wph cT wph cT cc wcel cT cabs cfv c1
-      clt wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs
-      cfv c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld adantr wph vx
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd mulcld subcld wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa cT vx cv wph cT cc wcel vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wph cT cc wcel cT cabs cfv c1 clt
-      wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv
-      c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld adantr wph vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wa vx cv cc wcel vx cv cabs cfv c1 clt
-      wbr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr wa wph
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vx cv rmdkbel sylib
-      simpld subcld mulcld subcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
+      cmin ccom cbl cfv co wcel wa 1cnd wph vx cc0 c1 cabs cmin ccom cbl cfv
+      co cT ccj cfv vx cv wph cT wph cT rmanmob.t rmws319 cjcld wph vx cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel wa vx cv wph vx cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel simpr rmws319 rmctrl111 subcld mulcld wph vx cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel wa cc0 cT ccj cfv c1 cmul co cmin co
+      cT vx cv cmin co wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cc0
+      cT ccj cfv c1 cmul co wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa
+      0cnd wph vx cc0 c1 cabs cmin ccom cbl cfv co cT ccj cfv c1 wph cT wph cT
+      rmanmob.t rmws319 cjcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wa 1cnd rmctrl111 subcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wa cT vx cv wph cT cc wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wph cT rmanmob.t rmws319 adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv
+      co wcel wa vx cv wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr
+      rmws319 subcld mulcld subcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
       wcel wa c1 cT ccj cfv vx cv cmul co cmin co wph vx cv cc0 c1 cabs cmin
       ccom cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co wph vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wa cT ccj cfv vx cv wph cT ccj cfv cc wcel vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wph cT wph cT cc wcel cT cabs cfv c1 clt
-      wbr wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv
-      c1 clt wbr wa rmanmob.t cT rmdkbel sylib simpld cjcld adantr wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc wcel vx cv cabs cfv c1
-      clt wbr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr
-      wa wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vx cv rmdkbel
-      sylib simpld mulcld subcld sqcld wph vx cv cc0 c1 cabs cmin ccom cbl cfv
-      co wcel wa c1 cT ccj cfv vx cv cmul co cmin co c2 cexp co cc0 wne c1 cT
-      ccj cfv vx cv cmul co cmin co cc0 wne wph vx cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel wa cT vx cv wph cT cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmob.t adantr wph vx cv
-      cc0 c1 cabs cmin ccom cbl cfv co wcel simpr rmanmcd wph vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co cmin co cc
-      wcel c1 cT ccj cfv vx cv cmul co cmin co c2 cexp co cc0 wne c1 cT ccj
-      cfv vx cv cmul co cmin co cc0 wne wb wph vx cv cc0 c1 cabs cmin ccom cbl
-      cfv co wcel wa c1 cT ccj cfv vx cv cmul co wph vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel wa 1cnd wph vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel wa cT ccj cfv vx cv wph cT ccj cfv cc wcel vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel wph cT wph cT cc wcel cT cabs cfv c1 clt wbr wph cT
-      cc0 c1 cabs cmin ccom cbl cfv co wcel cT cc wcel cT cabs cfv c1 clt wbr
-      wa rmanmob.t cT rmdkbel sylib simpld cjcld adantr wph vx cv cc0 c1 cabs
-      cmin ccom cbl cfv co wcel wa vx cv cc wcel vx cv cabs cfv c1 clt wbr wph
-      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr wa wph vx
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vx cv rmdkbel sylib
-      simpld mulcld subcld c1 cT ccj cfv vx cv cmul co cmin co sqne0 syl
-      mpbird divcld dmmptd eqtrd sseqtrrid $.
+      cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cc0 c1 cabs cmin ccom cbl
+      cfv co cT ccj cfv vx cv wph cT wph cT rmanmob.t rmws319 cjcld wph vx cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv wph vx cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel simpr rmws319 rmctrl111 subcld sqcld wph vx cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co
+      cmin co c2 cexp co cc0 wne c1 cT ccj cfv vx cv cmul co cmin co cc0 wne
+      c1 cT ccj cfv vx cv cmul co cmin co cc wcel wph vx cv cc0 c1 cabs cmin
+      ccom cbl cfv co wcel wa cT vx cv wph cT cc0 c1 cabs cmin ccom cbl cfv co
+      wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmanmob.t adantr wph vx
+      cv cc0 c1 cabs cmin ccom cbl cfv co wcel simpr rmanmcd wph vx cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel wa c1 cT ccj cfv vx cv cmul co wph vx cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel wa 1cnd wph vx cc0 c1 cabs cmin
+      ccom cbl cfv co cT ccj cfv vx cv wph cT wph cT rmanmob.t rmws319 cjcld
+      wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv wph vx cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel simpr rmws319 rmctrl111 subcld c1 cT
+      ccj cfv vx cv cmul co cmin co sqne0 rmut134 divcld dmmptd eqtrd
+      sseqtrrid $.
   $( For each disk point a biholomorphic disk automorphism exchanges it with
     the origin. $)
   rmanmob $p |- ( ph -> ( ( x e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( ( T - x

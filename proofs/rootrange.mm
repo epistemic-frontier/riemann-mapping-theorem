@@ -28,11 +28,10 @@ ${
   $( The shifted square polynomial recovers each source point from the chosen
     root. $)
   rmanhr $p |- ( ( ph /\ x e. A ) -> ( P + ( ( H ` x ) ^ 2 ) ) = x ) $=
-    wph vx cv cA wcel wa cP vx cv cH cfv c2 cexp co caddc co cP vx cv cP cmin
-      co caddc co vx cv wph vx cv cA wcel wa vx cv cH cfv c2 cexp co vx cv cP
-      cmin co cP caddc rmanhr.6 oveq2d wph vx cv cA wcel wa cP vx cv wph cP cc
-      wcel vx cv cA wcel rmanhr.2 adantr wph cA cc vx cv wph cA rmanhr.1
-      rmanopss sselda pncan3d eqtrd $.
+    wph vx cv cA wcel wa cP vx cv cH cfv c2 cexp co caddc vx cv cP cmin co vx
+      cv rmanhr.6 wph vx cv cA wcel wa cP vx cv wph cP cc wcel vx cv cA wcel
+      rmanhr.2 adantr wph cA cc vx cv wph cA rmanhr.1 rmanopss sselda pncan3d
+      rmcs300 $.
   $( The chosen square root has no zeros, since the exterior point is omitted.
     $)
   rmanhrnz $p |- ( ( ph /\ x e. A ) -> ( H ` x ) =/= 0 ) $=
@@ -68,15 +67,13 @@ ${
       cfv vx cv cH cfv cmin co cc0 wph vx cv cA wcel wa cP vx cv cH cfv cneg
       c2 cexp co caddc co cH cfv vx cv cH cfv vx cv cH cfv cneg caddc wph vx
       cv cA wcel wa cP vx cv cH cfv cneg c2 cexp co caddc co vx cv cH wph vx
-      cv cA wcel wa cP vx cv cH cfv cneg c2 cexp co caddc co cP vx cv cH cfv
-      c2 cexp co caddc co vx cv wph vx cv cA wcel wa vx cv cH cfv cneg c2 cexp
-      co vx cv cH cfv c2 cexp co cP caddc wph vx cv cA wcel wa vx cv cH cfv
-      wph cA cc vx cv cH rmanhr.4 ffvelcdmda sqnegd oveq2d wph vx cA cP cH
-      rmanhr.1 rmanhr.2 rmanhr.3 rmanhr.4 rmanhr.5 rmanhr.6 rmanhr eqtrd
-      fveq2d oveq1d wph vx cv cA wcel wa vx cv cH cfv vx cv cH cfv wph cA cc
-      vx cv cH rmanhr.4 ffvelcdmda wph cA cc vx cv cH rmanhr.4 ffvelcdmda
-      negsubd wph vx cv cA wcel wa vx cv cH cfv wph cA cc vx cv cH rmanhr.4
-      ffvelcdmda subidd 3eqtrd $.
+      cv cA wcel wa cP vx cv cH cfv cneg c2 cexp co caddc vx cv cH cfv c2 cexp
+      co vx cv wph vx cv cA wcel wa vx cv cH cfv wph cA cc vx cv cH rmanhr.4
+      ffvelcdmda sqnegd wph vx cA cP cH rmanhr.1 rmanhr.2 rmanhr.3 rmanhr.4
+      rmanhr.5 rmanhr.6 rmanhr rmcs300 fveq2d oveq1d wph vx cv cA wcel wa vx
+      cv cH cfv vx cv cH cfv wph cA cc vx cv cH rmanhr.4 ffvelcdmda wph cA cc
+      vx cv cH rmanhr.4 ffvelcdmda negsubd wph vx cv cA wcel wa vx cv cH cfv
+      wph cA cc vx cv cH rmanhr.4 ffvelcdmda subidd 3eqtrd $.
 $}
 
 ${
@@ -323,7 +320,7 @@ ${
       vv cv c2 cexp co caddc co cH cfv c2 cexp co cP vv cv c2 cexp co caddc co
       cP cmin co vv cv c2 cexp co wph vv cv vy vu cc cP vu cv c2 cexp co caddc
       co cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv vy cv caddc co
-      cmpt ccnv cc cc0 csn cdif cima wcel wa vx cv cH cfv c2 cexp co vx cv cP
+      cmpt ccnv cc cc0 csn cdif cima wcel vx cv cH cfv c2 cexp co vx cv cP
       cmin co wceq cP vv cv c2 cexp co caddc co cH cfv c2 cexp co cP vv cv c2
       cexp co caddc co cP cmin co wceq vx cA cP vv cv c2 cexp co caddc co vx
       cv cP vv cv c2 cexp co caddc co wceq vx cv cH cfv c2 cexp co cP vv cv c2
@@ -332,29 +329,26 @@ ${
       cP vv cv c2 cexp co caddc co cH cfv c2 cexp vx cv cP vv cv c2 cexp co
       caddc co cH fveq2 oveq1d vx cv cP vv cv c2 cexp co caddc co cP cmin
       oveq1 eqeq12d wph vx cv cH cfv c2 cexp co vx cv cP cmin co wceq vx cA
-      wral vv cv vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA cima cP vy
-      cv c2 cexp co caddc co cH cfv vy cv caddc co cmpt ccnv cc cc0 csn cdif
-      cima wcel wph vx cv cH cfv c2 cexp co vx cv cP cmin co wceq vx cA
-      rmanhrange.6 ralrimiva adantr wph vv cv vy vu cc cP vu cv c2 cexp co
-      caddc co cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv vy cv
-      caddc co cmpt ccnv cc cc0 csn cdif cima wcel wa vu cA cP vv cv wph cP cc
-      wcel vv cv vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA cima cP vy
-      cv c2 cexp co caddc co cH cfv vy cv caddc co cmpt ccnv cc cc0 csn cdif
-      cima wcel rmanhrange.2 adantr wph vv cv vy vu cc cP vu cv c2 cexp co
-      caddc co cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv vy cv
-      caddc co cmpt ccnv cc cc0 csn cdif cima wcel wa vy vu cA cP cH vv cv wph
-      cA ccnfld ctopn cfv wcel vv cv vy vu cc cP vu cv c2 cexp co caddc co
+      rmanhrange.6 ralrimiva wph vv cv vy vu cc cP vu cv c2 cexp co caddc co
       cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv vy cv caddc co
-      cmpt ccnv cc cc0 csn cdif cima wcel rmanhrange.1 adantr wph cP cc wcel
-      vv cv vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA cima cP vy cv
-      c2 cexp co caddc co cH cfv vy cv caddc co cmpt ccnv cc cc0 csn cdif cima
-      wcel rmanhrange.2 adantr wph cH cA cc ccncf co wcel vv cv vy vu cc cP vu
-      cv c2 cexp co caddc co cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH
+      cmpt ccnv cc cc0 csn cdif cima wcel wa vu cA cP vv cv wph cP cc wcel vv
+      cv vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA cima cP vy cv c2
+      cexp co caddc co cH cfv vy cv caddc co cmpt ccnv cc cc0 csn cdif cima
+      wcel rmanhrange.2 adantr wph vv cv vy vu cc cP vu cv c2 cexp co caddc co
+      cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv vy cv caddc co
+      cmpt ccnv cc cc0 csn cdif cima wcel wa vy vu cA cP cH vv cv wph cA
+      ccnfld ctopn cfv wcel vv cv vy vu cc cP vu cv c2 cexp co caddc co cmpt
+      ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv vy cv caddc co cmpt
+      ccnv cc cc0 csn cdif cima wcel rmanhrange.1 adantr wph cP cc wcel vv cv
+      vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA cima cP vy cv c2 cexp
+      co caddc co cH cfv vy cv caddc co cmpt ccnv cc cc0 csn cdif cima wcel
+      rmanhrange.2 adantr wph cH cA cc ccncf co wcel vv cv vy vu cc cP vu cv
+      c2 cexp co caddc co cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH
       cfv vy cv caddc co cmpt ccnv cc cc0 csn cdif cima wcel wph cA cc cH
       rmanhrange.4 rmanhrange.5 rmancn adantr wph vv cv vy vu cc cP vu cv c2
       cexp co caddc co cmpt ccnv cA cima cP vy cv c2 cexp co caddc co cH cfv
       vy cv caddc co cmpt ccnv cc cc0 csn cdif cima wcel simpr rmanhsx rmanpya
-      rspcdva wph vv cv vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA
+      rmcs084 wph vv cv vy vu cc cP vu cv c2 cexp co caddc co cmpt ccnv cA
       cima cP vy cv c2 cexp co caddc co cH cfv vy cv caddc co cmpt ccnv cc cc0
       csn cdif cima wcel wa cP vv cv c2 cexp co wph cP cc wcel vv cv vy vu cc
       cP vu cv c2 cexp co caddc co cmpt ccnv cA cima cP vy cv c2 cexp co caddc
@@ -442,49 +436,36 @@ ${
   $( The inverse polynomial is holomorphic on every open set. $)
   rmanpshol $p |- ( ph -> S C_ dom ( CC _D ( u e. S |-> ( P + ( u ^ 2 ) ) ) )
     ) $=
-    wph cS cS cc vu cS cP vu cv c2 cexp co caddc co cmpt cdv co cdm cS ssid
-      wph cc vu cS cP vu cv c2 cexp co caddc co cmpt cdv co cdm vu cS cc0 c1
-      vu cv cmul co c1 vu cv cmul co caddc co caddc co cmpt cdm cS wph cc vu
-      cS cP vu cv c2 cexp co caddc co cmpt cdv co vu cS cc0 c1 vu cv cmul co
-      c1 vu cv cmul co caddc co caddc co cmpt wph vu cP cc0 vu cv c2 cexp co
-      c1 vu cv cmul co c1 vu cv cmul co caddc co cc cc cc cS cc cr cc cpr wcel
-      wph cnelprrecn a1i wph cP cc wcel vu cv cS wcel rmanps.1 adantr wph vu
-      cv cS wcel wa 0cnd wph vu cS cP cc cc cr cc cpr wcel wph cnelprrecn a1i
-      wph cS ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmanps.2 ccnfld
-      ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq
-      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi rmanps.1 dvmptconst wph vu cv cS wcel wa
-      vu cv wph cS cc vu cv wph cS rmanps.2 rmanopss sselda sqcld wph vu cv cS
-      wcel wa c1 vu cv cmul co c1 vu cv cmul co wph vu cv cS wcel wa c1 vu cv
-      wph vu cv cS wcel wa 1cnd wph cS cc vu cv wph cS rmanps.2 rmanopss
-      sselda mulcld wph vu cv cS wcel wa c1 vu cv wph vu cv cS wcel wa 1cnd
-      wph cS cc vu cv wph cS rmanps.2 rmanopss sselda mulcld addcld wph cc vu
-      cS vu cv c2 cexp co cmpt cdv co cc vu cS vu cv vu cv cmul co cmpt cdv co
-      vu cS c1 vu cv cmul co c1 vu cv cmul co caddc co cmpt wph vu cS vu cv c2
-      cexp co cmpt vu cS vu cv vu cv cmul co cmpt cc cdv wph vu cS vu cv c2
-      cexp co vu cv vu cv cmul co wph vu cv cS wcel wa vu cv wph cS cc vu cv
-      wph cS rmanps.2 rmanopss sselda sqvald mpteq2dva oveq2d wph vu vu cv c1
-      vu cv c1 cc cc cc cS cc cr cc cpr wcel wph cnelprrecn a1i wph cS cc vu
-      cv wph cS rmanps.2 rmanopss sselda wph vu cv cS wcel wa 1cnd wph vu cS
-      cc cc cr cc cpr wcel wph cnelprrecn a1i wph cS ccnfld ctopn cfv ccnfld
-      ctopn cfv cc crest co rmanps.2 ccnfld ctopn cfv ctop wcel ccnfld ctopn
-      cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv
-      eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi
+    wph vu cS cP vu cv c2 cexp caddc cc0 c1 vu cv cmul co c1 vu cv cmul co
+      caddc co cc wph vu cP cc0 vu cv c2 cexp co c1 vu cv cmul co c1 vu cv
+      cmul co caddc co cc cc cc cS cc cr cc cpr wcel wph cnelprrecn a1i wph cP
+      cc wcel vu cv cS wcel rmanps.1 adantr wph vu cv cS wcel wa 0cnd wph vu
+      cS cP cc cc cr cc cpr wcel wph cnelprrecn a1i wph cS ccnfld ctopn cfv
+      ccnfld ctopn cfv cc crest co rmanps.2 rmfsx033 eleqtrrdi rmanps.1
+      dvmptconst wph vu cv cS wcel wa vu cv wph cS cc vu cv wph cS rmanps.2
+      rmanopss sselda sqcld wph vu cv cS wcel wa c1 vu cv cmul co c1 vu cv
+      cmul co wph vu cv cS wcel wa c1 vu cv wph vu cv cS wcel wa 1cnd wph cS
+      cc vu cv wph cS rmanps.2 rmanopss sselda mulcld wph vu cv cS wcel wa c1
+      vu cv wph vu cv cS wcel wa 1cnd wph cS cc vu cv wph cS rmanps.2 rmanopss
+      sselda mulcld addcld wph cc vu cS vu cv c2 cexp co cmpt cdv vu cS vu cv
+      vu cv cmul co cmpt vu cS c1 vu cv cmul co c1 vu cv cmul co caddc co cmpt
+      wph vu cS vu cv c2 cexp co vu cv vu cv cmul co wph vu cv cS wcel wa vu
+      cv wph cS cc vu cv wph cS rmanps.2 rmanopss sselda sqvald mpteq2dva wph
+      vu vu cv c1 vu cv c1 cc cc cc cS cc cr cc cpr wcel wph cnelprrecn a1i
+      wph cS cc vu cv wph cS rmanps.2 rmanopss sselda wph vu cv cS wcel wa
+      1cnd wph vu cS cc cc cr cc cpr wcel wph cnelprrecn a1i wph cS ccnfld
+      ctopn cfv ccnfld ctopn cfv cc crest co rmanps.2 rmfsx033 eleqtrrdi
       dvmptidg wph cS cc vu cv wph cS rmanps.2 rmanopss sselda wph vu cv cS
       wcel wa 1cnd wph vu cS cc cc cr cc cpr wcel wph cnelprrecn a1i wph cS
-      ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmanps.2 ccnfld ctopn cfv
-      ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld
-      ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi dvmptidg dvmptmul eqtrd dvmptadd dmeqd
-      wph vu vu cS cc0 c1 vu cv cmul co c1 vu cv cmul co caddc co caddc co
-      cmpt cS cc0 c1 vu cv cmul co c1 vu cv cmul co caddc co caddc co cc vu cS
-      cc0 c1 vu cv cmul co c1 vu cv cmul co caddc co caddc co cmpt eqid wph vu
-      cv cS wcel wa cc0 c1 vu cv cmul co c1 vu cv cmul co caddc co wph vu cv
-      cS wcel wa 0cnd wph vu cv cS wcel wa c1 vu cv cmul co c1 vu cv cmul co
-      wph vu cv cS wcel wa c1 vu cv wph vu cv cS wcel wa 1cnd wph cS cc vu cv
-      wph cS rmanps.2 rmanopss sselda mulcld wph vu cv cS wcel wa c1 vu cv wph
-      vu cv cS wcel wa 1cnd wph cS cc vu cv wph cS rmanps.2 rmanopss sselda
-      mulcld addcld addcld dmmptd eqtrd sseqtrrid $.
+      ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmanps.2 rmfsx033
+      eleqtrrdi dvmptidg dvmptmul rmcs300 dvmptadd vu cS cc0 c1 vu cv cmul co
+      c1 vu cv cmul co caddc co caddc co cmpt eqid wph vu cv cS wcel wa cc0 c1
+      vu cv cmul co c1 vu cv cmul co caddc co wph vu cv cS wcel wa 0cnd wph vu
+      cv cS wcel wa c1 vu cv cmul co c1 vu cv cmul co wph vu cv cS wcel wa c1
+      vu cv wph vu cv cS wcel wa 1cnd wph cS cc vu cv wph cS rmanps.2 rmanopss
+      sselda mulcld wph vu cv cS wcel wa c1 vu cv wph vu cv cS wcel wa 1cnd
+      wph cS cc vu cv wph cS rmanps.2 rmanopss sselda mulcld addcld addcld
+      rmwt177 $.
   $( The inverse polynomial takes values in the complex plane. $)
   rmanpsf $p |- ( ph -> ( u e. S |-> ( P + ( u ^ 2 ) ) ) : S --> CC ) $=
     wph vu cS cP vu cv c2 cexp co caddc co cc wph vu cv cS wcel wa cP vu cv c2

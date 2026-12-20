@@ -24,16 +24,33 @@ def compare(before: Path, after: Path) -> None:
             raise ValueError(f"Frame changed at {a and a[:2]} -> {b and b[:2]}")
         count += 1
     counts = dict(new.execute("SELECT kind,count(*) FROM node GROUP BY kind"))
-    if counts != {"axiom": 3090, "theorem": 50186}:
+    # These are the pinned units in link order. Check every frame above
+    # before using the source boundaries to classify the endpoint's imports.
+    upstream_axioms, upstream_proofs = 3090, 48618
+    geometry_proofs, mapping_proofs = 400, 1311
+    foundation_end = upstream_axioms + upstream_proofs
+    geometry_end = foundation_end + geometry_proofs
+    if counts != {
+        "axiom": upstream_axioms,
+        "theorem": upstream_proofs + geometry_proofs + mapping_proofs,
+    }:
         raise ValueError(counts)
     ids = dict(new.execute("SELECT label,sid FROM node"))
     labels = {v: k for k, v in ids.items()}
+    if any(
+        not label.startswith("pp" if sid <= geometry_end else "rm")
+        for sid, label in labels.items()
+        if sid > foundation_end
+    ):
+        raise ValueError("Unexpected project order")
     changed = {"rmrtnormal", "rmmbembed", "rmmbembbh", "rmext"}
 
     def edges(db: sqlite3.Connection) -> set[tuple[str, str]]:
         return {
             (labels[s], labels[d])
-            for s, d in db.execute("SELECT src,dst FROM dependency WHERE src>51708")
+            for s, d in db.execute(
+                "SELECT src,dst FROM dependency WHERE src>?", (foundation_end,)
+            )
         }
 
     prev, curr = edges(old), edges(new)
@@ -47,7 +64,8 @@ def compare(before: Path, after: Path) -> None:
     for a, b in zip_longest(
         *[
             db.execute(
-                "SELECT src,dst FROM dependency WHERE src<=51708 ORDER BY src,dst"
+                "SELECT src,dst FROM dependency WHERE src<=? ORDER BY src,dst",
+                (foundation_end,),
             )
             for db in (old, new)
         ]
@@ -69,7 +87,7 @@ def compare(before: Path, after: Path) -> None:
             todo.append([*path, child])
     if not (changed | {"ppf1fd"}) <= routes.keys() or "ppindep" in routes:
         raise ValueError("Unexpected dependencies of rmfinal")
-    if {n for n in routes if 51708 < ids[n] <= 52071} != {"ppf1fd"}:
+    if {n for n in routes if foundation_end < ids[n] <= geometry_end} != {"ppf1fd"}:
         raise ValueError("Unexpected geometry import")
     print(
         json.dumps(

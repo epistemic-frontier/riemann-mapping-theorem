@@ -1,3 +1,31 @@
+
+${
+  rmctrl217.1 $e |- ( ph -> A = C ) $.
+  rmctrl217.2 $e |- ( ph -> ( B ` C ) = .|| ) $.
+  $( Shared derivation using eqtrd, fveq2d. $)
+  rmctrl217 $p |- ( ph -> ( B ` A ) = .|| ) $=
+    wph cA cB cfv cC cB cfv c.pa wph cA cC cB rmctrl217.1 fveq2d rmctrl217.2
+      eqtrd $.
+$}
+${
+  rmrg319.1 $e |- ( ph -> ( A C B ) = ( .|| .+ ( D P ./ ) ) ) $.
+  rmrg319.2 $e |- ( ph -> ( .+^ .(+) .+b ) = ( .|| .+ ( D P ./ ) ) ) $.
+  $( Shared derivation using eqtrd, eqcomd. $)
+  rmrg319 $p |- ( ph -> ( A C B ) = ( .+^ .(+) .+b ) ) $=
+    wph cA cB cC co c.pa cD c.dv cP co c.pl co c.pd c.pb c.po co rmrg319.1 wph
+      c.pd c.pb c.po co c.pa cD c.dv cP co c.pl co rmrg319.2 eqcomd eqtrd $.
+$}
+
+${
+  rmrg398.1 $e |- ( ph -> A = .|| ) $.
+  rmrg398.2 $e |- ( ph -> B = D ) $.
+  rmrg398.3 $e |- ( ph -> ( .|| C D ) = ./ ) $.
+  $( Shared derivation using eqtrd, oveq12d. $)
+  rmrg398 $p |- ( ph -> ( A C B ) = ./ ) $=
+    wph cA cB cC co c.pa cD cC co c.dv wph cA c.pa cB cD cC rmrg398.1
+      rmrg398.2 oveq12d rmrg398.3 eqtrd $.
+$}
+
   $( Disk automorphisms. The auxiliary parameter S names the complex conjugate
     of T. Keeping it explicit permits literal specialization to a real
     parameter without rewriting nested fractions. $)
@@ -13,92 +41,78 @@ ${
     - Z ) ) ^ 2 ) ) = ( ( 1 - ( ( abs ` Z ) ^ 2 ) ) x. ( 1 - ( ( abs ` T ) ^ 2
     ) ) ) ) $=
     wph c1 cS cZ cmul co cmin co cabs cfv c2 cexp co cT cZ cmin co cabs cfv c2
+      cexp co cmin c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co
+      caddc co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc cmin c1 cZ
+      cabs cfv c2 cexp co cmin co c1 cT cabs cfv c2 cexp co cmin co cmul wph
+      c1 cS cZ cmul co cmin co cabs cfv c2 cexp co cT cZ cmin co cabs cfv c2
       cexp co cmin co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co
-      caddc co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co cmin co
-      c1 cZ cabs cfv c2 cexp co cmin co c1 cT cabs cfv c2 cexp co cmin co cmul
-      co wph c1 cS cZ cmul co cmin co cabs cfv c2 cexp co cT cZ cmin co cabs
-      cfv c2 cexp co cmin co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co
-      cmul co caddc co c2 cT cZ ccj cfv cmul co cre cfv cmul co cmin co cT
-      cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co c2 cT cZ ccj cfv
-      cmul co cre cfv cmul co cmin co cmin co c1 cT cabs cfv c2 cexp co cZ
-      cabs cfv c2 cexp co cmul co caddc co cT cabs cfv c2 cexp co cZ cabs cfv
-      c2 cexp co caddc co cmin co wph c1 cS cZ cmul co cmin co cabs cfv c2
-      cexp co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co caddc
-      co c2 cT cZ ccj cfv cmul co cre cfv cmul co cmin co cT cZ cmin co cabs
-      cfv c2 cexp co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co c2
-      cT cZ ccj cfv cmul co cre cfv cmul co cmin co cmin wph c1 cS cZ cmul co
+      caddc co c2 cT cZ ccj cfv cmul co cre cfv cmul co cmin co cT cabs cfv c2
+      cexp co cZ cabs cfv c2 cexp co caddc co c2 cT cZ ccj cfv cmul co cre cfv
+      cmul co cmin co cmin co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co
+      cmul co caddc co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co
+      cmin co wph c1 cS cZ cmul co cmin co cabs cfv c2 cexp co c1 cT cabs cfv
+      c2 cexp co cZ cabs cfv c2 cexp co cmul co caddc co c2 cT cZ ccj cfv cmul
+      co cre cfv cmul co cmin co cT cZ cmin co cabs cfv c2 cexp co cT cabs cfv
+      c2 cexp co cZ cabs cfv c2 cexp co caddc co c2 cT cZ ccj cfv cmul co cre
+      cfv cmul co cmin co cmin wph c1 cS cZ cmul co cmin co cabs cfv c2 cexp
+      co c1 cabs cfv c2 cexp co cS cZ cmul co cabs cfv c2 cexp co caddc co c2
+      c1 cS cZ cmul co ccj cfv cmul co cre cfv cmul co cmin c1 cT cabs cfv c2
+      cexp co cZ cabs cfv c2 cexp co cmul co caddc co c2 cT cZ ccj cfv cmul co
+      cre cfv cmul co wph c1 cc wcel cS cZ cmul co cc wcel c1 cS cZ cmul co
       cmin co cabs cfv c2 cexp co c1 cabs cfv c2 cexp co cS cZ cmul co cabs
       cfv c2 cexp co caddc co c2 c1 cS cZ cmul co ccj cfv cmul co cre cfv cmul
-      co cmin co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co
-      caddc co c2 cT cZ ccj cfv cmul co cre cfv cmul co cmin co wph c1 cc wcel
-      cS cZ cmul co cc wcel c1 cS cZ cmul co cmin co cabs cfv c2 cexp co c1
-      cabs cfv c2 cexp co cS cZ cmul co cabs cfv c2 cexp co caddc co c2 c1 cS
-      cZ cmul co ccj cfv cmul co cre cfv cmul co cmin co wceq wph 1cnd wph cS
-      cZ rmmbid.2 rmmbid.4 mulcld c1 cS cZ cmul co sqabssub syl2anc wph c1
-      cabs cfv c2 cexp co cS cZ cmul co cabs cfv c2 cexp co caddc co c1 cT
-      cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co caddc co c2 c1 cS cZ
-      cmul co ccj cfv cmul co cre cfv cmul co c2 cT cZ ccj cfv cmul co cre cfv
-      cmul co cmin wph c1 cabs cfv c2 cexp co c1 cS cZ cmul co cabs cfv c2
-      cexp co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co caddc wph
-      c1 cabs cfv c2 cexp co c1 c2 cexp co c1 wph c1 cabs cfv c1 c2 cexp c1
-      cabs cfv c1 wceq wph abs1 a1i oveq1d c1 c2 cexp co c1 wceq wph sq1 a1i
-      eqtrd wph cS cZ cmul co cabs cfv c2 cexp co cT cabs cfv cZ cabs cfv cmul
-      co c2 cexp co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co wph
-      cS cZ cmul co cabs cfv cT cabs cfv cZ cabs cfv cmul co c2 cexp wph cS cZ
-      cmul co cabs cfv cS cabs cfv cZ cabs cfv cmul co cT cabs cfv cZ cabs cfv
-      cmul co wph cS cZ rmmbid.2 rmmbid.4 absmuld wph cS cabs cfv cT cabs cfv
-      cZ cabs cfv cmul wph cS cabs cfv cT ccj cfv cabs cfv cT cabs cfv wph cS
-      cT ccj cfv cabs wph cT ccj cfv cS rmmbid.3 eqcomd fveq2d wph cT rmmbid.1
-      abscjd eqtrd oveq1d eqtrd oveq1d wph cT cabs cfv cZ cabs cfv wph cT cabs
-      cfv wph cT rmmbid.1 abscld recnd wph cZ cabs cfv wph cZ rmmbid.4 abscld
-      recnd sqmuld eqtrd oveq12d wph c1 cS cZ cmul co ccj cfv cmul co cre cfv
-      cT cZ ccj cfv cmul co cre cfv c2 cmul wph c1 cS cZ cmul co ccj cfv cmul
-      co cT cZ ccj cfv cmul co cre wph c1 cS cZ cmul co ccj cfv cmul co cS ccj
+      co cmin co wceq wph 1cnd wph cS cZ rmmbid.2 rmmbid.4 mulcld c1 cS cZ
+      cmul co sqabssub syl2anc wph c1 cabs cfv c2 cexp co c1 cS cZ cmul co
+      cabs cfv c2 cexp co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul
+      co caddc wph c1 cabs cfv c2 cexp c1 c1 c1 cabs cfv c1 wceq wph abs1 a1i
+      c1 c2 cexp co c1 wceq wph sq1 a1i rmut248 wph cS cZ cmul co cabs cfv c2
+      cexp cT cabs cfv cZ cabs cfv cmul co cT cabs cfv c2 cexp co cZ cabs cfv
+      c2 cexp co cmul co wph cS cZ cmul co cabs cfv cS cabs cfv cZ cabs cfv
+      cmul co cT cabs cfv cZ cabs cfv cmul co wph cS cZ rmmbid.2 rmmbid.4
+      absmuld wph cS cabs cfv cT cabs cfv cZ cabs cfv cmul wph cS cabs cT ccj
+      cfv cT cabs cfv wph cT ccj cfv cS rmmbid.3 eqcomd wph cT rmmbid.1 abscjd
+      rmctrl217 oveq1d eqtrd wph cT cabs cfv cZ cabs cfv wph cT cabs cfv wph
+      cT rmmbid.1 abscld recnd wph cZ cabs cfv wph cZ rmmbid.4 abscld recnd
+      sqmuld rmut248 oveq12d wph c1 cS cZ cmul co ccj cfv cmul co cre cfv cT
+      cZ ccj cfv cmul co cre cfv c2 cmul wph c1 cS cZ cmul co ccj cfv cmul co
+      cT cZ ccj cfv cmul co cre wph c1 cS cZ cmul co ccj cfv cmul co cS ccj
       cfv cZ ccj cfv cmul co cT cZ ccj cfv cmul co wph c1 cS cZ cmul co ccj
       cfv cmul co cS cZ cmul co ccj cfv cS ccj cfv cZ ccj cfv cmul co wph cS
       cZ cmul co ccj cfv wph cS cZ cmul co wph cS cZ rmmbid.2 rmmbid.4 mulcld
       cjcld mullidd wph cS cZ rmmbid.2 rmmbid.4 cjmuld eqtrd wph cS ccj cfv cT
-      cZ ccj cfv cmul wph cS ccj cfv cT ccj cfv ccj cfv cT wph cS cT ccj cfv
-      ccj wph cT ccj cfv cS rmmbid.3 eqcomd fveq2d wph cT rmmbid.1 cjcjd eqtrd
-      oveq1d eqtrd fveq2d oveq2d oveq12d eqtrd wph cT cc wcel cZ cc wcel cT cZ
-      cmin co cabs cfv c2 cexp co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp
-      co caddc co c2 cT cZ ccj cfv cmul co cre cfv cmul co cmin co wceq
-      rmmbid.1 rmmbid.4 cT cZ sqabssub syl2anc oveq12d wph c1 cT cabs cfv c2
-      cexp co cZ cabs cfv c2 cexp co cmul co caddc co cT cabs cfv c2 cexp co
-      cZ cabs cfv c2 cexp co caddc co c2 cT cZ ccj cfv cmul co cre cfv cmul co
-      wph c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co wph 1cnd
-      wph cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co wph cT cabs cfv c2
-      cexp co wph cT cabs cfv wph cT rmmbid.1 abscld resqcld recnd wph cZ cabs
-      cfv c2 cexp co wph cZ cabs cfv wph cZ rmmbid.4 abscld resqcld recnd
-      mulcld addcld wph cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co wph cT
-      cabs cfv c2 cexp co wph cT cabs cfv wph cT rmmbid.1 abscld resqcld recnd
-      wph cZ cabs cfv c2 cexp co wph cZ cabs cfv wph cZ rmmbid.4 abscld
-      resqcld recnd addcld wph c2 cT cZ ccj cfv cmul co cre cfv wph 2cnd wph
-      cT cZ ccj cfv cmul co cre cfv wph cT cZ ccj cfv cmul co wph cT cZ ccj
-      cfv rmmbid.1 wph cZ rmmbid.4 cjcld mulcld recld recnd mulcld nnncan2d
-      eqtrd wph c1 cZ cabs cfv c2 cexp co cmin co c1 cT cabs cfv c2 cexp co
-      cmin co cmul co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co
-      caddc co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co cmin co
-      wph c1 cZ cabs cfv c2 cexp co cmin co c1 cT cabs cfv c2 cexp co cmin co
-      cmul co c1 c1 cmul co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul
-      co caddc co c1 cT cabs cfv c2 cexp co cmul co c1 cZ cabs cfv c2 cexp co
-      cmul co caddc co cmin co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp
-      co cmul co caddc co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc
-      co cmin co wph c1 cZ cabs cfv c2 cexp co c1 cT cabs cfv c2 cexp co wph
-      1cnd wph cZ cabs cfv c2 cexp co wph cZ cabs cfv wph cZ rmmbid.4 abscld
-      resqcld recnd wph 1cnd wph cT cabs cfv c2 cexp co wph cT cabs cfv wph cT
-      rmmbid.1 abscld resqcld recnd mulsubd wph c1 c1 cmul co cT cabs cfv c2
+      cZ ccj cfv cmul wph cS ccj cT ccj cfv cT wph cT ccj cfv cS rmmbid.3
+      eqcomd wph cT rmmbid.1 cjcjd rmctrl217 oveq1d eqtrd fveq2d oveq2d
+      rmts267 wph cT cc wcel cZ cc wcel cT cZ cmin co cabs cfv c2 cexp co cT
+      cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co c2 cT cZ ccj cfv
+      cmul co cre cfv cmul co cmin co wceq rmmbid.1 rmmbid.4 cT cZ sqabssub
+      syl2anc oveq12d wph c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co
+      cmul co caddc co cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co caddc co
+      c2 cT cZ ccj cfv cmul co cre cfv cmul co wph c1 cT cabs cfv c2 cexp co
+      cZ cabs cfv c2 cexp co cmul co wph 1cnd wph cT cabs cfv c2 cexp co cZ
+      cabs cfv c2 cexp co wph cT cabs cfv c2 cexp co wph cT cabs cfv wph cT
+      rmmbid.1 abscld resqcld recnd wph cZ cabs cfv c2 cexp co wph cZ cabs cfv
+      wph cZ rmmbid.4 abscld resqcld recnd mulcld addcld wph cT cabs cfv c2
+      cexp co cZ cabs cfv c2 cexp co wph cT cabs cfv c2 cexp co wph cT cabs
+      cfv wph cT rmmbid.1 abscld resqcld recnd wph cZ cabs cfv c2 cexp co wph
+      cZ cabs cfv wph cZ rmmbid.4 abscld resqcld recnd addcld wph c2 cT cZ ccj
+      cfv cmul co cre cfv wph 2cnd wph cT cZ ccj cfv cmul co cre cfv wph cT cZ
+      ccj cfv cmul co wph cT cZ ccj cfv rmmbid.1 wph cZ rmmbid.4 cjcld mulcld
+      recld recnd mulcld nnncan2d eqtrd wph c1 cZ cabs cfv c2 cexp co cmin co
+      c1 cT cabs cfv c2 cexp co cmin co cmul co c1 c1 cmul co cT cabs cfv c2
       cexp co cZ cabs cfv c2 cexp co cmul co caddc co c1 cT cabs cfv c2 cexp
-      co cZ cabs cfv c2 cexp co cmul co caddc co c1 cT cabs cfv c2 cexp co
-      cmul co c1 cZ cabs cfv c2 cexp co cmul co caddc co cT cabs cfv c2 cexp
-      co cZ cabs cfv c2 cexp co caddc co cmin wph c1 c1 cmul co c1 cT cabs cfv
-      c2 cexp co cZ cabs cfv c2 cexp co cmul co caddc wph c1 wph 1cnd mullidd
-      oveq1d wph c1 cT cabs cfv c2 cexp co cmul co cT cabs cfv c2 cexp co c1
-      cZ cabs cfv c2 cexp co cmul co cZ cabs cfv c2 cexp co caddc wph cT cabs
-      cfv c2 cexp co wph cT cabs cfv c2 cexp co wph cT cabs cfv wph cT
-      rmmbid.1 abscld resqcld recnd mullidd wph cZ cabs cfv c2 cexp co wph cZ
-      cabs cfv c2 cexp co wph cZ cabs cfv wph cZ rmmbid.4 abscld resqcld recnd
-      mullidd oveq12d oveq12d eqtrd eqcomd eqtrd $.
+      co cmul co c1 cZ cabs cfv c2 cexp co cmul co caddc co cmin c1 cT cabs
+      cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co caddc co cT cabs cfv c2
+      cexp co cZ cabs cfv c2 cexp co caddc co wph c1 cZ cabs cfv c2 cexp co c1
+      cT cabs cfv c2 cexp co wph 1cnd wph cZ cabs cfv c2 cexp co wph cZ cabs
+      cfv wph cZ rmmbid.4 abscld resqcld recnd wph 1cnd wph cT cabs cfv c2
+      cexp co wph cT cabs cfv wph cT rmmbid.1 abscld resqcld recnd mulsubd wph
+      c1 c1 cmul co c1 cT cabs cfv c2 cexp co cZ cabs cfv c2 cexp co cmul co
+      caddc wph c1 wph 1cnd mullidd oveq1d wph c1 cT cabs cfv c2 cexp co cmul
+      co cT cabs cfv c2 cexp co c1 cZ cabs cfv c2 cexp co cmul co cZ cabs cfv
+      c2 cexp co caddc wph cT cabs cfv c2 cexp co wph cT cabs cfv c2 cexp co
+      wph cT cabs cfv wph cT rmmbid.1 abscld resqcld recnd mullidd wph cZ cabs
+      cfv c2 cexp co wph cZ cabs cfv c2 cexp co wph cZ cabs cfv wph cZ
+      rmmbid.4 abscld resqcld recnd mullidd oveq12d rmts267 rmrg319 $.
   rmmbstrict.1 $e |- ( ph -> ( abs ` T ) < 1 ) $.
   rmmbstrict.2 $e |- ( ph -> ( abs ` Z ) < 1 ) $.
   $( The denominator strictly dominates the numerator in absolute value on the
@@ -143,16 +157,14 @@ ${
     $)
   rmmbcden $p |- ( ph -> ( 1 - ( S x. Z ) ) =/= 0 ) $=
     wph c1 cS cZ cmul co cmin co cc0 wne cc0 c1 cS cZ cmul co cmin co cabs cfv
-      clt wbr wph cc0 cT cZ cmin co cabs cfv c1 cS cZ cmul co cmin co cabs cfv
-      wph 0red wph cT cZ cmin co wph cT cZ rmmbid.1 rmmbid.4 subcld abscld wph
-      c1 cS cZ cmul co cmin co wph c1 cS cZ cmul co wph 1cnd wph cS cZ
-      rmmbid.2 rmmbid.4 mulcld subcld abscld wph cT cZ cmin co wph cT cZ
-      rmmbid.1 rmmbid.4 subcld absge0d wph cS cT cZ rmmbid.1 rmmbid.2 rmmbid.3
-      rmmbid.4 rmmbstrict.1 rmmbstrict.2 rmmbstrict lelttrd wph c1 cS cZ cmul
-      co cmin co cc wcel c1 cS cZ cmul co cmin co cc0 wne cc0 c1 cS cZ cmul co
-      cmin co cabs cfv clt wbr wb wph c1 cS cZ cmul co wph 1cnd wph cS cZ
-      rmmbid.2 rmmbid.4 mulcld subcld c1 cS cZ cmul co cmin co absgt0 syl
-      mpbird $.
+      clt wbr c1 cS cZ cmul co cmin co cc wcel wph cc0 cT cZ cmin co cabs cfv
+      c1 cS cZ cmul co cmin co cabs cfv wph 0red wph cT cZ cmin co wph cT cZ
+      rmmbid.1 rmmbid.4 subcld abscld wph c1 cS cZ cmul co cmin co wph c1 cS
+      cZ cmul co wph 1cnd wph cS cZ rmmbid.2 rmmbid.4 mulcld subcld abscld wph
+      cT cZ cmin co wph cT cZ rmmbid.1 rmmbid.4 subcld absge0d wph cS cT cZ
+      rmmbid.1 rmmbid.2 rmmbid.3 rmmbid.4 rmmbstrict.1 rmmbstrict.2 rmmbstrict
+      lelttrd wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmmbid.2 rmmbid.4 mulcld
+      subcld c1 cS cZ cmul co cmin co absgt0 rmut134 $.
   $( Complex closure of the disk transformation. $)
   rmmbccl $p |- ( ph -> ( ( T - Z ) / ( 1 - ( S x. Z ) ) ) e. CC ) $=
     wph cT cZ cmin co c1 cS cZ cmul co cmin co wph cT cZ rmmbid.1 rmmbid.4
@@ -216,17 +228,24 @@ ${
       rmmbnz.1 subne0d wph cT cZ rmmob.1 rmmob.2 rmmob.3 rmmob.4 rmmob.5
       rmmbden divne0d $.
 $}
+${
+  rmcs300.1 $e |- ( ph -> B = .|| ) $.
+  rmcs300.2 $e |- ( ph -> ( A C .|| ) = D ) $.
+  $( Shared derivation using eqtrd, oveq2d. $)
+  rmcs300 $p |- ( ph -> ( A C B ) = D ) $=
+    wph cA cB cC co cA c.pa cC co cD wph cB c.pa cA cC rmcs300.1 oveq2d
+      rmcs300.2 eqtrd $.
+$}
+
 
 ${
   rmmb0.1 $e |- ( ph -> T e. RR ) $.
   $( The image of the origin is the parameter. $)
   rmmb0 $p |- ( ph -> ( ( T - 0 ) / ( 1 - ( T x. 0 ) ) ) = T ) $=
-    wph cT cc0 cmin co c1 cT cc0 cmul co cmin co cdiv co cT c1 cdiv co cT wph
-      cT cc0 cmin co cT c1 cT cc0 cmul co cmin co c1 cdiv wph cT wph cT
-      rmmb0.1 recnd subid1d wph c1 cT cc0 cmul co cmin co c1 cc0 cmin co c1
-      wph cT cc0 cmul co cc0 c1 cmin wph cT wph cT rmmb0.1 recnd mul01d oveq2d
-      wph c1 wph 1cnd subid1d eqtrd oveq12d wph cT wph cT rmmb0.1 recnd div1d
-      eqtrd $.
+    wph cT cc0 cmin co c1 cT cc0 cmul co cmin co cdiv cT c1 cT wph cT wph cT
+      rmmb0.1 recnd subid1d wph c1 cT cc0 cmul co cmin cc0 c1 wph cT wph cT
+      rmmb0.1 recnd mul01d wph c1 wph 1cnd subid1d rmcs300 wph cT wph cT
+      rmmb0.1 recnd div1d rmrg398 $.
 $}
 
 ${
@@ -242,24 +261,23 @@ ${
     arguments. $)
   rmmbsym $p |- ( ph -> ( ( T - Y ) / ( 1 - ( S x. Y ) ) ) = Z ) $=
     wph cT cY cmin co c1 cS cY cmul co cmin co cdiv co cZ wceq cT cY cmin co
-      cZ c1 cS cY cmul co cmin co cmul co wceq wph cT cY cmin co cZ cY cS cZ
-      cmul co cmul co cmin co cZ c1 cS cY cmul co cmin co cmul co wph cT cZ cY
-      cY cS cZ cmul co cmul co rmmbsym.1 rmmbsym.3 rmmbsym.4 wph cY cS cZ cmul
-      co rmmbsym.4 wph cS cZ rmmbsym.2 rmmbsym.3 mulcld mulcld wph cT cZ cmin
-      co cY c1 cS cZ cmul co cmin co cmul co cY cY cS cZ cmul co cmul co cmin
-      co wph cT cZ cmin co c1 cS cZ cmul co cmin co cdiv co cY wceq cT cZ cmin
-      co cY c1 cS cZ cmul co cmin co cmul co wceq rmmbsym.7 wph cT cZ cmin co
-      cY c1 cS cZ cmul co cmin co wph cT cZ rmmbsym.1 rmmbsym.3 subcld
-      rmmbsym.4 wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmmbsym.2 rmmbsym.3
-      mulcld subcld rmmbsym.5 divmul3d mpbid wph cY cS cZ cmul co cY cS cZ
-      cmul co cmul co rmmbsym.4 wph cS cZ rmmbsym.2 rmmbsym.3 mulcld wph cY cS
-      cZ cmul co cmul co eqidd mul1subeqd eqtrd subeqxfrd wph cZ c1 cS cY cmul
-      co cmin co cmul co cZ cY cS cZ cmul co cmul co cmin co wph cZ cS cY cmul
-      co cY cS cZ cmul co cmul co rmmbsym.3 wph cS cY rmmbsym.2 rmmbsym.4
-      mulcld wph cZ cS cY rmmbsym.3 rmmbsym.2 rmmbsym.4 mul13d mul1subeqd
-      eqcomd eqtrd wph cT cY cmin co cZ c1 cS cY cmul co cmin co wph cT cY
-      rmmbsym.1 rmmbsym.4 subcld rmmbsym.3 wph c1 cS cY cmul co wph 1cnd wph
-      cS cY rmmbsym.2 rmmbsym.4 mulcld subcld rmmbsym.6 divmul3d mpbird $.
+      cZ c1 cS cY cmul co cmin co cmul co wceq wph cT cY cmin cZ cY cS cZ cmul
+      co cmul cmin cZ c1 cS cY cmul co cmin co cmul wph cT cZ cY cY cS cZ cmul
+      co cmul co rmmbsym.1 rmmbsym.3 rmmbsym.4 wph cY cS cZ cmul co rmmbsym.4
+      wph cS cZ rmmbsym.2 rmmbsym.3 mulcld mulcld wph cT cZ cmin co cY c1 cS
+      cZ cmul co cmin co cmul co cY cY cS cZ cmul co cmul co cmin co wph cT cZ
+      cmin co c1 cS cZ cmul co cmin co cdiv co cY wceq cT cZ cmin co cY c1 cS
+      cZ cmul co cmin co cmul co wceq rmmbsym.7 wph cT cZ cmin co cY c1 cS cZ
+      cmul co cmin co wph cT cZ rmmbsym.1 rmmbsym.3 subcld rmmbsym.4 wph c1 cS
+      cZ cmul co wph 1cnd wph cS cZ rmmbsym.2 rmmbsym.3 mulcld subcld
+      rmmbsym.5 divmul3d mpbid wph cY cS cZ cmul co cY cS cZ cmul co cmul co
+      rmmbsym.4 wph cS cZ rmmbsym.2 rmmbsym.3 mulcld wph cY cS cZ cmul co cmul
+      co eqidd mul1subeqd eqtrd subeqxfrd wph cZ cS cY cmul co cY cS cZ cmul
+      co cmul co rmmbsym.3 wph cS cY rmmbsym.2 rmmbsym.4 mulcld wph cZ cS cY
+      rmmbsym.3 rmmbsym.2 rmmbsym.4 mul13d mul1subeqd rmrg319 wph cT cY cmin
+      co cZ c1 cS cY cmul co cmin co wph cT cY rmmbsym.1 rmmbsym.4 subcld
+      rmmbsym.3 wph c1 cS cY cmul co wph 1cnd wph cS cY rmmbsym.2 rmmbsym.4
+      mulcld subcld rmmbsym.6 divmul3d mpbird $.
 $}
 
 ${
@@ -348,12 +366,11 @@ ${
   $( The chosen center goes to zero. This is the normalization needed after
     embedding a domain into the disk. $)
   rmmbct $p |- ( ph -> ( ( T - T ) / ( 1 - ( S x. T ) ) ) = 0 ) $=
-    wph cT cT cmin co c1 cS cT cmul co cmin co cdiv co cc0 c1 cS cT cmul co
-      cmin co cdiv co cc0 wph cT cT cmin co cc0 c1 cS cT cmul co cmin co cdiv
-      wph cT rmmbczero.1 subidd oveq1d wph c1 cS cT cmul co cmin co wph c1 cS
-      cT cmul co wph 1cnd wph cS cT rmmbczero.2 rmmbczero.1 mulcld subcld wph
-      cS cT cT rmmbczero.1 rmmbczero.2 rmmbct.1 rmmbczero.1 rmmbct.2 rmmbct.2
-      rmmbcden div0d eqtrd $.
+    wph cT cT cmin co c1 cS cT cmul co cmin co cdiv cc0 cc0 wph cT rmmbczero.1
+      subidd wph c1 cS cT cmul co cmin co wph c1 cS cT cmul co wph 1cnd wph cS
+      cT rmmbczero.2 rmmbczero.1 mulcld subcld wph cS cT cT rmmbczero.1
+      rmmbczero.2 rmmbct.1 rmmbczero.1 rmmbct.2 rmmbct.2 rmmbcden div0d
+      rmut248 $.
 $}
 
 ${

@@ -13,19 +13,19 @@ ${
     inequalities at arbitrary indices. $)
   rmexselinc $p |- ( ph -> ( F ` J ) e. ( ZZ>= ` ( ( F ` I ) + 1 ) ) ) $=
     wph cJ cF cfv cI cF cfv c1 caddc co cuz cfv wcel cJ cF cfv cz wcel cI cF
-      cfv cJ cF cfv clt wbr wa wph cJ cF cfv cz wcel cI cF cfv cJ cF cfv clt
-      wbr wph cJ cF cfv wph cn cn cJ cF wph cn cn cF wf vn cv c1 caddc co cF
-      cfv vn cv cF cfv c1 caddc co cuz cfv wcel vn cn wral rmexselinc.1 simpld
-      wph cI c1 caddc co cn wcel cJ cI c1 caddc co cuz cfv wcel cJ cn wcel wph
-      cI c1 rmexselinc.2 c1 cn wcel wph 1nn a1i nnaddcld rmexselinc.3 cJ cI c1
-      caddc co eluznn syl2anc ffvelcdmd nnzd wph vx cF cI cJ wph cI
-      rmexselinc.2 nnzd rmexselinc.3 wph vx cv cI cJ cfz co wcel wa vx cv cF
-      cfv wph vx cv cI cJ cfz co wcel wa cn cn vx cv cF wph cn cn cF wf vx cv
-      cI cJ cfz co wcel wph cn cn cF wf vn cv c1 caddc co cF cfv vn cv cF cfv
-      c1 caddc co cuz cfv wcel vn cn wral rmexselinc.1 simpld adantr wph vx cv
-      cI cJ cfz co wcel wa cI cJ cfz co cn vx cv wph cI cJ cfz co cn wss vx cv
-      cI cJ cfz co wcel wph cI cn wcel cI cJ cfz co cn wss rmexselinc.2 cI cJ
-      fzssnn syl adantr wph vx cv cI cJ cfz co wcel simpr sseldd ffvelcdmd
+      cfv cJ cF cfv clt wbr wa cI cF cfv cz wcel wph cJ cF cfv cz wcel cI cF
+      cfv cJ cF cfv clt wbr wph cJ cF cfv wph cn cn cJ cF wph cn cn cF wf vn
+      cv c1 caddc co cF cfv vn cv cF cfv c1 caddc co cuz cfv wcel vn cn wral
+      rmexselinc.1 simpld wph cI c1 caddc co cn wcel cJ cI c1 caddc co cuz cfv
+      wcel cJ cn wcel wph cI c1 rmexselinc.2 c1 cn wcel wph 1nn a1i nnaddcld
+      rmexselinc.3 cJ cI c1 caddc co eluznn syl2anc ffvelcdmd nnzd wph vx cF
+      cI cJ wph cI rmexselinc.2 nnzd rmexselinc.3 wph vx cv cI cJ cfz co wcel
+      wa vx cv cF cfv wph vx cv cI cJ cfz co wcel wa cn cn vx cv cF wph cn cn
+      cF wf vx cv cI cJ cfz co wcel wph cn cn cF wf vn cv c1 caddc co cF cfv
+      vn cv cF cfv c1 caddc co cuz cfv wcel vn cn wral rmexselinc.1 simpld
+      adantr wph vx cv cI cJ cfz co wcel wa cI cJ cfz co cn vx cv wph cI cJ
+      cfz co cn wss vx cv cI cJ cfz co wcel cI cn wcel rmexselinc.2 cI cJ
+      fzssnn rmctrl088 wph vx cv cI cJ cfz co wcel simpr sseldd ffvelcdmd
       nnred wph vx cv cI cJ c1 cmin co cfz co wcel wa vx cv cF cfv cz wcel vx
       cv c1 caddc co cF cfv vx cv cF cfv c1 caddc co cuz cfv wcel vx cv cF cfv
       vx cv c1 caddc co cF cfv clt wbr wph vx cv cI cJ c1 cmin co cfz co wcel
@@ -34,30 +34,26 @@ ${
       c1 caddc co cF cfv vn cv cF cfv c1 caddc co cuz cfv wcel vn cn wral
       rmexselinc.1 simpld adantr wph vx cv cI cJ c1 cmin co cfz co wcel wa cI
       cJ c1 cmin co cfz co cn vx cv wph cI cJ c1 cmin co cfz co cn wss vx cv
-      cI cJ c1 cmin co cfz co wcel wph cI cn wcel cI cJ c1 cmin co cfz co cn
-      wss rmexselinc.2 cI cJ c1 cmin co fzssnn syl adantr wph vx cv cI cJ c1
-      cmin co cfz co wcel simpr sseldd ffvelcdmd nnzd wph vx cv cI cJ c1 cmin
-      co cfz co wcel wa vn cv c1 caddc co cF cfv vn cv cF cfv c1 caddc co cuz
-      cfv wcel vx cv c1 caddc co cF cfv vx cv cF cfv c1 caddc co cuz cfv wcel
-      vn cn vx cv vn cv vx cv wceq vn cv c1 caddc co cF cfv vx cv c1 caddc co
-      cF cfv vn cv cF cfv c1 caddc co cuz cfv vx cv cF cfv c1 caddc co cuz cfv
-      vn cv vx cv wceq vn cv c1 caddc co vx cv c1 caddc co cF vn cv vx cv c1
-      caddc oveq1 fveq2d vn cv vx cv wceq vn cv cF cfv c1 caddc co vx cv cF
-      cfv c1 caddc co cuz vn cv vx cv wceq vn cv cF cfv vx cv cF cfv c1 caddc
-      vn cv vx cv cF fveq2 oveq1d fveq2d eleq12d wph vn cv c1 caddc co cF cfv
-      vn cv cF cfv c1 caddc co cuz cfv wcel vn cn wral vx cv cI cJ c1 cmin co
-      cfz co wcel wph cn cn cF wf vn cv c1 caddc co cF cfv vn cv cF cfv c1
-      caddc co cuz cfv wcel vn cn wral rmexselinc.1 simprd adantr wph vx cv cI
-      cJ c1 cmin co cfz co wcel wa cI cJ c1 cmin co cfz co cn vx cv wph cI cJ
-      c1 cmin co cfz co cn wss vx cv cI cJ c1 cmin co cfz co wcel wph cI cn
-      wcel cI cJ c1 cmin co cfz co cn wss rmexselinc.2 cI cJ c1 cmin co fzssnn
-      syl adantr wph vx cv cI cJ c1 cmin co cfz co wcel simpr sseldd rspcdva
-      vx cv cF cfv vx cv c1 caddc co cF cfv eluzp1l syl2anc smonoord jca wph
-      cI cF cfv cz wcel cJ cF cfv cI cF cfv c1 caddc co cuz cfv wcel cJ cF cfv
-      cz wcel cI cF cfv cJ cF cfv clt wbr wa wb wph cI cF cfv wph cn cn cI cF
-      wph cn cn cF wf vn cv c1 caddc co cF cfv vn cv cF cfv c1 caddc co cuz
-      cfv wcel vn cn wral rmexselinc.1 simpld rmexselinc.2 ffvelcdmd nnzd cI
-      cF cfv cJ cF cfv eluzp1 syl mpbird $.
+      cI cJ c1 cmin co cfz co wcel cI cn wcel rmexselinc.2 cI cJ c1 cmin co
+      fzssnn rmctrl088 wph vx cv cI cJ c1 cmin co cfz co wcel simpr sseldd
+      ffvelcdmd nnzd wph vx cv cI cJ c1 cmin co cfz co wcel vn cv c1 caddc co
+      cF cfv vn cv cF cfv c1 caddc co cuz cfv wcel vx cv c1 caddc co cF cfv vx
+      cv cF cfv c1 caddc co cuz cfv wcel vn cn vx cv vn cv vx cv wceq vn cv c1
+      caddc co cF cfv vx cv c1 caddc co cF cfv vn cv cF cfv c1 caddc co cuz
+      cfv vx cv cF cfv c1 caddc co cuz cfv vn cv vx cv wceq vn cv c1 caddc co
+      vx cv c1 caddc co cF vn cv vx cv c1 caddc oveq1 fveq2d vn cv vx cv wceq
+      vn cv cF cfv c1 caddc co vx cv cF cfv c1 caddc co cuz vn cv vx cv wceq
+      vn cv cF cfv vx cv cF cfv c1 caddc vn cv vx cv cF fveq2 oveq1d fveq2d
+      eleq12d wph cn cn cF wf vn cv c1 caddc co cF cfv vn cv cF cfv c1 caddc
+      co cuz cfv wcel vn cn wral rmexselinc.1 simprd wph vx cv cI cJ c1 cmin
+      co cfz co wcel wa cI cJ c1 cmin co cfz co cn vx cv wph cI cJ c1 cmin co
+      cfz co cn wss vx cv cI cJ c1 cmin co cfz co wcel cI cn wcel rmexselinc.2
+      cI cJ c1 cmin co fzssnn rmctrl088 wph vx cv cI cJ c1 cmin co cfz co wcel
+      simpr sseldd rmcs084 vx cv cF cfv vx cv c1 caddc co cF cfv eluzp1l
+      syl2anc smonoord jca wph cI cF cfv wph cn cn cI cF wph cn cn cF wf vn cv
+      c1 caddc co cF cfv vn cv cF cfv c1 caddc co cuz cfv wcel vn cn wral
+      rmexselinc.1 simpld rmexselinc.2 ffvelcdmd nnzd cI cF cfv cJ cF cfv
+      eluzp1 rmut134 $.
 $}
 
 ${
@@ -83,27 +79,23 @@ ${
       vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1
       caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa
       simpl simpld cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc
-      co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv
-      cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa cn cn cK wf vn cv c1
-      caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral cn cn
-      cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn
-      cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa simpr simpld fcod cn cn cE wf vn cv c1 caddc
-      co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK
-      wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn
-      wral wa wa vn cv c1 caddc co cE cK ccom cfv vn cv cE cK ccom cfv c1
-      caddc co cuz cfv wcel vn cn cn cn cE wf vn cv c1 caddc co cE cfv vn cv
-      cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc
-      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn cn
-      cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn
-      cn wral vn cn cn cE wf vn nfv vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn nfra1 nfan cn cn cK wf vn cv c1 caddc co cK
-      cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral vn cn cn cK wf vn
-      nfv vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn
-      nfra1 nfan nfan cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa
-      vn cv c1 caddc co cE cK ccom cfv vn cv cE cK ccom cfv c1 caddc co cuz
+      co cuz cfv wcel vn cn wral wa vn cv c1 caddc co cK cfv vn cv cK cfv c1
+      caddc co cuz cfv wcel vn cn wral cn cK rmjointcut130 fcod cn cn cE wf vn
+      cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral
+      wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv
+      wcel vn cn wral wa wa vn cv c1 caddc co cE cK ccom cfv vn cv cE cK ccom
+      cfv c1 caddc co cuz cfv wcel vn cn cn cn cE wf vn cv c1 caddc co cE cfv
+      vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1
+      caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa vn
+      cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv
+      wcel vn cn wral vn cn cn cE wf vn nfv vn cv c1 caddc co cE cfv vn cv cE
+      cfv c1 caddc co cuz cfv wcel vn cn nfra1 nfan cn cn cK wf vn cv c1 caddc
+      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral vn cn cn cK
+      wf vn nfv vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel
+      vn cn nfra1 nfan nfan cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv
+      c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK
+      cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel
+      wa vn cv c1 caddc co cE cK ccom cfv vn cv cE cK ccom cfv c1 caddc co cuz
       cfv wcel vn cv c1 caddc co cK cfv cE cfv vn cv cK cfv cE cfv c1 caddc co
       cuz cfv wcel cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc
       co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv
@@ -117,31 +109,21 @@ ${
       cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral
       wa simpl adantr cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
       caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa
-      cn cn vn cv cK cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa cn cn cK wf vn cv
-      cn wcel cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co
+      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cn cn cK cn cn
+      cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn
+      cn wral wa vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv
+      wcel vn cn wral cn cK rmjointcut130 rmts034 cn cn cE wf vn cv c1 caddc
+      co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK
+      wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn
+      wral wa wa vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv
+      wcel vn cn cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co
       cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK
       cfv c1 caddc co cuz cfv wcel vn cn wral wa wa cn cn cK wf vn cv c1 caddc
       co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral cn cn cE wf
       vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn
       wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa simpr simpld adantr cn cn cE wf vn cv c1
-      caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn
-      cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa wa vn cv cn wcel simpr ffvelcdmd cn cn cE wf vn cv c1
-      caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn
-      cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa wa vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz
-      cfv wcel vn cn cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa cn cn cK wf vn cv
-      c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral cn
-      cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral wa simpr simprd r19.21bi rmexselinc cn cn cE
-      wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn
+      cuz cfv wcel vn cn wral wa simpr simprd r19.21bi rmexselinc cn cn cE wf
+      vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn
       wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co
       cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa vn cv c1 caddc co cE cK
       ccom cfv vn cv c1 caddc co cK cfv cE cfv vn cv cE cK ccom cfv c1 caddc
@@ -153,44 +135,36 @@ ${
       wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co
       cuz cfv wcel vn cn wral wa wa cn cn cK wf vn cv cn wcel cn cn cE wf vn
       cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv
-      wcel vn cn wral wa wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv
-      c1 caddc co cuz cfv wcel vn cn wral cn cn cE wf vn cv c1 caddc co cE cfv
-      vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1
-      caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa
-      simpr simpld adantr cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa
-      vn cv c1 cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK
-      cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel simpr c1 cn
-      wcel cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz
+      wa vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn
+      wral cn cK rmjointcut130 adantr cn cn cE wf vn cv c1 caddc co cE cfv vn
+      cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1
+      caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa
+      vn cv cn wcel wa vn cv c1 cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE
+      cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co
+      cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn
+      wcel simpr c1 cn wcel cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv
+      c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK
+      cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel
+      wa 1nn a1i nnaddcld fvco3d cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE
+      cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co
+      cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn
+      wcel wa vn cv cE cK ccom cfv c1 caddc co vn cv cK cfv cE cfv c1 caddc co
+      cuz cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz
       cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv
-      c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa 1nn a1i
-      nnaddcld fvco3d cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa
-      vn cv cE cK ccom cfv c1 caddc co vn cv cK cfv cE cfv c1 caddc co cuz cn
-      cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa vn cv cE cK ccom cfv
-      vn cv cK cfv cE cfv c1 caddc cn cn cE wf vn cv c1 caddc co cE cfv vn cv
-      cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc
-      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv
-      cn wcel wa cn cn vn cv cE cK cn cn cE wf vn cv c1 caddc co cE cfv vn cv
-      cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc
-      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa cn cn
-      cK wf vn cv cn wcel cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1
-      caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv
-      vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa cn cn cK wf vn cv
-      c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral cn
-      cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral wa simpr simpld adantr cn cn cE wf vn cv c1
-      caddc co cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn
-      cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa wa vn cv cn wcel simpr fvco3d oveq1d fveq2d eleq12d mpbird
-      ralrimia jca $.
+      c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel wa vn cv cE cK
+      ccom cfv vn cv cK cfv cE cfv c1 caddc cn cn cE wf vn cv c1 caddc co cE
+      cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn
+      cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral
+      wa wa vn cv cn wcel wa cn cn vn cv cE cK cn cn cE wf vn cv c1 caddc co
+      cE cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf
+      vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn
+      wral wa wa cn cn cK wf vn cv cn wcel cn cn cE wf vn cv c1 caddc co cE
+      cfv vn cv cE cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cv c1 caddc
+      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral cn cK
+      rmjointcut130 adantr cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv
+      c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv c1 caddc co cK
+      cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa wa vn cv cn wcel
+      simpr fvco3d oveq1d fveq2d eleq12d mpbird ralrimia jca $.
   rmexselco.1 $e |- ( ph -> ( E : NN --> NN /\ A. n e. NN ( E ` ( n + 1 ) ) e.
     ( ZZ>= ` ( ( E ` n ) + 1 ) ) ) ) $.
   rmexselco.2 $e |- ( ph -> ( K : NN --> NN /\ A. n e. NN ( K ` ( n + 1 ) ) e.
@@ -216,11 +190,9 @@ ${
       cbl cfv co cc wss wph rmdkbss a1i wph cA cc0 c1 cabs cmin ccom cbl cfv
       co cX cF wph cA cc0 c1 cabs cmin ccom cbl cfv co cF wph cF cc0 c1 cabs
       cmin ccom cbl cfv co cA cmap co wcel cc0 cF cfv cc0 wceq cA cc cF cdv co
-      cdm wss wa wph cF cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa
-      vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wcel cF cc0 c1 cabs
-      cmin ccom cbl cfv co cA cmap co wcel cc0 cF cfv cc0 wceq cA cc cF cdv co
-      cdm wss wa wa rmexnormcn.1 cA cF vr rmexnormel sylib simpld elmaprd
-      rmexnormcn.2 ffvelcdmd sseldd $.
+      cdm wss wa cF cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr
+      cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab rmexnormcn.1 cA cF vr
+      rmexnormel rmwt063 elmaprd rmexnormcn.2 ffvelcdmd sseldd $.
 $}
 
 ${
@@ -257,35 +229,31 @@ ${
       cfv cfv cn vn cn cX vn cv cH cfv cfv cmpt vn cv vx cv wceq cX vn cv cH
       cfv vx cv cH cfv vn cv vx cv cH fveq2 fveq1d vn cn cX vn cv cH cfv cfv
       cmpt eqid cX vx cv cH cfv fvex fvmpt syl wph vx cv cn wcel wa cA vx cv
-      cH cfv cX vr wph vx cv cn wcel wa cn cc0 vr cv cfv cc0 wceq cA cc vr cv
-      cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab vx
-      cv cH wph cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0
-      c1 cabs cmin ccom cbl cfv co cA cmap co crab cH wf vx cv cn wcel
-      rmexevalsub.1 adantr wph vx cv cn wcel simpr ffvelcdmd wph cX cA wcel vx
-      cv cn wcel rmexevalsub.2 adantr rmexnormcn eqeltrd rmexevalsub.3 wph cn
-      cn c1 cK wph cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral rmexevalsub.4 simpld c1 cn wcel wph 1nn a1i
-      ffvelcdmd wph vx cv cn wcel wa vn cv c1 caddc co cK cfv vn cv cK cfv c1
-      caddc co cuz cfv wcel vx cv c1 caddc co cK cfv vx cv cK cfv c1 caddc co
-      cuz cfv wcel vn cn vx cv vn cv vx cv wceq vn cv c1 caddc co cK cfv vx cv
-      c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv vx cv cK cfv c1
-      caddc co cuz cfv vn cv vx cv wceq vn cv c1 caddc co vx cv c1 caddc co cK
-      vn cv vx cv c1 caddc oveq1 fveq2d vn cv vx cv wceq vn cv cK cfv c1 caddc
-      co vx cv cK cfv c1 caddc co cuz vn cv vx cv wceq vn cv cK cfv vx cv cK
-      cfv c1 caddc vn cv vx cv cK fveq2 oveq1d fveq2d eleq12d wph vn cv c1
-      caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral vx cv
-      cn wcel wph cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral rmexevalsub.4 simprd adantr wph vx cv cn wcel
-      simpr rspcdva vn cn cX vn cv cH cK ccom cfv cfv cmpt cvv wcel wph vn cn
-      cX vn cv cH cK ccom cfv cfv nnex mptex a1i wph vx cv cn wcel wa vx cv vn
-      cn cX vn cv cH cK ccom cfv cfv cmpt cfv cX vx cv cK cfv cH cfv cfv vx cv
-      cK cfv vn cn cX vn cv cH cfv cfv cmpt cfv wph vx cv cn wcel wa vx cv vn
-      cn cX vn cv cH cK ccom cfv cfv cmpt cfv cX vx cv cH cK ccom cfv cfv cX
-      vx cv cK cfv cH cfv cfv wph vx cv cn wcel wa vx cv cn wcel vx cv vn cn
-      cX vn cv cH cK ccom cfv cfv cmpt cfv cX vx cv cH cK ccom cfv cfv wceq
-      wph vx cv cn wcel simpr vn vx cv cX vn cv cH cK ccom cfv cfv cX vx cv cH
-      cK ccom cfv cfv cn vn cn cX vn cv cH cK ccom cfv cfv cmpt vn cv vx cv
-      wceq cX vn cv cH cK ccom cfv vx cv cH cK ccom cfv vn cv vx cv cH cK ccom
+      cH cfv cX vr wph vx cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss
+      wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cH rmexevalsub.1
+      rmts034 wph cX cA wcel vx cv cn wcel rmexevalsub.2 adantr rmexnormcn
+      eqeltrd rmexevalsub.3 wph cn cn c1 cK wph cn cn cK wf vn cv c1 caddc co
+      cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral rmexevalsub.4
+      simpld c1 cn wcel wph 1nn a1i ffvelcdmd wph vx cv cn wcel vn cv c1 caddc
+      co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vx cv c1 caddc co cK cfv
+      vx cv cK cfv c1 caddc co cuz cfv wcel vn cn vx cv vn cv vx cv wceq vn cv
+      c1 caddc co cK cfv vx cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz
+      cfv vx cv cK cfv c1 caddc co cuz cfv vn cv vx cv wceq vn cv c1 caddc co
+      vx cv c1 caddc co cK vn cv vx cv c1 caddc oveq1 fveq2d vn cv vx cv wceq
+      vn cv cK cfv c1 caddc co vx cv cK cfv c1 caddc co cuz vn cv vx cv wceq
+      vn cv cK cfv vx cv cK cfv c1 caddc vn cv vx cv cK fveq2 oveq1d fveq2d
+      eleq12d wph cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
+      co cuz cfv wcel vn cn wral rmexevalsub.4 simprd wph vx cv cn wcel simpr
+      rmcs084 vn cn cX vn cv cH cK ccom cfv cfv cmpt cvv wcel wph vn cn cX vn
+      cv cH cK ccom cfv cfv nnex mptex a1i wph vx cv cn wcel wa vx cv vn cn cX
+      vn cv cH cK ccom cfv cfv cmpt cfv cX vx cv cK cfv cH cfv cfv vx cv cK
+      cfv vn cn cX vn cv cH cfv cfv cmpt cfv wph vx cv cn wcel wa vx cv vn cn
+      cX vn cv cH cK ccom cfv cfv cmpt cfv cX vx cv cH cK ccom cfv cfv cX vx
+      cv cK cfv cH cfv cfv wph vx cv cn wcel wa vx cv cn wcel vx cv vn cn cX
+      vn cv cH cK ccom cfv cfv cmpt cfv cX vx cv cH cK ccom cfv cfv wceq wph
+      vx cv cn wcel simpr vn vx cv cX vn cv cH cK ccom cfv cfv cX vx cv cH cK
+      ccom cfv cfv cn vn cn cX vn cv cH cK ccom cfv cfv cmpt vn cv vx cv wceq
+      cX vn cv cH cK ccom cfv vx cv cH cK ccom cfv vn cv vx cv cH cK ccom
       fveq2 fveq1d vn cn cX vn cv cH cK ccom cfv cfv cmpt eqid cX vx cv cH cK
       ccom cfv fvex fvmpt syl wph vx cv cn wcel wa cX vx cv cH cK ccom cfv vx
       cv cK cfv cH cfv wph vx cv cn wcel wa cn cn vx cv cH cK wph cn cn cK wf
@@ -293,14 +261,13 @@ ${
       caddc co cuz cfv wcel vn cn wral rmexevalsub.4 simpld adantr wph vx cv
       cn wcel simpr fvco3d fveq1d eqtrd wph vx cv cn wcel wa vx cv cK cfv cn
       wcel vx cv cK cfv vn cn cX vn cv cH cfv cfv cmpt cfv cX vx cv cK cfv cH
-      cfv cfv wceq wph vx cv cn wcel wa cn cn vx cv cK wph cn cn cK wf vx cv
-      cn wcel wph cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral rmexevalsub.4 simpld adantr wph vx cv cn wcel
-      simpr ffvelcdmd vn vx cv cK cfv cX vn cv cH cfv cfv cX vx cv cK cfv cH
-      cfv cfv cn vn cn cX vn cv cH cfv cfv cmpt vn cv vx cv cK cfv wceq cX vn
-      cv cH cfv vx cv cK cfv cH cfv vn cv vx cv cK cfv cH fveq2 fveq1d vn cn
-      cX vn cv cH cfv cfv cmpt eqid cX vx cv cK cfv cH cfv fvex fvmpt syl
-      eqtr4d climsuse $.
+      cfv cfv wceq wph vx cn cn cK wph cn cn cK wf vn cv c1 caddc co cK cfv vn
+      cv cK cfv c1 caddc co cuz cfv wcel vn cn wral rmexevalsub.4 simpld
+      rmts034 vn vx cv cK cfv cX vn cv cH cfv cfv cX vx cv cK cfv cH cfv cfv
+      cn vn cn cX vn cv cH cfv cfv cmpt vn cv vx cv cK cfv wceq cX vn cv cH
+      cfv vx cv cK cfv cH cfv vn cv vx cv cK cfv cH fveq2 fveq1d vn cn cX vn
+      cv cH cfv cfv cmpt eqid cX vx cv cK cfv cH cfv fvex fvmpt syl eqtr4d
+      climsuse $.
 $}
 
 ${
@@ -466,6 +433,66 @@ ${
       cres cmpt vb cv culm cfv cF cG wceq cF cG vb cv cF cG wceq id reseq1d
       breq2d imbi2d ralbidv $.
 $}
+${
+  $d .|| u $.
+  $d .|| v $.
+  $d A t $.
+  $d A u $.
+  $d A v $.
+  $d A y $.
+  $d A z $.
+  $d B y $.
+  $d B z $.
+  $d t x $.
+  $d u x $.
+  $d v x $.
+  $d x y $.
+  $d x z $.
+  $( Shared derivation using rexbidv, 3anbi123d, rmexeqsel, syl, coeq2. $)
+  rmjointcut006 $p |- ( x = A -> ( E. t e. { e e. ( ( 0 ( ball ` ( abs o. - )
+    ) 1 ) ^m D ) | ( ( e ` 0 ) = 0 /\ D C_ dom ( CC _D e ) ) } ( ( x : NN -->
+    NN /\ A. y e. NN ( x ` ( y + 1 ) ) e. ( ZZ>= ` ( ( x ` y ) + 1 ) ) ) /\ A.
+    z e. C ( y e. NN |-> ( ( ( B o. x ) ` y ) ` z ) ) ~~> ( w ` z ) /\ A. v e.
+    ~P D ( ( ( TopOpen ` CCfld ) |`t v ) e. Comp -> ( u e. NN |-> ( ( ( .|| o.
+    x ) ` u ) |` v ) ) ( ~~>u ` v ) ( t |` v ) ) ) <-> E. t e. { e e. ( ( 0 (
+    ball ` ( abs o. - ) ) 1 ) ^m D ) | ( ( e ` 0 ) = 0 /\ D C_ dom ( CC _D e )
+    ) } ( ( A : NN --> NN /\ A. y e. NN ( A ` ( y + 1 ) ) e. ( ZZ>= ` ( ( A `
+    y ) + 1 ) ) ) /\ A. z e. C ( y e. NN |-> ( ( ( B o. A ) ` y ) ` z ) ) ~~>
+    ( w ` z ) /\ A. v e. ~P D ( ( ( TopOpen ` CCfld ) |`t v ) e. Comp -> ( u
+    e. NN |-> ( ( ( .|| o. A ) ` u ) |` v ) ) ( ~~>u ` v ) ( t |` v ) ) ) ) )
+    $=
+    vx cv cA wceq cn cn vx cv wf vy cv c1 caddc co vx cv cfv vy cv vx cv cfv
+      c1 caddc co cuz cfv wcel vy cn wral wa vy cn vz cv vy cv cB vx cv ccom
+      cfv cfv cmpt vz cv vw cv cfv cli wbr vz cC wral ccnfld ctopn cfv vv cv
+      crest co ccmp wcel vu cn vu cv c.pa vx cv ccom cfv vv cv cres cmpt vt cv
+      vv cv cres vv cv culm cfv wbr wi vv cD cpw wral w3a cn cn cA wf vy cv c1
+      caddc co cA cfv vy cv cA cfv c1 caddc co cuz cfv wcel vy cn wral wa vy
+      cn vz cv vy cv cB cA ccom cfv cfv cmpt vz cv vw cv cfv cli wbr vz cC
+      wral ccnfld ctopn cfv vv cv crest co ccmp wcel vu cn vu cv c.pa cA ccom
+      cfv vv cv cres cmpt vt cv vv cv cres vv cv culm cfv wbr wi vv cD cpw
+      wral w3a vt cc0 ve cv cfv cc0 wceq cD cc ve cv cdv co cdm wss wa ve cc0
+      c1 cabs cmin ccom cbl cfv co cD cmap co crab vx cv cA wceq cn cn vx cv
+      wf vy cv c1 caddc co vx cv cfv vy cv vx cv cfv c1 caddc co cuz cfv wcel
+      vy cn wral wa cn cn cA wf vy cv c1 caddc co cA cfv vy cv cA cfv c1 caddc
+      co cuz cfv wcel vy cn wral wa vy cn vz cv vy cv cB vx cv ccom cfv cfv
+      cmpt vz cv vw cv cfv cli wbr vz cC wral vy cn vz cv vy cv cB cA ccom cfv
+      cfv cmpt vz cv vw cv cfv cli wbr vz cC wral ccnfld ctopn cfv vv cv crest
+      co ccmp wcel vu cn vu cv c.pa vx cv ccom cfv vv cv cres cmpt vt cv vv cv
+      cres vv cv culm cfv wbr wi vv cD cpw wral ccnfld ctopn cfv vv cv crest
+      co ccmp wcel vu cn vu cv c.pa cA ccom cfv vv cv cres cmpt vt cv vv cv
+      cres vv cv culm cfv wbr wi vv cD cpw wral vy vx cv cA rmexeqsel vx cv cA
+      wceq cB vx cv ccom cB cA ccom wceq vy cn vz cv vy cv cB vx cv ccom cfv
+      cfv cmpt vz cv vw cv cfv cli wbr vz cC wral vy cn vz cv vy cv cB cA ccom
+      cfv cfv cmpt vz cv vw cv cfv cli wbr vz cC wral wb vx cv cA cB coeq2 cC
+      vw cv vz vy cB vx cv ccom cB cA ccom rmexeqpt syl vx cv cA wceq c.pa vx
+      cv ccom c.pa cA ccom wceq ccnfld ctopn cfv vv cv crest co ccmp wcel vu
+      cn vu cv c.pa vx cv ccom cfv vv cv cres cmpt vt cv vv cv cres vv cv culm
+      cfv wbr wi vv cD cpw wral ccnfld ctopn cfv vv cv crest co ccmp wcel vu
+      cn vu cv c.pa cA ccom cfv vv cv cres cmpt vt cv vv cv cres vv cv culm
+      cfv wbr wi vv cD cpw wral wb vx cv cA c.pa coeq2 cD vt cv vu c.pa vx cv
+      ccom c.pa cA ccom vv rmexequl syl 3anbi123d rexbidv $.
+$}
+
 
 ${
   $d k s w j b n m r $.
@@ -619,40 +646,8 @@ ${
       vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs
       cmin ccom cbl cfv co cmap co crab wrex vs cc0 vr cv cfv cc0 wceq cA cc
       vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co
-      crab vk cv cK wceq cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk
-      cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv
-      ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb
-      cv crest co ccmp wcel vm cn vm cv cL vk cv ccom cfv vb cv cres cmpt vw
-      cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co
-      cpw wral w3a cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc
-      co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH cK ccom cfv cfv cmpt
-      vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp
-      wcel vm cn vm cv cL cK ccom cfv vb cv cres cmpt vw cv vb cv cres vb cv
-      culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vw cc0
-      vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm
-      wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv
-      co cmap co crab vk cv cK wceq cn cn vk cv wf vn cv c1 caddc co vk cv cfv
-      vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn wral wa cn cn cK wf vn cv
-      c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv wcel vn cn wral wa
-      vn cn vj cv vn cv cH vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj
-      cA wral vn cn vj cv vn cv cH cK ccom cfv cfv cmpt vj cv vs cv cfv cli
-      wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
-      vk cv ccom cfv vb cv cres cmpt vw cv vb cv cres vb cv culm cfv wbr wi vb
-      cc0 c1 cabs cmin ccom cbl cfv co cpw wral ccnfld ctopn cfv vb cv crest
-      co ccmp wcel vm cn vm cv cL cK ccom cfv vb cv cres cmpt vw cv vb cv cres
-      vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral vn vk
-      cv cK rmexeqsel vk cv cK wceq cH vk cv ccom cH cK ccom wceq vn cn vj cv
-      vn cv cH vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral vn
-      cn vj cv vn cv cH cK ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA
-      wral wb vk cv cK cH coeq2 cA vs cv vj vn cH vk cv ccom cH cK ccom
-      rmexeqpt syl vk cv cK wceq cL vk cv ccom cL cK ccom wceq ccnfld ctopn
-      cfv vb cv crest co ccmp wcel vm cn vm cv cL vk cv ccom cfv vb cv cres
-      cmpt vw cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl
-      cfv co cpw wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
-      cK ccom cfv vb cv cres cmpt vw cv vb cv cres vb cv culm cfv wbr wi vb
-      cc0 c1 cabs cmin ccom cbl cfv co cpw wral wb vk cv cK cL coeq2 cc0 c1
-      cabs cmin ccom cbl cfv co vw cv vm cL vk cv ccom cL cK ccom vb rmexequl
-      syl 3anbi123d rexbidv rexbidv spcedv $.
+      crab vk vn vj vs vb vm vw cK cH cA cL cc0 c1 cabs cmin ccom cbl cfv co
+      vr rmjointcut006 rexbidv spcedv $.
 $}
 
 ${
@@ -715,50 +710,20 @@ ${
       wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH
       vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb
       cA cpw wral w3a vy cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa
-      vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex vk cv vx cv
-      wceq cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc
-      co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv ccom cfv cfv
-      cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv crest co
-      ccmp wcel vm cn vm cv cH vk cv ccom cfv vb cv cres cmpt vs cv vb cv cres
-      vb cv culm cfv wbr wi vb cA cpw wral w3a cn cn vx cv wf vn cv c1 caddc
+      vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex vk vn vj vs vb
+      vm vs vx cv cH cA cH cA vr rmjointcut006 cn cn vx cv wf vn cv c1 caddc
       co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn
       cn vj cv vn cv cH vx cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA
       wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vx cv ccom
       cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw
       wral w3a vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0
-      c1 cabs cmin ccom cbl cfv co cA cmap co crab vk cv vx cv wceq cn cn vk
-      cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv
-      wcel vn cn wral wa cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx
-      cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv
-      ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral vn cn vj cv vn cv
-      cH vx cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld
-      ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vk cv ccom cfv vb cv
-      cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral ccnfld
-      ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vx cv ccom cfv vb cv
-      cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral vn vk cv
-      vx cv rmexeqsel vk cv vx cv wceq cH vk cv ccom cH vx cv ccom wceq vn cn
-      vj cv vn cv cH vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA
-      wral vn cn vj cv vn cv cH vx cv ccom cfv cfv cmpt vj cv vs cv cfv cli
-      wbr vj cA wral wb vk cv vx cv cH coeq2 cA vs cv vj vn cH vk cv ccom cH
-      vx cv ccom rmexeqpt syl vk cv vx cv wceq cH vk cv ccom cH vx cv ccom
-      wceq ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vk cv ccom
-      cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw
-      wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vx cv ccom
-      cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw
-      wral wb vk cv vx cv cH coeq2 cA vs cv vm cH vk cv ccom cH vx cv ccom vb
-      rmexequl syl 3anbi123d rexbidv cn cn vx cv wf vn cv c1 caddc co vx cv
-      cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv
-      vn cv cH vx cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vx cv ccom cfv
-      vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral
-      w3a vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab wrex cn cn vx cv wf vn cv c1
-      caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa vn cn vj cv vn cv cH vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr
-      vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH vx
-      cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cA
-      cpw wral w3a vy cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr
-      cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex wb vk cv vx cv
+      c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex cn cn vx cv wf vn cv
+      c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn
+      wral wa vn cn vj cv vn cv cH vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli
+      wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH
+      vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb
+      cA cpw wral w3a vy cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa
+      vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex wb vk cv vx cv
       wceq cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc
       co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vx cv ccom cfv cfv
       cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv crest co
@@ -893,6 +858,161 @@ ${
       wral wb cL cE cK coass cc0 c1 cabs cmin ccom cbl cfv co cW vm cL cE ccom
       cK ccom cL cE cK ccom ccom vb rmexequl ax-mp sylib rmexjointi $.
 $}
+${
+  $d .|| w $.
+  $d .|| x $.
+  $d A e $.
+  $d A f $.
+  $d A u $.
+  $d A v $.
+  $d A w $.
+  $d A x $.
+  $d A y $.
+  $d A z $.
+  $d B e $.
+  $d B f $.
+  $d B u $.
+  $d B v $.
+  $d B w $.
+  $d B x $.
+  $d B y $.
+  $d B z $.
+  $d C w $.
+  $d C x $.
+  $d D w $.
+  $d D x $.
+  $d e f $.
+  $d e t $.
+  $d e u $.
+  $d e v $.
+  $d e w $.
+  $d e x $.
+  $d e y $.
+  $d e z $.
+  $d f t $.
+  $d f u $.
+  $d f v $.
+  $d f w $.
+  $d f x $.
+  $d f y $.
+  $d f z $.
+  $d g w $.
+  $d g x $.
+  $d ph w $.
+  $d ph x $.
+  $d t u $.
+  $d t v $.
+  $d t w $.
+  $d t x $.
+  $d t y $.
+  $d t z $.
+  $d u v $.
+  $d u w $.
+  $d u x $.
+  $d u y $.
+  $d u z $.
+  $d v w $.
+  $d v x $.
+  $d v y $.
+  $d v z $.
+  $d w x $.
+  $d w y $.
+  $d w z $.
+  $d x y $.
+  $d x z $.
+  $d y z $.
+  rmjointcut041.1 $e |- ( ph -> E. e E. f e. { t e. ( ( 0 ( ball ` ( abs o. -
+    ) ) 1 ) ^m B ) | ( ( t ` 0 ) = 0 /\ B C_ dom ( CC _D t ) ) } ( ( e : NN
+    --> NN /\ A. y e. NN ( e ` ( y + 1 ) ) e. ( ZZ>= ` ( ( e ` y ) + 1 ) ) )
+    /\ A. z e. B ( y e. NN |-> ( ( ( A o. e ) ` y ) ` z ) ) ~~> ( f ` z ) /\
+    A. v e. ~P B ( ( ( TopOpen ` CCfld ) |`t v ) e. Comp -> ( u e. NN |-> ( (
+    ( A o. e ) ` u ) |` v ) ) ( ~~>u ` v ) ( f |` v ) ) ) ) $.
+  rmjointcut041.2 $e |- ( ( ph /\ ( w e. { t e. ( ( 0 ( ball ` ( abs o. - ) )
+    1 ) ^m B ) | ( ( t ` 0 ) = 0 /\ B C_ dom ( CC _D t ) ) } /\ ( ( x : NN -->
+    NN /\ A. y e. NN ( x ` ( y + 1 ) ) e. ( ZZ>= ` ( ( x ` y ) + 1 ) ) ) /\ A.
+    z e. B ( y e. NN |-> ( ( ( A o. x ) ` y ) ` z ) ) ~~> ( w ` z ) /\ A. v e.
+    ~P B ( ( ( TopOpen ` CCfld ) |`t v ) e. Comp -> ( u e. NN |-> ( ( ( A o. x
+    ) ` u ) |` v ) ) ( ~~>u ` v ) ( w |` v ) ) ) ) ) -> E. e E. f e. { t e. (
+    ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m .|| ) | ( ( t ` 0 ) = 0 /\ .|| C_ dom (
+    CC _D t ) ) } E. g e. { t e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 (
+    ball ` ( abs o. - ) ) 1 ) ) | ( ( t ` 0 ) = 0 /\ ( 0 ( ball ` ( abs o. - )
+    ) 1 ) C_ dom ( CC _D t ) ) } ( ( e : NN --> NN /\ A. y e. NN ( e ` ( y + 1
+    ) ) e. ( ZZ>= ` ( ( e ` y ) + 1 ) ) ) /\ A. z e. .|| ( y e. NN |-> ( ( ( C
+    o. e ) ` y ) ` z ) ) ~~> ( f ` z ) /\ A. v e. ~P ( 0 ( ball ` ( abs o. - )
+    ) 1 ) ( ( ( TopOpen ` CCfld ) |`t v ) e. Comp -> ( u e. NN |-> ( ( ( D o.
+    e ) ` u ) |` v ) ) ( ~~>u ` v ) ( g |` v ) ) ) ) $.
+  $( Shared derivation using mpd, sylib, rmexrename, exlimdv, rexlimdvaa. $)
+  rmjointcut041 $p |- ( ph -> E. e E. f e. { t e. ( ( 0 ( ball ` ( abs o. - )
+    ) 1 ) ^m .|| ) | ( ( t ` 0 ) = 0 /\ .|| C_ dom ( CC _D t ) ) } E. g e. { t
+    e. ( ( 0 ( ball ` ( abs o. - ) ) 1 ) ^m ( 0 ( ball ` ( abs o. - ) ) 1 ) )
+    | ( ( t ` 0 ) = 0 /\ ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D t ) )
+    } ( ( e : NN --> NN /\ A. y e. NN ( e ` ( y + 1 ) ) e. ( ZZ>= ` ( ( e ` y
+    ) + 1 ) ) ) /\ A. z e. .|| ( y e. NN |-> ( ( ( C o. e ) ` y ) ` z ) ) ~~>
+    ( f ` z ) /\ A. v e. ~P ( 0 ( ball ` ( abs o. - ) ) 1 ) ( ( ( TopOpen `
+    CCfld ) |`t v ) e. Comp -> ( u e. NN |-> ( ( ( D o. e ) ` u ) |` v ) ) (
+    ~~>u ` v ) ( g |` v ) ) ) ) $=
+    wph cn cn vx cv wf vy cv c1 caddc co vx cv cfv vy cv vx cv cfv c1 caddc co
+      cuz cfv wcel vy cn wral wa vy cn vz cv vy cv cA vx cv ccom cfv cfv cmpt
+      vz cv vw cv cfv cli wbr vz cB wral ccnfld ctopn cfv vv cv crest co ccmp
+      wcel vu cn vu cv cA vx cv ccom cfv vv cv cres cmpt vw cv vv cv cres vv
+      cv culm cfv wbr wi vv cB cpw wral w3a vw cc0 vt cv cfv cc0 wceq cB cc vt
+      cv cdv co cdm wss wa vt cc0 c1 cabs cmin ccom cbl cfv co cB cmap co crab
+      wrex vx wex cn cn ve cv wf vy cv c1 caddc co ve cv cfv vy cv ve cv cfv
+      c1 caddc co cuz cfv wcel vy cn wral wa vy cn vz cv vy cv cC ve cv ccom
+      cfv cfv cmpt vz cv vf cv cfv cli wbr vz c.pa wral ccnfld ctopn cfv vv cv
+      crest co ccmp wcel vu cn vu cv cD ve cv ccom cfv vv cv cres cmpt vg cv
+      vv cv cres vv cv culm cfv wbr wi vv cc0 c1 cabs cmin ccom cbl cfv co cpw
+      wral w3a vg cc0 vt cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc
+      vt cv cdv co cdm wss wa vt cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs
+      cmin ccom cbl cfv co cmap co crab wrex vf cc0 vt cv cfv cc0 wceq c.pa cc
+      vt cv cdv co cdm wss wa vt cc0 c1 cabs cmin ccom cbl cfv co c.pa cmap co
+      crab wrex ve wex wph cn cn ve cv wf vy cv c1 caddc co ve cv cfv vy cv ve
+      cv cfv c1 caddc co cuz cfv wcel vy cn wral wa vy cn vz cv vy cv cA ve cv
+      ccom cfv cfv cmpt vz cv vf cv cfv cli wbr vz cB wral ccnfld ctopn cfv vv
+      cv crest co ccmp wcel vu cn vu cv cA ve cv ccom cfv vv cv cres cmpt vf
+      cv vv cv cres vv cv culm cfv wbr wi vv cB cpw wral w3a vf cc0 vt cv cfv
+      cc0 wceq cB cc vt cv cdv co cdm wss wa vt cc0 c1 cabs cmin ccom cbl cfv
+      co cB cmap co crab wrex ve wex cn cn vx cv wf vy cv c1 caddc co vx cv
+      cfv vy cv vx cv cfv c1 caddc co cuz cfv wcel vy cn wral wa vy cn vz cv
+      vy cv cA vx cv ccom cfv cfv cmpt vz cv vw cv cfv cli wbr vz cB wral
+      ccnfld ctopn cfv vv cv crest co ccmp wcel vu cn vu cv cA vx cv ccom cfv
+      vv cv cres cmpt vw cv vv cv cres vv cv culm cfv wbr wi vv cB cpw wral
+      w3a vw cc0 vt cv cfv cc0 wceq cB cc vt cv cdv co cdm wss wa vt cc0 c1
+      cabs cmin ccom cbl cfv co cB cmap co crab wrex vx wex rmjointcut041.1 vx
+      vw cB vz ve vu vy cA vf vt vv rmexrename sylib wph cn cn vx cv wf vy cv
+      c1 caddc co vx cv cfv vy cv vx cv cfv c1 caddc co cuz cfv wcel vy cn
+      wral wa vy cn vz cv vy cv cA vx cv ccom cfv cfv cmpt vz cv vw cv cfv cli
+      wbr vz cB wral ccnfld ctopn cfv vv cv crest co ccmp wcel vu cn vu cv cA
+      vx cv ccom cfv vv cv cres cmpt vw cv vv cv cres vv cv culm cfv wbr wi vv
+      cB cpw wral w3a vw cc0 vt cv cfv cc0 wceq cB cc vt cv cdv co cdm wss wa
+      vt cc0 c1 cabs cmin ccom cbl cfv co cB cmap co crab wrex cn cn ve cv wf
+      vy cv c1 caddc co ve cv cfv vy cv ve cv cfv c1 caddc co cuz cfv wcel vy
+      cn wral wa vy cn vz cv vy cv cC ve cv ccom cfv cfv cmpt vz cv vf cv cfv
+      cli wbr vz c.pa wral ccnfld ctopn cfv vv cv crest co ccmp wcel vu cn vu
+      cv cD ve cv ccom cfv vv cv cres cmpt vg cv vv cv cres vv cv culm cfv wbr
+      wi vv cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vg cc0 vt cv cfv cc0
+      wceq cc0 c1 cabs cmin ccom cbl cfv co cc vt cv cdv co cdm wss wa vt cc0
+      c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co
+      crab wrex vf cc0 vt cv cfv cc0 wceq c.pa cc vt cv cdv co cdm wss wa vt
+      cc0 c1 cabs cmin ccom cbl cfv co c.pa cmap co crab wrex ve wex vx wph cn
+      cn vx cv wf vy cv c1 caddc co vx cv cfv vy cv vx cv cfv c1 caddc co cuz
+      cfv wcel vy cn wral wa vy cn vz cv vy cv cA vx cv ccom cfv cfv cmpt vz
+      cv vw cv cfv cli wbr vz cB wral ccnfld ctopn cfv vv cv crest co ccmp
+      wcel vu cn vu cv cA vx cv ccom cfv vv cv cres cmpt vw cv vv cv cres vv
+      cv culm cfv wbr wi vv cB cpw wral w3a cn cn ve cv wf vy cv c1 caddc co
+      ve cv cfv vy cv ve cv cfv c1 caddc co cuz cfv wcel vy cn wral wa vy cn
+      vz cv vy cv cC ve cv ccom cfv cfv cmpt vz cv vf cv cfv cli wbr vz c.pa
+      wral ccnfld ctopn cfv vv cv crest co ccmp wcel vu cn vu cv cD ve cv ccom
+      cfv vv cv cres cmpt vg cv vv cv cres vv cv culm cfv wbr wi vv cc0 c1
+      cabs cmin ccom cbl cfv co cpw wral w3a vg cc0 vt cv cfv cc0 wceq cc0 c1
+      cabs cmin ccom cbl cfv co cc vt cv cdv co cdm wss wa vt cc0 c1 cabs cmin
+      ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wrex vf
+      cc0 vt cv cfv cc0 wceq c.pa cc vt cv cdv co cdm wss wa vt cc0 c1 cabs
+      cmin ccom cbl cfv co c.pa cmap co crab wrex ve wex vw cc0 vt cv cfv cc0
+      wceq cB cc vt cv cdv co cdm wss wa vt cc0 c1 cabs cmin ccom cbl cfv co
+      cB cmap co crab rmjointcut041.2 rexlimdvaa exlimdv mpd $.
+$}
+
 
 ${
   $d k s w j b n m r x y $.
@@ -975,86 +1095,38 @@ ${
     ) /\ A. b e. ~P ( 0 ( ball ` ( abs o. - ) ) 1 ) ( ( ( TopOpen ` CCfld )
     |`t b ) e. Comp -> ( m e. NN |-> ( ( ( L o. k ) ` m ) |` b ) ) ( ~~>u ` b
     ) ( w |` b ) ) ) ) $=
-    wph cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv
-      cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co
-      wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx
-      cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb
-      cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vy cc0 vr cv cfv cc0 wceq
-      cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab
-      wrex vx wex cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv
-      c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv ccom
-      cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv cL vk cv ccom cfv vb cv cres cmpt vw cv
-      vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw
-      wral w3a vw cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc
-      vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs
-      cmin ccom cbl cfv co cmap co crab wrex vs cc0 vr cv cfv cc0 wceq cA cc
-      vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co
-      crab wrex vk wex wph cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk
-      cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE
-      ccom vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cc0 c1 cabs cmin
-      ccom cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm
-      cv cL cE ccom vk cv ccom cfv vb cv cres cmpt vs cv vb cv cres vb cv culm
-      cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vs cc0 vr cv
-      cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa
-      vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co
-      cmap co crab wrex vk wex cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn
+    wph vx vn vj vy vb vm vr cL cE ccom cc0 c1 cabs cmin ccom cbl cfv co cH cA
+      cL vk vs vw rmexjsecond.5 wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs
+      cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom
+      cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx
+      cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv
+      wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt
+      vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld
+      ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv
+      vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs
+      cmin ccom cbl cfv co cpw wral w3a wa wa vw cA cS vj vk vm vn cE cH vx cv
+      cL vy cv vs vr vb wph cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm
+      wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cH wf vy cv
+      cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co
+      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl
+      cfv co cmap co crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn
       cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL
       cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs
       cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm
       cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb
-      cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vy
-      cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co
-      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl
-      cfv co cmap co crab wrex vx wex rmexjsecond.5 vx vy cc0 c1 cabs cmin
-      ccom cbl cfv co vj vk vm vn cL cE ccom vs vr vb rmexrename sylib wph cn
-      cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz
-      cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv
-      cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv
-      ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0
-      c1 cabs cmin ccom cbl cfv co cpw wral w3a vy cc0 vr cv cfv cc0 wceq cc0
-      c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs
-      cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wrex
-      cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv ccom cfv cfv cmpt
-      vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp
-      wcel vm cn vm cv cL vk cv ccom cfv vb cv cres cmpt vw cv vb cv cres vb
-      cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vw
-      cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co
-      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl
-      cfv co cmap co crab wrex vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co
-      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex vk
-      wex vx wph cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1
-      caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv
-      ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl
-      cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE
-      ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr
-      wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a cn cn vk cv wf vn cv
-      c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn
-      wral wa vn cn vj cv vn cv cH vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli
-      wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
-      vk cv ccom cfv vb cv cres cmpt vw cv vb cv cres vb cv culm cfv wbr wi vb
-      cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vw cc0 vr cv cfv cc0 wceq
-      cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab
-      wrex vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab wrex vk wex vy cc0 vr cv cfv
-      cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr
-      cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap
-      co crab wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv
-      co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1
-      cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf vn cv c1
-      caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv
-      cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt
-      vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv
-      co cpw wral w3a wa wa vw cA cS vj vk vm vn cE cH vx cv cL vy cv vs vr vb
-      wph cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab cH wf vy cv cc0 vr cv cfv cc0
+      cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa
+      rmexjsecond.1 adantr wph cS cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co
+      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wcel vy
+      cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv
+      co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom
+      cbl cfv co cmap co crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv
+      vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv
+      cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1
+      cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel
+      vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres
+      vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a
+      wa rmexjsecond.2 adantr wph cn cn cE wf vn cv c1 caddc co cE cfv vn cv
+      cE cfv c1 caddc co cuz cfv wcel vn cn wral wa vy cv cc0 vr cv cfv cc0
       wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0
       c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co
       crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1
@@ -1062,67 +1134,39 @@ ${
       ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl
       cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE
       ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr
-      wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa rmexjsecond.1
-      adantr wph cS cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr
-      cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wcel vy cv cc0 vr cv
-      cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa
-      vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co
-      cmap co crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv
-      cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom
-      vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom
-      cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
-      cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv
-      wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa rmexjsecond.2
-      adantr wph cn cn cE wf vn cv c1 caddc co cE cfv vn cv cE cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin
-      ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl
-      cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf
-      vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn
-      cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy
-      cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv
-      vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv
-      cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin
-      ccom cbl cfv co cpw wral w3a wa rmexjsecond.3 adantr wph vn cn vj cv vn
-      cv cH cE ccom cfv cfv cmpt vj cv cS cfv cli wbr vj cA wral vy cv cc0 vr
-      cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss
-      wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co
-      cmap co crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv
-      cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom
-      vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom
-      cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
-      cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv
-      wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa rmexjsecond.4
-      adantr wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co
-      cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1
-      cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf vn cv c1
-      caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv
-      cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt
-      vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv
-      co cpw wral w3a simprl wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin
-      ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl
-      cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf
-      vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn
-      cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy
-      cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv
-      vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv
-      cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin
-      ccom cbl cfv co cpw wral w3a wa wa cn cn vx cv wf vn cv c1 caddc co vx
-      cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj
-      cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj
-      cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv crest co
-      ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb
-      cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw
-      wral wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co
-      cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1
-      cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf vn cv c1
-      caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv
-      cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt
-      vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv
-      co cpw wral w3a simprr simp1d wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1
+      wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa rmexjsecond.3
+      adantr wph vn cn vj cv vn cv cH cE ccom cfv cfv cmpt vj cv cS cfv cli
+      wbr vj cA wral vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl
+      cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
+      cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf vn cv
+      c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn
+      wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv
+      cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb
+      cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres
+      cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl
+      cfv co cpw wral w3a wa rmexjsecond.4 adantr wph vy cv cc0 vr cv cfv cc0
+      wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0
+      c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co
+      crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1
+      caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv
+      ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl
+      cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE
+      ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr
+      wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a simprl wph vy cv cc0
+      vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm
+      wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv
+      co cmap co crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx
+      cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE
+      ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin
+      ccom cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm
+      cv cL cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm
+      cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa wa cn cn
+      vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv
+      wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt
+      vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld
+      ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv
+      vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs
+      cmin ccom cbl cfv co cpw wral wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1
       cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
       ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wcel cn cn
       vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv
@@ -1130,21 +1174,29 @@ ${
       vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld
       ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv
       vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs
-      cmin ccom cbl cfv co cpw wral w3a wa wa cn cn vx cv wf vn cv c1 caddc co
-      vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn
-      vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr
-      vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv crest co
-      ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb
-      cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw
-      wral wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co
-      cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1
-      cabs cmin ccom cbl cfv co cmap co crab wcel cn cn vx cv wf vn cv c1
-      caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt vj cv vy cv cfv
-      cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv vb cv cres cmpt
-      vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv
-      co cpw wral w3a simprr simp3d rmexjpair rexlimdvaa exlimdv mpd $.
+      cmin ccom cbl cfv co cpw wral w3a simprr simp1d wph vy cv cc0 vr cv cfv
+      cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr
+      cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap
+      co crab wcel cn cn vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv
+      c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx
+      cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom
+      cbl cfv co wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
+      cE ccom vx cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv
+      wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a wa wa cn cn vx
+      cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv
+      wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt
+      vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld
+      ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv
+      vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs
+      cmin ccom cbl cfv co cpw wral wph vy cv cc0 vr cv cfv cc0 wceq cc0 c1
+      cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
+      ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wcel cn cn
+      vx cv wf vn cv c1 caddc co vx cv cfv vn cv vx cv cfv c1 caddc co cuz cfv
+      wcel vn cn wral wa vn cn vj cv vn cv cL cE ccom vx cv ccom cfv cfv cmpt
+      vj cv vy cv cfv cli wbr vj cc0 c1 cabs cmin ccom cbl cfv co wral ccnfld
+      ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cE ccom vx cv ccom cfv
+      vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs
+      cmin ccom cbl cfv co cpw wral w3a simprr simp3d rmexjpair rmjointcut041 $.
 $}
 
 ${
@@ -1213,66 +1265,8 @@ ${
     A. b e. ~P ( 0 ( ball ` ( abs o. - ) ) 1 ) ( ( ( TopOpen ` CCfld ) |`t b )
     e. Comp -> ( m e. NN |-> ( ( ( L o. k ) ` m ) |` b ) ) ( ~~>u ` b ) ( w |`
     b ) ) ) ) $=
-    wph cn cn ve cv wf vn cv c1 caddc co ve cv cfv vn cv ve cv cfv c1 caddc co
-      cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH ve cv ccom cfv cfv cmpt
-      vj cv vy cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp
-      wcel vm cn vm cv cH ve cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb
-      cv culm cfv wbr wi vb cA cpw wral w3a vy cc0 vr cv cfv cc0 wceq cA cc vr
-      cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wrex ve wex cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv
-      c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv ccom
-      cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv cL vk cv ccom cfv vb cv cres cmpt vw cv
-      vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl cfv co cpw
-      wral w3a vw cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl cfv co cc
-      vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs
-      cmin ccom cbl cfv co cmap co crab wrex vs cc0 vr cv cfv cc0 wceq cA cc
-      vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co
-      crab wrex vk wex wph cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk
-      cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH vk cv
-      ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb
-      cv crest co ccmp wcel vm cn vm cv cH vk cv ccom cfv vb cv cres cmpt vs
-      cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral w3a vs cc0 vr cv cfv
-      cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv
-      co cA cmap co crab wrex vk wex cn cn ve cv wf vn cv c1 caddc co ve cv
-      cfv vn cv ve cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv
-      vn cv cH ve cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cA wral
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH ve cv ccom cfv
-      vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral
-      w3a vy cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab wrex ve wex rmjoint.3 ve vy cA
-      vj vk vm vn cH vs vr vb rmexrename sylib wph cn cn ve cv wf vn cv c1
-      caddc co ve cv cfv vn cv ve cv cfv c1 caddc co cuz cfv wcel vn cn wral
-      wa vn cn vj cv vn cv cH ve cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr
-      vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cH ve
-      cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv wbr wi vb cA
-      cpw wral w3a vy cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr
-      cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wrex cn cn vk cv wf vn
-      cv c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn
-      wral wa vn cn vj cv vn cv cH vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli
-      wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL
-      vk cv ccom cfv vb cv cres cmpt vw cv vb cv cres vb cv culm cfv wbr wi vb
-      cc0 c1 cabs cmin ccom cbl cfv co cpw wral w3a vw cc0 vr cv cfv cc0 wceq
-      cc0 c1 cabs cmin ccom cbl cfv co cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cmap co crab
-      wrex vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab wrex vk wex ve wph cn cn ve cv
-      wf vn cv c1 caddc co ve cv cfv vn cv ve cv cfv c1 caddc co cuz cfv wcel
-      vn cn wral wa vn cn vj cv vn cv cH ve cv ccom cfv cfv cmpt vj cv vy cv
-      cfv cli wbr vj cA wral ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn
-      vm cv cH ve cv ccom cfv vb cv cres cmpt vy cv vb cv cres vb cv culm cfv
-      wbr wi vb cA cpw wral w3a cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn
-      cv vk cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj cv vn cv cH
-      vk cv ccom cfv cfv cmpt vj cv vs cv cfv cli wbr vj cA wral ccnfld ctopn
-      cfv vb cv crest co ccmp wcel vm cn vm cv cL vk cv ccom cfv vb cv cres
-      cmpt vw cv vb cv cres vb cv culm cfv wbr wi vb cc0 c1 cabs cmin ccom cbl
-      cfv co cpw wral w3a vw cc0 vr cv cfv cc0 wceq cc0 c1 cabs cmin ccom cbl
-      cfv co cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 c1 cabs cmin ccom cbl cfv co cmap co crab wrex vs cc0 vr cv cfv cc0
-      wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
-      cA cmap co crab wrex vk wex vy cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co
-      cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wph vy cv
-      cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
+    wph ve vn vj vy vb vm vr cH cA cH cA cL vk vs vw rmjoint.3 wph vy cv cc0
+      vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
       ccom cbl cfv co cA cmap co crab wcel cn cn ve cv wf vn cv c1 caddc co ve
       cv cfv vn cv ve cv cfv c1 caddc co cuz cfv wcel vn cn wral wa vn cn vj
       cv vn cv cH ve cv ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cA wral
@@ -1367,5 +1361,5 @@ ${
       ccom cfv cfv cmpt vj cv vy cv cfv cli wbr vj cA wral ccnfld ctopn cfv vb
       cv crest co ccmp wcel vm cn vm cv cH ve cv ccom cfv vb cv cres cmpt vy
       cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral w3a simprr simp1d
-      rmjoint.4 syl2anc rmexjsecond rexlimdvaa exlimdv mpd $.
+      rmjoint.4 syl2anc rmexjsecond rmjointcut041 $.
 $}
