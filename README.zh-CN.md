@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文** · [证明导读](docs/proof.zh-CN.md) · [目标公式](docs/target.txt)
 
+[引用](CITATION.cff) · [署名与来源](AUTHORSHIP_AND_PROVENANCE.md) · [逐项 AI 贡献](docs/AI_ATTRIBUTION.md)
+
 [**rmfinal**](proofs/final.mm) 在指定版本的 `set.mm` 上证明了如下命题。
 
 > 复平面的任一非空、单连通真开子集都与开单位圆盘之间存在双射，且该双射与逆映射在各自定义域内处处复可微。

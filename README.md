@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Proof guide](docs/proof.md) · [Exact assertion](docs/target.txt)
 
+[Citation](CITATION.cff) · [Authorship and provenance](AUTHORSHIP_AND_PROVENANCE.md) · [AI contributions](docs/AI_ATTRIBUTION.md)
+
 [**rmfinal**](proofs/final.mm) proves the following statement over the pinned `set.mm` database.
 
 > Every nonempty simply connected proper open subset of the complex plane admits a bijection onto the open unit disk. The bijection and its inverse are complex differentiable at every point of their respective domains.

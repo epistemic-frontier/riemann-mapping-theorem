@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-20",
+  "repository": "https://github.com/epistemic-frontier/riemann-mapping-theorem",
+  "source_commit": "d821d4facb9ff8e0870c4a6e8a92d50cf58f16af",
+  "software_version": "0.1.0",
+  "bibliographic_credit": {
+    "family-names": "Yuan",
+    "given-names": "Mingli",
+    "orcid": "https://orcid.org/0000-0002-6202-5671"
+  },
+  "source_license": null,
+  "public_paper": {
+    "id": "2612.02036v1",
+    "title": "A holomorphic left inverse and the Riemann mapping theorem in Metamath",
+    "url": "https://hexagonmath.org/2612.02036v1",
+    "contributor": "Mingli Yuan",
+    "orcid": "https://orcid.org/0000-0002-6202-5671",
+    "paper_license": "CC-BY-4.0",
+    "human_understanding": "some parts",
+    "text_origin": "primarily AI-generated",
+    "declared_tool": "OpenAI Codex",
+    "model": null,
+    "pdf_url": "https://hexagonmath.org/pdf/2612.02036v1",
+    "pdf_file": "2612.02036v1.pdf",
+    "pdf_sha256": "c9f24863bfa9cbe8956dedb8026b8a134c827bbfbb1e06fb7e0aeba85b6a905d"
+  },
+  "review": {
+    "independent_human_review": "not established by the audited records",
+    "github_review_submissions_checked": [
+      {
+        "url": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/2",
+        "head": "aaed2d888ee2f2580e34d991a2bc43e234ab74da",
+        "merged_at": "2026-12-20T02:04:10Z",
+        "count": 0
+      },
+      {
+        "url": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/1",
+        "head": "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8",
+        "merged_at": "2026-12-14T12:25:52Z",
+        "count": 0
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "RM01",
+      "role": "mathematical-design",
+      "question": "How can a hyperbolic construction retain a holomorphic inverse?",
+      "result": "The paired extremal argument carries a left inverse through the compactness step. A Blaschke correction rules out an omitted point.",
+      "credit": "The v1 disclosure credits Mingli Yuan with the program, problem and direction. OpenAI Codex assisted with the argument, proof construction, checks and drafting.",
+      "boundary": "The v1 endpoint uses the 966-statement closure at c82a38c. The present refactor has another closure.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "485b48b3e35385ee45441a8b61fbc1b95a50593a",
+        "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8"
+      ],
+      "evidence": [
+        {
+          "path": "docs/target.txt",
+          "sha256": "0587de10ba46b754120e5bdeba8fae32d78f49901b54334372efb0b8cb2f9249"
+        },
+        {
+          "path": "docs/proof.md",
+          "sha256": "fb55299619aa973de5a09fa7d2bd01e78036a52091c97da79a2d9e1edbad4926"
+        },
+        {
+          "path": "proofs/pair.mm",
+          "sha256": "7969545d98a7b5345485e418c51b30864b4c1b8a1b2d6f74ff29a9d97526d2de"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/1",
+      "external_source": "https://hexagonmath.org/2612.02036v1"
+    },
+    {
+      "id": "RM02",
+      "role": "formal-proof",
+      "question": "Which obligations led to rmfinal?",
+      "result": "The first six assignments were recorded at 88f6bc6. The next stage left the origin estimate open. The square-contour estimate rmorigin8 discharges it in the final proof.",
+      "credit": "The paper reports six initial workers and Codex assistance with construction. No worker receipt covers all of rmfinal.",
+      "boundary": "The endpoint proves existence. The auxiliary scan estimate is outside its closure.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+        "90083f214d7aeb59af85ad1deec100b50a8b576e",
+        "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8",
+        "c3660362848399f1b4fc29416e9463430260ca0a"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/handoff/receipts.json",
+          "sha256": "61504748b5a09c7925a5be99f2969648cd4acba43764b298d85c2d793bb22b79"
+        },
+        {
+          "path": "proofs/final.mm",
+          "sha256": "75d4173a6f0d2d1bad6be85bd56f4b3eba09f60c0f43d3c4335768294b839381"
+        },
+        {
+          "path": "evidence/contracts.json",
+          "sha256": "15af742e7c81d90152ee5ace7cb4c7eeff95ad766a787cf8c5214854f8048269"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/1"
+    },
+    {
+      "id": "RM03",
+      "role": "lemma-discovery",
+      "question": "How did shared selectors and repeated contexts change the proof?",
+      "result": "The revised corpus adds 106 helpers relative to the paper snapshot. The endpoint still takes seven steps. Its project closure includes all 106 additions.",
+      "credit": "The integration commit credits Codex. The project describes two searches, 67 then 39 helpers. Only the aggregate delta is established here from reachable Git objects.",
+      "boundary": "The local intermediate c25bd0f and search IDs 5b6365c and b4e4824 remain reported leads. None is used as a fixed Git source.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8",
+        "aaed2d888ee2f2580e34d991a2bc43e234ab74da"
+      ],
+      "evidence": [
+        {
+          "path": "proofs/joint.mm",
+          "sha256": "77796c503f6ab7337178dba15b034ba07ecf713bcf37442e4b881d21b8a6243a"
+        },
+        {
+          "path": "proofs/rmbllimsub.mm",
+          "sha256": "69bc58744ce9cdf2f300cc40aeb2b4d44464ed8de81d9e7f8ef4ab5193364858"
+        },
+        {
+          "path": "proofs/factor.mm",
+          "sha256": "e5b765af411d988371b479fe294e30056fea8e89c6b48191cf8f8553ce365357"
+        },
+        {
+          "path": "evidence/core.json",
+          "sha256": "0b15be7782270fe0bd2484b29f3b745b2b35cc0a89fd54c2a8e4cd8d9fd14d9f"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/2",
+      "codex_trailer_at": [
+        "aaed2d888ee2f2580e34d991a2bc43e234ab74da"
+      ]
+    },
+    {
+      "id": "RM04",
+      "role": "software",
+      "question": "How did the shared lemma enter the package?",
+      "result": "Four callers replace a 15-step derivation by six steps using ppf1fd from the full 400-proof unit. The linked rmext has 397 steps and restores the 406-step archived reply.",
+      "credit": "The compatibility source credits BTernaryTau for f1fd. The local proof, package generator and integration have distinct source records. The integration trailer credits Codex.",
+      "boundary": "The packet still binds the archived rmext. There is no fresh worker attribution for the rewritten body. The seven-proof unit cannot supply the lemma.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "755534d35c3d0f03c3ea466c00f66f9d782f26c0",
+        "aaed2d888ee2f2580e34d991a2bc43e234ab74da"
+      ],
+      "evidence": [
+        {
+          "path": "tools/package.py",
+          "sha256": "038fd3bf28af22bf290b331627db0b57c76ff058130544b916280662081df737"
+        },
+        {
+          "path": "linked/extremal.mm",
+          "sha256": "069e3c278e006d7e9ac230d6bffe28584b894f0ffb73f8bd726f71ae29edd13f"
+        },
+        {
+          "path": "linked/normalize.mm",
+          "sha256": "5b0b05a60b60489bc7a3f227ac40fe76a98fe2abc5b0fef347ab860ad3e183d0"
+        },
+        {
+          "path": "linked/rmmbembed.mm",
+          "sha256": "93285b346e63412dd79bba87da1e4f53c8090400219a6b765150778f88c0afcd"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "55a15ce2e0df01f334e64b38bd9a92f91b73a8cedb6f0bc379ba412fe9b339b6"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/2",
+      "external_source": "https://github.com/epistemic-frontier/parallel-postulate/blob/74a90551751b2e6643961a302740aee695c3cfcc/proofs/compat.mm",
+      "codex_trailer_at": [
+        "aaed2d888ee2f2580e34d991a2bc43e234ab74da"
+      ]
+    },
+    {
+      "id": "RM05",
+      "role": "review",
+      "question": "Which assertions and dependencies survive linking?",
+      "result": "The comparison covers 53,419 assertion frames. Four edges to ppf1fd enter the graph. Only that project label enters the dependency closure of rmfinal from the other package.",
+      "credit": "The automated comparison records frame and edge evidence. No independent human assessment is established.",
+      "boundary": "A preserved interface does not imply an identical proof or imply that the Tarski result was used.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "aaed2d888ee2f2580e34d991a2bc43e234ab74da",
+        "d821d4facb9ff8e0870c4a6e8a92d50cf58f16af"
+      ],
+      "evidence": [
+        {
+          "path": "tools/compare_packages.py",
+          "sha256": "33353e55ba80bbe097982a18e35d80aa299587a62a7e168e54f386d75618d737"
+        },
+        {
+          "path": "evidence/package-comparison.json",
+          "sha256": "48e537582ba6e2ceba388aed63e2c6690bd11b2eef0704eaaaf3a867e7dd3581"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/2"
+    },
+    {
+      "id": "RM06",
+      "role": "independent-verification",
+      "question": "Can the endpoint be checked apart from auxiliary work?",
+      "result": "Metamath C and mmverify check the full source. The extracted 1,072-statement closure has a separate C check. Both compressed builds are checked with both verifiers.",
+      "credit": "The verification reports identify implementations. The v1 disclosure records partial human understanding and explicitly describes the draft as unreviewed.",
+      "boundary": "The project rejects six truncated replies and a truncated final proof. This does not certify authors or the natural-language translation.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8",
+        "aaed2d888ee2f2580e34d991a2bc43e234ab74da"
+      ],
+      "evidence": [
+        {
+          "path": "tools/check.py",
+          "sha256": "840935f0f3a9ca0aaf8fe0061392153473d409c1db65b526ba89352689849795"
+        },
+        {
+          "path": "tools/core.py",
+          "sha256": "5e7b79d6be0b7648a5fffe5fd855a8ef49db325fadf6fcb6b9c528b5689c95c7"
+        },
+        {
+          "path": "tools/compress.py",
+          "sha256": "83b4c9eb95f023e2cabda7190311bca31c43a2dce4fd3dd667f45676b89c7f44"
+        },
+        {
+          "path": "evidence/report.json",
+          "sha256": "52e1263e4010dad83730f9fbb2d1d1da0b2cd664306eef40c6a8a19ead70b6a5"
+        },
+        {
+          "path": "evidence/compression.json",
+          "sha256": "f145edf51b09f17b229df61b2ce4e54a673ad529c0eed13f3093746f101d27c0"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/riemann-mapping-theorem/pull/2",
+      "external_source": "https://hexagonmath.org/2612.02036v1"
+    }
+  ],
+  "trace": {
+    "stages": [
+      {
+        "commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+        "proofs": 536,
+        "rpn": 213778,
+        "closure": 0,
+        "closure_rpn": 0,
+        "extension_sha256": "6e21987ccfa88c8bb90e0340d8f495003d7df42ecd1cf265a6343a406d652fed"
+      },
+      {
+        "commit": "90083f214d7aeb59af85ad1deec100b50a8b576e",
+        "proofs": 962,
+        "rpn": 526232,
+        "closure": 0,
+        "closure_rpn": 0,
+        "extension_sha256": "38a9e6b64dc3829e17d9fe66df09107f4a57b91584c9ed7df31f87364d2eface"
+      },
+      {
+        "commit": "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8",
+        "proofs": 1205,
+        "rpn": 874580,
+        "closure": 966,
+        "closure_rpn": 782897,
+        "extension_sha256": "74c0e2f06ccb7f963e63d3d0a481ea72e2a2a2b2d6e7ac3effb92b08a40dde14"
+      },
+      {
+        "commit": "aaed2d888ee2f2580e34d991a2bc43e234ab74da",
+        "proofs": 1311,
+        "rpn": 695427,
+        "closure": 1072,
+        "closure_rpn": 603744,
+        "extension_sha256": "58d96ed6ce6d661ef380abe160fdbaabd852884d3f41d6e8c0b582399a41d378"
+      }
+    ],
+    "baseline": "c82a38c7c2ff4c8ee54443dccb89c6a484b026b8",
+    "baseline_contracts_preserved": 1205,
+    "original_bodies_changed": 482,
+    "added_since_baseline": 106,
+    "new_in_closure": 106,
+    "endpoint": "rmfinal",
+    "handoff": [
+      {
+        "target": "rmmob",
+        "host_label": "/root/mobius",
+        "request_sha256": "12c62e37d9098319764af4c0ac30bb8783740c8099c29939a48c2074a4156a64",
+        "response_sha256": "ee6afd2a73fcd09b5331553188b96c5db209f7c7fea7e6d5a432d0eade0d3ed8",
+        "goal": "The real-parameter Mobius involution maps the open disk into itself",
+        "module": "proofs/rmmob.mm",
+        "statement_sha256": "5e26591bda153b5f2788a283a198f7c6450f6ee5543c307591371480d90fd229",
+        "proof_tokens_sha256": "ac847dc66cca3d0ef3a2967209bdfdc3de63474468eeb974b2e63e2e703aca04",
+        "archived_steps": 33,
+        "contract_sha256": "6cc9ac68c72b002a5edd33450060d1bfb1b823888ddb0587d7ea8b9c01e6a3f5",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+          "first_including_target": 5,
+          "current_including_target": 10,
+          "added": [
+            "rmctrl217",
+            "rmrg319",
+            "rmts267",
+            "rmut134",
+            "rmut248"
+          ],
+          "removed": [],
+          "changed_bodies": [
+            "rmmbcden",
+            "rmmbid"
+          ],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "rmrate",
+        "host_label": "/root/roots",
+        "request_sha256": "f0a4d8438ed100f48ff8dfab6c2a2ec54a463e41f59f3b1a72d775e3b93a5d03",
+        "response_sha256": "27a0ccfe36436676dc33cecad934fdfb5ea6c53af1fac1bd875dbb9561f80277",
+        "goal": "The strict scalar gain in the omitted-point step for 0 < r < 1",
+        "module": "proofs/rate.mm",
+        "statement_sha256": "5e921c11a11218c21c4023b66c2b2abd74b7ee6330bf12ca9534ca9f376d9353",
+        "proof_tokens_sha256": "da18a2d17bf6547927c03c169757e51dbbfaeb69a4716ea78d9afcae1be4ae79",
+        "archived_steps": 292,
+        "contract_sha256": "f1b433acffa07ad55e7a5aca70e9f41381b22f348ad32872fdbb154866c0dc4f",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+          "first_including_target": 11,
+          "current_including_target": 14,
+          "added": [
+            "rmctrl086",
+            "rmts267",
+            "rmut134"
+          ],
+          "removed": [],
+          "changed_bodies": [
+            "rmrtfrac",
+            "rmrtpoly",
+            "rmrtrp"
+          ],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "rmext",
+        "host_label": "/root/extremal",
+        "request_sha256": "087144059d3e1b5ba59cb1e50ed6ae566d8e988e0a7e25d231aaeead7a94273c",
+        "response_sha256": "caa727554ad9a2f1afddeba155309ce40a60713db58109b22a54ea5725d5bc61",
+        "goal": "Deduce a surjection from a maximal map and strict improvement for each omitted point",
+        "module": "proofs/extremal.mm",
+        "statement_sha256": "f46e0bd9ba4888795ac37aa5ea2d0e0b87b91305f6b972dbec7a311ab5766f49",
+        "proof_tokens_sha256": "244744440751c66cdf25e72fc6319af2ec36cf16c15d54b7e3c12365fdd65526",
+        "archived_steps": 406,
+        "contract_sha256": "55cbe8cfd961ab2665f6132fef535001486098ae775f84067796e7462dbb73b4",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+          "first_including_target": 1,
+          "current_including_target": 1,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "rmscan",
+        "host_label": "/root/scan",
+        "request_sha256": "617e8c88b23844a4e85ef27f3208b2169e32bf091a8c42f8cacd0c1f3a93490f",
+        "response_sha256": "11b8a414c098ff3c2e1b936e2a2894c39fa22933d86d8f62e7fc3f213669072f",
+        "goal": "An inner Euclidean radius guarantees the Cayley reading bounds",
+        "module": "proofs/scan.mm",
+        "statement_sha256": "87fb268da911b0fd3c215ef5cb2d495771576d9e1b5d1b3c14244976fe28f0fa",
+        "proof_tokens_sha256": "7754a51a4340e175e0fa424ceb1e3d7f48bd8117d83c56ef87ed2b1f33b27617",
+        "archived_steps": 364,
+        "contract_sha256": "4e9a7b75e8b6c80c793d6e4ba6c69b3a14347fe7063f0cd0ee42295539a3694d",
+        "in_endpoint": false,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+          "first_including_target": 9,
+          "current_including_target": 9,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "rmblas",
+        "host_label": "/root/blaschke",
+        "request_sha256": "c2118fca89ddc962cbacad5b7fb53c84d9132d6ce1e72c3e736e3de7e82051a7",
+        "response_sha256": "f1bc9ebe58bf9791ffa0aa239869e2c1bc3b6656e3c7a26e429da98d5a77ec32",
+        "goal": "The normalized quadratic inverse correction contracts the modulus in the disk",
+        "module": "proofs/rmblas.mm",
+        "statement_sha256": "bea4510fe5c25c6fca5719f184d2ad877b9d62004c2abbc7407f05fd7f22224b",
+        "proof_tokens_sha256": "f6246631000ef4cbdd0c20338d1d1c8eb41afd5cd46d388e0b38d78fe21c0cbe",
+        "archived_steps": 284,
+        "contract_sha256": "91c4c55371bc574523a1d244519f11c1b22be79f36a86db936bb9ebba8a9d4b5",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+          "first_including_target": 12,
+          "current_including_target": 17,
+          "added": [
+            "rmctrl217",
+            "rmrg319",
+            "rmts267",
+            "rmut134",
+            "rmut248"
+          ],
+          "removed": [],
+          "changed_bodies": [
+            "rmmbcden",
+            "rmmbid"
+          ],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "rmhol",
+        "host_label": "/root/analytic",
+        "request_sha256": "61b3d693ce9651a25327a8b6963d31189d03e8906e86b9f1326b5f5bf69556a1",
+        "response_sha256": "5d5bdfb757774ed2da96069948723aeaa58221f5de629ac5833d023a7f4c5f09",
+        "goal": "Holomorphicity of the identity on an open complex domain",
+        "module": "proofs/rmhol.mm",
+        "statement_sha256": "b970a76e265b20c237c969cc99229e423a27acd6825ad2e9077aad414eada976",
+        "proof_tokens_sha256": "ea45c838e50c15d43b3846fdf159167c0eadc758be5bb7d48a28a358119c6640",
+        "archived_steps": 178,
+        "contract_sha256": "7930ff3057859a671fc769e22c8646420af07b96516ac66cd3c17b23186179de",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "88f6bc69424edc4389c3a191f7bbaf7ac870fd31",
+          "first_including_target": 1,
+          "current_including_target": 1,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      }
+    ],
+    "payload_sha256": "88ba784ddae462bf82934a7ac40d5bae6344c0ab591fc4d3d8ab62e10bfe5de1",
+    "linked_substitutions": {
+      "rmext": {
+        "original": "proofs/extremal.mm",
+        "linked": "linked/extremal.mm",
+        "old_steps": 406,
+        "new_steps": 397,
+        "original_tokens_sha256": "244744440751c66cdf25e72fc6319af2ec36cf16c15d54b7e3c12365fdd65526",
+        "linked_tokens_sha256": "b1e5a0fc2430d5ad1a2b93c97a14522e9de52edcf534409e16acbb65cd5121e7"
+      },
+      "rmmbembbh": {
+        "original": "proofs/rmmbembed.mm",
+        "linked": "linked/rmmbembed.mm",
+        "old_steps": 171,
+        "new_steps": 162,
+        "original_tokens_sha256": "16cad5e18cf5c62d593755c07945422f063d8246ad571e56bc16f4a58cad2c6d",
+        "linked_tokens_sha256": "0038a754c3aed451225efc38c2a3b2b226b5f9f0e0905112e55f8ea8ad0a85b8"
+      },
+      "rmmbembed": {
+        "original": "proofs/rmmbembed.mm",
+        "linked": "linked/rmmbembed.mm",
+        "old_steps": 94,
+        "new_steps": 85,
+        "original_tokens_sha256": "e9f002750491575c1b02f61ba3096b5fd036a5afe349a7a363425f4372cea261",
+        "linked_tokens_sha256": "3ef32db6b83c33c359957e28fa53dd5adc4d74ec5c34cde2444e6656a241d961"
+      },
+      "rmrtnormal": {
+        "original": "proofs/normalize.mm",
+        "linked": "linked/normalize.mm",
+        "old_steps": 598,
+        "new_steps": 589,
+        "original_tokens_sha256": "c5807161e140f750fdb334899cec5802a03c4d100fb116f014c315223bdbb71f",
+        "linked_tokens_sha256": "8c20c45f1a411c051c18864484743d31f65d4f4fa4f34c3664e552e0a35ab1ff"
+      }
+    },
+    "compression": {
+      "round_trips": 1311,
+      "operations": 185240,
+      "compressed_extension_sha256": "5d1220def81c55ab9c661c8d00c6ce14e77f9cfd922911a6be07fef35c8edc84",
+      "database_sha256": "c54f552dc588656695278fd19bac63870c8ff2e9cf11a1d9bbfc9bd9be6def58",
+      "compressed_database_sha256": "6fc949926bf2b1943acde86e3cbd093f62b90ae9369eb5911ddc38a02405192a"
+    },
+    "unresolved_short_ids": [
+      {
+        "id": "c25bd0f",
+        "project": "riemann-mapping-theorem",
+        "role": "local intermediate"
+      },
+      {
+        "id": "5b6365c",
+        "project": "proof-scaffold",
+        "role": "discovery"
+      },
+      {
+        "id": "b4e4824",
+        "project": "proof-scaffold",
+        "role": "guided search"
+      }
+    ]
+  },
+  "preparation": {
+    "date": "2026-12-20",
+    "tool": "OpenAI Codex",
+    "model": null,
+    "scope": "candidate citation, contribution records, artifact comparison and local checks"
+  },
+  "replay_inputs": {
+    "set.mm": {
+      "repo": "metamath/set.mm",
+      "commit": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20",
+      "blob": "542af2fc3b93e3d0b54be42cf1ee4a41a1fc7b85",
+      "sha256": "32a75a33dc781e89c03878a0965294b71a408a632d3dfc958e435f27deaa1767",
+      "proofs": 48618,
+      "axioms": 3090
+    },
+    "proof-scaffold": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "commit": "3a3f6ea3140a18e843bebc8a07a226de4e70fa49",
+      "files": {
+        "slice.py": "ebad84b3d41475b5631f9931a56bc9f566105b78cdea4a7dfdec9158411da9d7",
+        "session.py": "edb30986ced156b4ef7b4d1a58ccdcbdced7407f3f890b5286b84dc3e3726d2b",
+        "mmverify.py": "f9b88eb8198d31df48e93039ffdf4b3d8e01ce69c47f36e1096116fc96a8933a",
+        "axiom_audit.py": "c9954daa50dc9857902bf764db8da48195ba79f518b29d418e21ffabebd96047"
+      }
+    },
+    "host": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "commit": "c107bef31f371da78866008bbfc2db3f52bf8ce7",
+      "agent_team.py": "be563772aa400accc3dc851cf989c40bc09b8bb9ad53b4023941055c1affa27c"
+    },
+    "metamath-exe": {
+      "repo": "metamath/metamath-exe",
+      "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b"
+    },
+    "compression": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "commit": "e1a59c2d5e677a918efcdc25993114df4a018fbd"
+    }
+  },
+  "linked_provider": {
+    "repository": "https://github.com/epistemic-frontier/parallel-postulate",
+    "commit": "74a90551751b2e6643961a302740aee695c3cfcc",
+    "path": "proofs/compat.mm",
+    "label": "ppf1fd",
+    "payload_sha256": "8f1113d8f8e53cc4e2df42ea3021500f0e7a8d253ca6abb63aa00dfc20855e9e",
+    "predecessor": "set.mm f1fd",
+    "upstream_credit": "BTernaryTau"
+  }
+}

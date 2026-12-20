@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Cite this software version and commit. Cite the related paper separately when using its mathematics.
+  See AUTHORSHIP_AND_PROVENANCE.md and docs/AI_ATTRIBUTION.md for item-level credit.
+type: software
+title: Riemann mapping theorem in Metamath
+authors:
+- family-names: Yuan
+  given-names: Mingli
+  orcid: https://orcid.org/0000-0002-6202-5671
+repository-code: https://github.com/epistemic-frontier/riemann-mapping-theorem
+version: "0.1.0"
+commit: d821d4facb9ff8e0870c4a6e8a92d50cf58f16af
+references:
+- type: unpublished
+  authors:
+  - family-names: Yuan
+    given-names: Mingli
+    orcid: https://orcid.org/0000-0002-6202-5671
+  title: A holomorphic left inverse and the Riemann mapping theorem in Metamath
+  year: 2026
+  notes: Hexagon 2612.02036v1
+  url: https://hexagonmath.org/2612.02036v1
