@@ -12,49 +12,29 @@ ${
   rmblrahol $p |- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D ( y
     e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( ( R - ( C x. y ) ) / ( 1 - ( R x.
     ( C x. y ) ) ) ) ) ) ) $=
-    wph cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co cc
-      vy cc0 c1 cabs cmin ccom cbl cfv co cR cC vy cv cmul co cmin co c1 cR cC
-      vy cv cmul co cmul co cmin co cdiv co cmpt cdv co cdm cc0 c1 cabs cmin
-      ccom cbl cfv co ssid wph cc vy cc0 c1 cabs cmin ccom cbl cfv co cR cC vy
-      cv cmul co cmin co c1 cR cC vy cv cmul co cmul co cmin co cdiv co cmpt
-      cdv co cdm vy cc0 c1 cabs cmin ccom cbl cfv co cc0 cC c1 cmul co cmin co
-      c1 cR cC vy cv cmul co cmul co cmin co cmul co cc0 cR cC c1 cmul co cmul
-      co cmin co cR cC vy cv cmul co cmin co cmul co cmin co c1 cR cC vy cv
-      cmul co cmul co cmin co c2 cexp co cdiv co cmpt cdm cc0 c1 cabs cmin
-      ccom cbl cfv co wph cc vy cc0 c1 cabs cmin ccom cbl cfv co cR cC vy cv
-      cmul co cmin co c1 cR cC vy cv cmul co cmul co cmin co cdiv co cmpt cdv
-      co vy cc0 c1 cabs cmin ccom cbl cfv co cc0 cC c1 cmul co cmin co c1 cR
-      cC vy cv cmul co cmul co cmin co cmul co cc0 cR cC c1 cmul co cmul co
-      cmin co cR cC vy cv cmul co cmin co cmul co cmin co c1 cR cC vy cv cmul
-      co cmul co cmin co c2 cexp co cdiv co cmpt wph vy cC cR cc0 c1 cabs cmin
-      ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel
-      wph rmdkbop a1i rmblra.1 rmblra.4 wph vy cC cR rmblra.1 wph cc0 cR wph
-      0red rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5 rmblfnnz rmblqdv
-      dmeqd wph vy vy cc0 c1 cabs cmin ccom cbl cfv co cc0 cC c1 cmul co cmin
-      co c1 cR cC vy cv cmul co cmul co cmin co cmul co cc0 cR cC c1 cmul co
-      cmul co cmin co cR cC vy cv cmul co cmin co cmul co cmin co c1 cR cC vy
-      cv cmul co cmul co cmin co c2 cexp co cdiv co cmpt cc0 c1 cabs cmin ccom
-      cbl cfv co cc0 cC c1 cmul co cmin co c1 cR cC vy cv cmul co cmul co cmin
-      co cmul co cc0 cR cC c1 cmul co cmul co cmin co cR cC vy cv cmul co cmin
-      co cmul co cmin co c1 cR cC vy cv cmul co cmul co cmin co c2 cexp co
-      cdiv co cc vy cc0 c1 cabs cmin ccom cbl cfv co cc0 cC c1 cmul co cmin co
-      c1 cR cC vy cv cmul co cmul co cmin co cmul co cc0 cR cC c1 cmul co cmul
-      co cmin co cR cC vy cv cmul co cmin co cmul co cmin co c1 cR cC vy cv
-      cmul co cmul co cmin co c2 cexp co cdiv co cmpt eqid wph vy cC cR cc0 c1
-      cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn
-      cfv wcel wph rmdkbop a1i rmblra.1 rmblra.4 wph vy cC cR rmblra.1 wph cc0
-      cR wph 0red rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5 rmblfnnz
-      rmblqdcl dmmptd eqtrd sseqtrrid $.
+    wph vy cc0 c1 cabs cmin ccom cbl cfv co cR cC vy cv cmul co cmin co c1 cR
+      cC vy cv cmul co cmul co cmin cdiv cc0 cC c1 cmul co cmin co c1 cR cC vy
+      cv cmul co cmul co cmin co cmul co cc0 cR cC c1 cmul co cmul co cmin co
+      cR cC vy cv cmul co cmin co cmul co cmin co c1 cR cC vy cv cmul co cmul
+      co cmin co c2 cexp co cc wph vy cC cR cc0 c1 cabs cmin ccom cbl cfv co
+      wph rmts206 rmblra.1 rmblra.4 wph vy cC cR rmblra.1 wph cc0 cR wph 0red
+      rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5 rmblfnnz rmblqdv vy
+      cc0 c1 cabs cmin ccom cbl cfv co cc0 cC c1 cmul co cmin co c1 cR cC vy
+      cv cmul co cmul co cmin co cmul co cc0 cR cC c1 cmul co cmul co cmin co
+      cR cC vy cv cmul co cmin co cmul co cmin co c1 cR cC vy cv cmul co cmul
+      co cmin co c2 cexp co cdiv co cmpt eqid wph vy cC cR cc0 c1 cabs cmin
+      ccom cbl cfv co wph rmts206 rmblra.1 rmblra.4 wph vy cC cR rmblra.1 wph
+      cc0 cR wph 0red rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5
+      rmblfnnz rmblqdcl rmwt177 $.
   $( The rotated involution is a complex-valued function on the disk. $)
   rmblraf $p |- ( ph -> ( y e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( ( R - ( C
     x. y ) ) / ( 1 - ( R x. ( C x. y ) ) ) ) ) : ( 0 ( ball ` ( abs o. - ) ) 1
     ) --> CC ) $=
     wph vy cc0 c1 cabs cmin ccom cbl cfv co cR cC vy cv cmul co cmin co c1 cR
       cC vy cv cmul co cmul co cmin co cdiv co cc wph vy cC cR cc0 c1 cabs
-      cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv
-      wcel wph rmdkbop a1i rmblra.1 rmblra.4 wph vy cC cR rmblra.1 wph cc0 cR
-      wph 0red rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5 rmblfnnz
-      rmblqcl fmpttd $.
+      cmin ccom cbl cfv co wph rmts206 rmblra.1 rmblra.4 wph vy cC cR rmblra.1
+      wph cc0 cR wph 0red rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5
+      rmblfnnz rmblqcl fmpttd $.
   $d y Z $.
   rmblra.z $e |- ( ph -> Z e. ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
   $( Evaluation of the rotated involution at a disk point. $)
@@ -68,19 +48,18 @@ ${
       co cdiv co cmpt cc vy cc0 c1 cabs cmin ccom cbl cfv co cR cC vy cv cmul
       co cmin co c1 cR cC vy cv cmul co cmul co cmin co cdiv co cmpt eqid wph
       vy cv cZ wceq wa cR cC vy cv cmul co cmin co cR cC cZ cmul co cmin co c1
-      cR cC vy cv cmul co cmul co cmin co c1 cR cC cZ cmul co cmul co cmin co
-      cdiv wph vy cv cZ wceq wa cC vy cv cmul co cC cZ cmul co cR cmin wph vy
-      cv cZ wceq wa vy cv cZ cC cmul wph vy cv cZ wceq simpr oveq2d oveq2d wph
-      vy cv cZ wceq wa cR cC vy cv cmul co cmul co cR cC cZ cmul co cmul co c1
-      cmin wph vy cv cZ wceq wa cC vy cv cmul co cC cZ cmul co cR cmul wph vy
-      cv cZ wceq wa vy cv cZ cC cmul wph vy cv cZ wceq simpr oveq2d oveq2d
-      oveq2d oveq12d rmblra.z wph cC cR cZ rmblra.1 wph cc0 cR wph 0red
-      rmblra.1 rmblra.2 ltled rmblra.3 rmblra.4 rmblra.5 wph cZ cc0 c1 cabs
-      cmin ccom cbl cfv co wcel cZ cc wcel rmblra.z cZ cc0 c1 cabs cmin ccom
-      cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr cZ rmdkbel simplbi syl
-      wph cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cabs cfv c1 clt wbr
-      rmblra.z cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv
-      c1 clt wbr cZ rmdkbel simprbi syl rmblmcl fvmptd2 $.
+      cR cC vy cv cmul co cmul co cmin cR cC cZ cmul co cmul co cdiv wph vy cv
+      cZ wceq wa cC vy cv cmul co cC cZ cmul co cR cmin wph vy cv cZ wceq wa
+      vy cv cZ cC cmul wph vy cv cZ wceq simpr oveq2d oveq2d wph vy cv cZ wceq
+      wa cC vy cv cmul co cC cZ cmul co cR cmul wph vy cv cZ wceq wa vy cv cZ
+      cC cmul wph vy cv cZ wceq simpr oveq2d oveq2d rmut143 rmblra.z wph cC cR
+      cZ rmblra.1 wph cc0 cR wph 0red rmblra.1 rmblra.2 ltled rmblra.3
+      rmblra.4 rmblra.5 wph cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc
+      wcel rmblra.z cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ
+      cabs cfv c1 clt wbr cZ rmdkbel simplbi syl wph cZ cc0 c1 cabs cmin ccom
+      cbl cfv co wcel cZ cabs cfv c1 clt wbr rmblra.z cZ cc0 c1 cabs cmin ccom
+      cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr cZ rmdkbel simprbi syl
+      rmblmcl fvmptd2 $.
 $}
 
 ${
@@ -255,10 +234,9 @@ ${
       rmblradbase.2 fveq2d wph vy cC cR cc0 rmblrad.1 rmblrad.2 rmblrad.3
       rmblrad.4 rmblrad.5 cc0 cc0 c1 cabs cmin ccom cbl cfv co wcel wph rmdkb0
       a1i rmblrafv 3eqtrd wph cR cC cc0 cmul co cmin co cR cc0 cmin co c1 cR
-      cC cc0 cmul co cmul co cmin co c1 cR cc0 cmul co cmin co cdiv wph cC cc0
-      cmul co cc0 cR cmin wph cC rmblrad.4 mul01d oveq2d wph cR cC cc0 cmul co
-      cmul co cR cc0 cmul co c1 cmin wph cC cc0 cmul co cc0 cR cmul wph cC
-      rmblrad.4 mul01d oveq2d oveq2d oveq12d wph cR rmblrad.1 rmmb0 3eqtrd
+      cC cc0 cmul co cmul co cmin cR cc0 cmul co cdiv wph cC cc0 cmul co cc0
+      cR cmin wph cC rmblrad.4 mul01d oveq2d wph cC cc0 cmul co cc0 cR cmul
+      wph cC rmblrad.4 mul01d oveq2d rmut143 wph cR rmblrad.1 rmmb0 3eqtrd
       eqtr3d $.
 $}
 
@@ -350,8 +328,7 @@ $}
       crn wcel vx cv cF cfv cR cC cdiv co wne wph vx cv cA wcel wa cA vx cv cF
       wph cF cA wfn vx cv cA wcel wph cA cc0 c1 cabs cmin ccom cbl cfv co cF
       rmblrad.6 ffnd adantr wph vx cv cA wcel simpr fnfvelrnd wph vx cv cF cfv
-      cF crn wcel vx cv cF cfv cR cC cdiv co wne wi vx cv cA wcel wph cR cC
-      cdiv co cF crn wcel wn vx cv cF cfv cF crn wcel vx cv cF cfv cR cC cdiv
-      co wne wi rmblrad.miss cR cC cdiv co cF crn vx cv cF cfv nelelne syl
-      adantr mpd necomd eqnetrd rmmbmiss necomd nelrnmpt $.
+      cF crn wcel vx cv cF cfv cR cC cdiv co wne wi vx cv cA wcel cR cC cdiv
+      co cF crn wcel wn rmblrad.miss cR cC cdiv co cF crn vx cv cF cfv nelelne
+      rmctrl088 mpd necomd eqnetrd rmmbmiss necomd nelrnmpt $.
 $}

@@ -331,6 +331,21 @@ ${
       simplr vy vz vv vu vt cA vh vr vq vb vc vd vl rmexestshift sylib
       rmmbcond cA vk vm vn vi cv vs vr vq vb rmexwshift sylibr $.
 $}
+${
+  $d ch x $.
+  $d ph x $.
+  $d ps x $.
+  rmcut039.1 $e |- ( ( ( ( ph /\ ps ) /\ ch ) /\ th ) -> ta ) $.
+  $( Shared derivation using ex, ex, syl2anc, jca, simpll. $)
+  rmcut039 $p |- ( ph -> ( ( ps -> ch ) -> ( ps -> A. x ( th -> ta ) ) ) ) $=
+    wph wps wch wi wps wth wta wi vx wal wi wph wps wch wi wa wps wth wta wi
+      vx wal wph wps wch wi wa wps wa wph wps wa wch wth wta wi vx wal wph wps
+      wch wi wa wps wa wph wps wph wps wch wi wps simpll wph wps wch wi wa wps
+      simpr jca wph wps wch wi wa wps wa wps wch wph wps wch wi wa wps simpr
+      wph wps wch wi wps simplr mpd wph wps wa wch wa wth wta wi vx wph wps wa
+      wch wa wth wta rmcut039.1 ex alrimiv syl2anc ex ex $.
+$}
+
 
 ${
   $d i k n s m b c d r y z u v t $.
@@ -374,171 +389,14 @@ ${
       cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
       wral vu cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
       cabs cmin ccom cbl cfv co cA cmap co crab wral vt crp wral vc crp wrex
-      wa vd cA cpw wrex wi vb cA cpw wral wi cA cc0 c1 cabs cmin ccom cbl cfv
-      co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a cn cc0
-      vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab vi cv wf cn cn vk cv wf vn cv c1 caddc
-      co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn wral wa
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv vi cv vk cv ccom
-      cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw
-      wral wa vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc cA
-      cmap co crab wrex vk wex wi vi wal wi cA ccnfld ctopn cfv wcel cA cc0 c1
-      cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co
-      csconn wcel w3a ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn
-      cfv vd cv crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co
-      cabs cfv vt cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc
-      vv cv cdv co cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv
-      wral wi vv cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0
-      c1 cabs cmin ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0
-      wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
-      cA cmap co crab wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA
-      cpw wral wi wa cA cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA wcel
-      ccnfld ctopn cfv cA crest co csconn wcel w3a cn cc0 vr cv cfv cc0 wceq
-      cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA
-      cmap co crab vi cv wf cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv
-      vk cv cfv c1 caddc co cuz cfv wcel vn cn wral wa ccnfld ctopn cfv vb cv
-      crest co ccmp wcel vm cn vm cv vi cv vk cv ccom cfv vb cv cres cmpt vs
-      cv vb cv cres vb cv culm cfv wbr wi vb cA cpw wral wa vs cc0 vr cv cfv
-      cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc cA cmap co crab wrex vk wex
-      wi vi wal cA ccnfld ctopn cfv wcel cA cc0 c1 cabs cmin ccom cbl cfv co
-      wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a ccnfld
-      ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd cv crest co ccmp
-      wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv vt cv clt wbr vy
-      vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv co cfv cmin co
-      cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv cc0 vr cv cfv
-      cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv
-      co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm
-      wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wral vt crp
-      wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral wi wa cA cc0 c1
-      cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co
-      csconn wcel w3a wa cA ccnfld ctopn cfv wcel cA cc0 c1 cabs cmin ccom cbl
-      cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a wa
-      ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd cv crest
-      co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv vt cv clt
-      wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv co cfv
-      cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv cc0 vr
-      cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom
-      cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr cv
-      cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral cn cc0
-      vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab vi cv wf cn cn vk cv wf vn cv c1 caddc
-      co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn wral wa
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv vi cv vk cv ccom
-      cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw
-      wral wa vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc cA
-      cmap co crab wrex vk wex wi vi wal cA ccnfld ctopn cfv wcel cA cc0 c1
-      cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co
-      csconn wcel w3a ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn
-      cfv vd cv crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co
-      cabs cfv vt cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc
-      vv cv cdv co cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv
-      wral wi vv cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0
-      c1 cabs cmin ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0
-      wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
-      cA cmap co crab wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA
-      cpw wral wi wa cA cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA wcel
-      ccnfld ctopn cfv cA crest co csconn wcel w3a wa cA ccnfld ctopn cfv wcel
-      cA cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA
-      crest co csconn wcel w3a cA ccnfld ctopn cfv wcel cA cc0 c1 cabs cmin
-      ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel
-      w3a ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd cv
-      crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv vt
-      cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv co
-      cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv cc0
-      vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr
+      wa vd cA cpw wrex wi vb cA cpw wral cn cc0 vr cv cfv cc0 wceq cA cc vr
       cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral wi cA
-      cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA
-      crest co csconn wcel w3a simpll cA ccnfld ctopn cfv wcel cA cc0 c1 cabs
-      cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn
-      wcel w3a ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd
-      cv crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv
-      vt cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv
-      co cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv
-      cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr
-      cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral wi wa
-      cA cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA
-      crest co csconn wcel w3a simpr jca cA ccnfld ctopn cfv wcel cA cc0 c1
-      cabs cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co
-      csconn wcel w3a ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn
-      cfv vd cv crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co
-      cabs cfv vt cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc
-      vv cv cdv co cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv
-      wral wi vv cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0
-      c1 cabs cmin ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0
-      wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
-      cA cmap co crab wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA
-      cpw wral wi wa cA cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA wcel
-      ccnfld ctopn cfv cA crest co csconn wcel w3a wa cA cc0 c1 cabs cmin ccom
-      cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a
-      ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd cv crest
-      co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv vt cv clt
-      wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv co cfv
-      cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv cc0 vr
-      cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom
-      cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr cv
-      cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral cA
-      ccnfld ctopn cfv wcel cA cc0 c1 cabs cmin ccom cbl cfv co wss cc0 cA
-      wcel ccnfld ctopn cfv cA crest co csconn wcel w3a ccnfld ctopn cfv vb cv
-      crest co ccmp wcel ccnfld ctopn cfv vd cv crest co ccmp wcel vy cv vu cv
-      cfv vy cv vv cv cfv cmin co cabs cfv vt cv clt wbr vy vd cv wral vz cv
-      cc vu cv cdv co cfv vz cv cc vv cv cdv co cfv cmin co cabs cfv vc cv vt
-      cv cmul co clt wbr vz vb cv wral wi vv cc0 vr cv cfv cc0 wceq cA cc vr
-      cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wral vu cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab wral vt crp wral vc crp wrex
-      wa vd cA cpw wrex wi vb cA cpw wral wi wa cA cc0 c1 cabs cmin ccom cbl
-      cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a
-      simpr cA ccnfld ctopn cfv wcel cA cc0 c1 cabs cmin ccom cbl cfv co wss
-      cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a ccnfld ctopn
-      cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd cv crest co ccmp wcel
-      vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv vt cv clt wbr vy vd cv
-      wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv co cfv cmin co cabs
-      cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv cc0 vr cv cfv cc0
-      wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co
-      cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm
-      wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab wral vt crp
-      wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral wi cA cc0 c1 cabs
-      cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn
-      wcel w3a simplr mpd cA ccnfld ctopn cfv wcel cA cc0 c1 cabs cmin ccom
-      cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn wcel w3a
-      wa ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv vd cv
-      crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs cfv vt
-      cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv cdv co
-      cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi vv cc0
-      vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA cc vr
-      cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab
-      wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral wa cn
-      cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin
-      ccom cbl cfv co cA cmap co crab vi cv wf cn cn vk cv wf vn cv c1 caddc
-      co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn wral wa
-      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv vi cv vk cv ccom
-      cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA cpw
-      wral wa vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc cA
-      cmap co crab wrex vk wex wi vi cA ccnfld ctopn cfv wcel cA cc0 c1 cabs
-      cmin ccom cbl cfv co wss cc0 cA wcel ccnfld ctopn cfv cA crest co csconn
-      wcel w3a wa ccnfld ctopn cfv vb cv crest co ccmp wcel ccnfld ctopn cfv
-      vd cv crest co ccmp wcel vy cv vu cv cfv vy cv vv cv cfv cmin co cabs
-      cfv vt cv clt wbr vy vd cv wral vz cv cc vu cv cdv co cfv vz cv cc vv cv
-      cdv co cfv cmin co cabs cfv vc cv vt cv cmul co clt wbr vz vb cv wral wi
-      vv cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs
-      cmin ccom cbl cfv co cA cmap co crab wral vu cc0 vr cv cfv cc0 wceq cA
-      cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap
-      co crab wral vt crp wral vc crp wrex wa vd cA cpw wrex wi vb cA cpw wral
-      wa cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1
-      cabs cmin ccom cbl cfv co cA cmap co crab vi cv wf cn cn vk cv wf vn cv
-      c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn
-      wral wa ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv vi cv vk
-      cv ccom cfv vb cv cres cmpt vs cv vb cv cres vb cv culm cfv wbr wi vb cA
-      cpw wral wa vs cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr
-      cc cA cmap co crab wrex vk wex vy vz vv vu vt cA vi vk vm vn vs vr vb vc
-      vd rmexestseq ex alrimiv syl2anc ex ex $.
+      vi cv wf cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv c1
+      caddc co cuz cfv wcel vn cn wral wa ccnfld ctopn cfv vb cv crest co ccmp
+      wcel vm cn vm cv vi cv vk cv ccom cfv vb cv cres cmpt vs cv vb cv cres
+      vb cv culm cfv wbr wi vb cA cpw wral wa vs cc0 vr cv cfv cc0 wceq cA cc
+      vr cv cdv co cdm wss wa vr cc cA cmap co crab wrex vk wex vi vy vz vv vu
+      vt cA vi vk vm vn vs vr vb vc vd rmexestseq rmcut039 $.
 $}
 
 ${

@@ -7,15 +7,13 @@ ${
   rmanwfrac $p |- ( ph -> ( ( ( A / X ) - B ) / X ) = ( ( A / ( X ^ 2 ) ) - (
     B x. ( 1 / X ) ) ) ) $=
     wph cA cX cdiv co cB cmin co cX cdiv co cA cX cdiv co cX cdiv co cB cX
-      cdiv co cmin co cA cX c2 cexp co cdiv co cB c1 cX cdiv co cmul co cmin
-      co wph cA cX cdiv co cB cX wph cA cX rmanwfrac.1 rmanwfrac.3 rmanwfrac.4
-      divcld rmanwfrac.2 rmanwfrac.3 rmanwfrac.4 divsubdird wph cA cX cdiv co
-      cX cdiv co cA cX c2 cexp co cdiv co cB cX cdiv co cB c1 cX cdiv co cmul
-      co cmin wph cA cX cdiv co cX cdiv co cA cX cX cmul co cdiv co cA cX c2
-      cexp co cdiv co wph cA cX cX rmanwfrac.1 rmanwfrac.3 rmanwfrac.3
-      rmanwfrac.4 rmanwfrac.4 divdiv1d wph cX c2 cexp co cX cX cmul co cA cdiv
-      wph cX rmanwfrac.3 sqvald oveq2d eqtr4d wph cB cX rmanwfrac.2
-      rmanwfrac.3 rmanwfrac.4 divrecd oveq12d eqtrd $.
+      cdiv co cmin cA cX c2 cexp co cdiv co cB c1 cX cdiv co cmul co wph cA cX
+      cdiv co cB cX wph cA cX rmanwfrac.1 rmanwfrac.3 rmanwfrac.4 divcld
+      rmanwfrac.2 rmanwfrac.3 rmanwfrac.4 divsubdird wph cA cX cdiv co cX cdiv
+      co cA cX cX cmul co cdiv co cA cX c2 cexp co cdiv co wph cA cX cX
+      rmanwfrac.1 rmanwfrac.3 rmanwfrac.3 rmanwfrac.4 rmanwfrac.4 divdiv1d wph
+      cX c2 cexp co cX cX cmul co cA cdiv wph cX rmanwfrac.3 sqvald oveq2d
+      eqtr4d wph cB cX rmanwfrac.2 rmanwfrac.3 rmanwfrac.4 divrecd rmts267 $.
   rmanwfr.1 $e |- ( ph -> T e. RR+ ) $.
   rmanwfr.2 $e |- ( ph -> ( abs ` ( ( A / X ) - B ) ) < T ) $.
   $( Divide the bound for the secant error by the positive modulus of the
@@ -70,51 +68,42 @@ ${
     ( ( ( CC _D F ) ` 0 ) x. ( 1 / X ) ) ) ) <_ ( T / ( abs ` X ) ) ) $=
     wph cX cF cfv cc0 cF cfv cmin co cc0 cc cF cdv co cfv cT cX wph cX cF cfv
       cc0 cF cfv wph cc0 c1 cabs cmin ccom cbl cfv co cc cX cF rmanwraw.1 wph
-      cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne wph cX cc0 c1 cabs
-      cmin ccom cbl cfv co cc0 csn cdif wcel cX cc0 c1 cabs cmin ccom cbl cfv
-      co wcel cX cc0 wne wa rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv co cc0
-      eldifsn sylib simpld ffvelcdmd wph cc0 c1 cabs cmin ccom cbl cfv co cc
+      cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne cX cc0 c1 cabs cmin
+      ccom cbl cfv co cc0 csn cdif rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv
+      co cc0 eldifsn rmwt063 ffvelcdmd wph cc0 c1 cabs cmin ccom cbl cfv co cc
       cc0 cF rmanwraw.1 cc0 cc0 c1 cabs cmin ccom cbl cfv co wcel wph rmdkb0
-      a1i ffvelcdmd subcld wph cc0 c1 cabs cmin ccom cbl cfv co cc0 cF cc0 c1
-      cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph rmdkbop a1i
-      rmanwraw.1 rmanwraw.2 cc0 cc0 c1 cabs cmin ccom cbl cfv co wcel wph
-      rmdkb0 a1i rmangdc wph cc0 c1 cabs cmin ccom cbl cfv co cc cX cc0 c1
+      a1i ffvelcdmd subcld wph cc0 c1 cabs cmin ccom cbl cfv co cc0 cF wph
+      rmts206 rmanwraw.1 rmanwraw.2 cc0 cc0 c1 cabs cmin ccom cbl cfv co wcel
+      wph rmdkb0 a1i rmangdc wph cc0 c1 cabs cmin ccom cbl cfv co cc cX cc0 c1
       cabs cmin ccom cbl cfv co cc wss wph rmdkbss a1i wph cX cc0 c1 cabs cmin
-      ccom cbl cfv co wcel cX cc0 wne wph cX cc0 c1 cabs cmin ccom cbl cfv co
-      cc0 csn cdif wcel cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne wa
-      rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv co cc0 eldifsn sylib simpld
-      sseldd wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne wph cX
-      cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif wcel cX cc0 c1 cabs cmin
-      ccom cbl cfv co wcel cX cc0 wne wa rmanwraw.5 cX cc0 c1 cabs cmin ccom
-      cbl cfv co cc0 eldifsn sylib simprd rmanwraw.3 wph cX cF cfv cc0 cF cfv
-      cmin co cX cc0 cmin co cdiv co cc0 cc cF cdv co cfv cmin co cabs cfv cX
-      cF cfv cc0 cF cfv cmin co cX cdiv co cc0 cc cF cdv co cfv cmin co cabs
-      cfv cT clt wph cX cF cfv cc0 cF cfv cmin co cX cc0 cmin co cdiv co cc0
-      cc cF cdv co cfv cmin co cX cF cfv cc0 cF cfv cmin co cX cdiv co cc0 cc
-      cF cdv co cfv cmin co cabs wph cX cF cfv cc0 cF cfv cmin co cX cc0 cmin
-      co cdiv co cX cF cfv cc0 cF cfv cmin co cX cdiv co cc0 cc cF cdv co cfv
-      cmin wph cX cc0 cmin co cX cX cF cfv cc0 cF cfv cmin co cdiv wph cX wph
-      cc0 c1 cabs cmin ccom cbl cfv co cc cX cc0 c1 cabs cmin ccom cbl cfv co
-      cc wss wph rmdkbss a1i wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX
-      cc0 wne wph cX cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif wcel cX cc0
-      c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne wa rmanwraw.5 cX cc0 c1
-      cabs cmin ccom cbl cfv co cc0 eldifsn sylib simpld sseldd subid1d oveq2d
-      oveq1d fveq2d wph vw vu cc0 c1 cabs cmin ccom cbl cfv co cD cc0 cT cF cX
-      cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph rmdkbop a1i
-      rmanwraw.1 rmanwraw.2 cc0 cc0 c1 cabs cmin ccom cbl cfv co wcel wph
-      rmdkb0 a1i rmanwraw.3 rmanwraw.4 wph cX cc0 c1 cabs cmin ccom cbl cfv co
-      wcel cX cc0 wne wph cX cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif
-      wcel cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne wa rmanwraw.5
-      cX cc0 c1 cabs cmin ccom cbl cfv co cc0 eldifsn sylib simpld wph cX cc0
-      c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne wph cX cc0 c1 cabs cmin
-      ccom cbl cfv co cc0 csn cdif wcel cX cc0 c1 cabs cmin ccom cbl cfv co
-      wcel cX cc0 wne wa rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv co cc0
-      eldifsn sylib simprd wph cX cc0 cmin co cabs cfv cX cabs cfv cD clt wph
-      cX cc0 cmin co cX cabs wph cX wph cc0 c1 cabs cmin ccom cbl cfv co cc cX
-      cc0 c1 cabs cmin ccom cbl cfv co cc wss wph rmdkbss a1i wph cX cc0 c1
-      cabs cmin ccom cbl cfv co wcel cX cc0 wne wph cX cc0 c1 cabs cmin ccom
-      cbl cfv co cc0 csn cdif wcel cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX
-      cc0 wne wa rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv co cc0 eldifsn
-      sylib simpld sseldd subid1d fveq2d rmanwraw.6 eqbrtrd rmangerr eqbrtrrd
-      rmanwfr $.
+      ccom cbl cfv co wcel cX cc0 wne cX cc0 c1 cabs cmin ccom cbl cfv co cc0
+      csn cdif rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv co cc0 eldifsn
+      rmwt063 sseldd wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne
+      cX cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif wcel rmanwraw.5 cX cc0
+      c1 cabs cmin ccom cbl cfv co cc0 eldifsn rmfsx066 rmanwraw.3 wph cX cF
+      cfv cc0 cF cfv cmin co cX cc0 cmin co cdiv co cc0 cc cF cdv co cfv cmin
+      co cabs cfv cX cF cfv cc0 cF cfv cmin co cX cdiv co cc0 cc cF cdv co cfv
+      cmin co cabs cfv cT clt wph cX cF cfv cc0 cF cfv cmin co cX cc0 cmin co
+      cdiv co cc0 cc cF cdv co cfv cmin co cX cF cfv cc0 cF cfv cmin co cX
+      cdiv co cc0 cc cF cdv co cfv cmin co cabs wph cX cF cfv cc0 cF cfv cmin
+      co cX cc0 cmin co cdiv co cX cF cfv cc0 cF cfv cmin co cX cdiv co cc0 cc
+      cF cdv co cfv cmin wph cX cc0 cmin co cX cX cF cfv cc0 cF cfv cmin co
+      cdiv wph cX wph cc0 c1 cabs cmin ccom cbl cfv co cc cX cc0 c1 cabs cmin
+      ccom cbl cfv co cc wss wph rmdkbss a1i wph cX cc0 c1 cabs cmin ccom cbl
+      cfv co wcel cX cc0 wne cX cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif
+      rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv co cc0 eldifsn rmwt063
+      sseldd subid1d oveq2d oveq1d fveq2d wph vw vu cc0 c1 cabs cmin ccom cbl
+      cfv co cD cc0 cT cF cX wph rmts206 rmanwraw.1 rmanwraw.2 cc0 cc0 c1 cabs
+      cmin ccom cbl cfv co wcel wph rmdkb0 a1i rmanwraw.3 rmanwraw.4 wph cX
+      cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0 wne cX cc0 c1 cabs cmin
+      ccom cbl cfv co cc0 csn cdif rmanwraw.5 cX cc0 c1 cabs cmin ccom cbl cfv
+      co cc0 eldifsn rmwt063 wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX
+      cc0 wne cX cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif wcel rmanwraw.5
+      cX cc0 c1 cabs cmin ccom cbl cfv co cc0 eldifsn rmfsx066 wph cX cc0 cmin
+      co cabs cfv cX cabs cfv cD clt wph cX cc0 cmin co cX cabs wph cX wph cc0
+      c1 cabs cmin ccom cbl cfv co cc cX cc0 c1 cabs cmin ccom cbl cfv co cc
+      wss wph rmdkbss a1i wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc0
+      wne cX cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif rmanwraw.5 cX cc0
+      c1 cabs cmin ccom cbl cfv co cc0 eldifsn rmwt063 sseldd subid1d fveq2d
+      rmanwraw.6 eqbrtrd rmangerr eqbrtrrd rmanwfr $.
 $}

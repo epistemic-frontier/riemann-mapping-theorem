@@ -234,22 +234,18 @@ ${
       cc0 c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd vl rmchosub.def wph
       cA ccnfld ctopn cfv wcel vn cv cn wcel rmchosub.oa adantr cc0 c1 cabs
       cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv cn wcel wa rmdkbop
-      a1i wph vn cv cn wcel wa cn cC vn cv cF wph cn cC cF wf vn cv cn wcel
-      rmchosub.f adantr wph vn cv cn wcel simpr ffvelcdmd rmcandf elmapdd wph
-      vn cv cn wcel wa cc0 vn cv cF cfv cfv cc0 wceq cA cc vn cv cF cfv cdv co
-      cdm wss wph vn cv cn wcel wa cA cc0 c1 cabs cmin ccom cbl cfv co cC vn
-      cv cF cfv vd vl rmchosub.def wph cA ccnfld ctopn cfv wcel vn cv cn wcel
-      rmchosub.oa adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv
-      wcel wph vn cv cn wcel wa rmdkbop a1i wph vn cv cn wcel wa cn cC vn cv
-      cF wph cn cC cF wf vn cv cn wcel rmchosub.f adantr wph vn cv cn wcel
-      simpr ffvelcdmd rmcand0 wph vn cv cn wcel wa cA cc0 c1 cabs cmin ccom
-      cbl cfv co cC vn cv cF cfv vd vl rmchosub.def wph cA ccnfld ctopn cfv
-      wcel vn cv cn wcel rmchosub.oa adantr cc0 c1 cabs cmin ccom cbl cfv co
-      ccnfld ctopn cfv wcel wph vn cv cn wcel wa rmdkbop a1i wph vn cv cn wcel
-      wa cn cC vn cv cF wph cn cC cF wf vn cv cn wcel rmchosub.f adantr wph vn
-      cv cn wcel simpr ffvelcdmd rmcandhol jca elrabd ralrimiva vn cn cc0 vr
-      cv cfv cc0 wceq cA cc vr cv cdv co cdm wss wa vr cc0 c1 cabs cmin ccom
-      cbl cfv co cA cmap co crab cF ffnfv sylanbrc $.
+      a1i wph vn cn cC cF rmchosub.f rmts034 rmcandf elmapdd wph vn cv cn wcel
+      wa cc0 vn cv cF cfv cfv cc0 wceq cA cc vn cv cF cfv cdv co cdm wss wph
+      vn cv cn wcel wa cA cc0 c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd
+      vl rmchosub.def wph cA ccnfld ctopn cfv wcel vn cv cn wcel rmchosub.oa
+      adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv
+      cn wcel wa rmdkbop a1i wph vn cn cC cF rmchosub.f rmts034 rmcand0 wph vn
+      cv cn wcel wa cA cc0 c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd vl
+      rmchosub.def wph cA ccnfld ctopn cfv wcel vn cv cn wcel rmchosub.oa
+      adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv
+      cn wcel wa rmdkbop a1i wph vn cn cC cF rmchosub.f rmts034 rmcandhol jca
+      elrabd ralrimiva vn cn cc0 vr cv cfv cc0 wceq cA cc vr cv cdv co cdm wss
+      wa vr cc0 c1 cabs cmin ccom cbl cfv co cA cmap co crab cF ffnfv sylanbrc $.
 $}
 
 ${
@@ -293,18 +289,14 @@ ${
       wcel wa cA cc0 c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd vl
       rmchoose.def wph cA ccnfld ctopn cfv wcel vn cv cn wcel rmchoose.oa
       adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv
-      cn wcel wa rmdkbop a1i wph vn cv cn wcel wa cn cC vn cv cF wph cn cC cF
-      wf vn cv cn wcel rmchoose.f adantr wph vn cv cn wcel simpr ffvelcdmd
-      rmcandf wph cc0 cA wcel vn cv cn wcel rmchoose.a adantr wph vn cv cn
-      wcel wa cA cc0 c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd vl
-      rmchoose.def wph cA ccnfld ctopn cfv wcel vn cv cn wcel rmchoose.oa
-      adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv
-      cn wcel wa rmdkbop a1i wph vn cv cn wcel wa cn cC vn cv cF wph cn cC cF
-      wf vn cv cn wcel rmchoose.f adantr wph vn cv cn wcel simpr ffvelcdmd
-      rmcand0 wph vn cv cn wcel wa cA cc0 c1 cabs cmin ccom cbl cfv co cC vn
-      cv cF cfv vd vl rmchoose.def wph cA ccnfld ctopn cfv wcel vn cv cn wcel
-      rmchoose.oa adantr cc0 c1 cabs cmin ccom cbl cfv co ccnfld ctopn cfv
-      wcel wph vn cv cn wcel wa rmdkbop a1i wph vn cv cn wcel wa cn cC vn cv
-      cF wph cn cC cF wf vn cv cn wcel rmchoose.f adantr wph vn cv cn wcel
-      simpr ffvelcdmd rmcandleft rmexleftn ac6mapd $.
+      cn wcel wa rmdkbop a1i wph vn cn cC cF rmchoose.f rmts034 rmcandf wph
+      cc0 cA wcel vn cv cn wcel rmchoose.a adantr wph vn cv cn wcel wa cA cc0
+      c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd vl rmchoose.def wph cA
+      ccnfld ctopn cfv wcel vn cv cn wcel rmchoose.oa adantr cc0 c1 cabs cmin
+      ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv cn wcel wa rmdkbop a1i
+      wph vn cn cC cF rmchoose.f rmts034 rmcand0 wph vn cv cn wcel wa cA cc0
+      c1 cabs cmin ccom cbl cfv co cC vn cv cF cfv vd vl rmchoose.def wph cA
+      ccnfld ctopn cfv wcel vn cv cn wcel rmchoose.oa adantr cc0 c1 cabs cmin
+      ccom cbl cfv co ccnfld ctopn cfv wcel wph vn cv cn wcel wa rmdkbop a1i
+      wph vn cn cC cF rmchoose.f rmts034 rmcandleft rmexleftn ac6mapd $.
 $}

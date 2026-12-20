@@ -29,21 +29,15 @@ ${
       cv cabs cfv c1 cle wbr wa vx cv cc0 vj cv cabs cmin ccom co c1 cle wbr
       vj cc crab wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc
       wcel vx cv cabs cfv c1 cle wbr vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc
-      wcel vx cv cabs cfv c1 clt wbr wa vx cv cc0 c1 cabs cmin ccom cbl cfv co
-      wcel id vx cv rmdkbel sylib simpld vx cv cc0 c1 cabs cmin ccom cbl cfv
-      co wcel vx cv cabs cfv c1 vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx
-      cv vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs
-      cfv c1 clt wbr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr
-      wa vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel id vx cv rmdkbel sylib
-      simpld abscld c1 cr wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel 1re
-      a1i vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs
-      cfv c1 clt wbr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr
-      wa vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel id vx cv rmdkbel sylib
-      simprd ltled jca vj vx cv rmdiagcel sylibr ssriv $.
+      wcel vx cv vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel id rmws319 vx cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cabs cfv c1 vx cv cc0 c1
+      cabs cmin ccom cbl cfv co wcel vx cv vx cv cc0 c1 cabs cmin ccom cbl cfv
+      co wcel vx cv vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel id rmws319
+      abscld c1 cr wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel 1re a1i vx
+      cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1
+      clt wbr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel id vx cv rmdkbel rmfsx066 ltled jca vj vx cv
+      rmdiagcel sylibr ssriv $.
   $( The closed unit disk is compact by the complex Heine-Borel theorem. $)
   rmdiagcmp $p |- ( ( TopOpen ` CCfld ) |`t { j e. CC | ( 0 ( abs o. - ) j )
     <_ 1 } ) e. Comp $=
@@ -65,24 +59,22 @@ ${
       wbr vj cc crab vx cv cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc crab
       wcel vx cv cc wcel vx cv cabs cfv c1 cle wbr vx cv cc0 vj cv cabs cmin
       ccom co c1 cle wbr vj cc crab wcel vx cv cc0 vj cv cabs cmin ccom co c1
-      cle wbr vj cc crab wcel vx cv cc wcel vx cv cabs cfv c1 cle wbr wa vx cv
-      cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc crab wcel id vj vx cv
-      rmdiagcel sylib simprd rgen vx cv cabs cfv vr cv cle wbr vx cc0 vj cv
-      cabs cmin ccom co c1 cle wbr vj cc crab wral vx cv cabs cfv c1 cle wbr
-      vx cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc crab wral vr c1 cr vr cv
-      c1 wceq vx cv cabs cfv vr cv cle wbr vx cv cabs cfv c1 cle wbr vx cc0 vj
-      cv cabs cmin ccom co c1 cle wbr vj cc crab vr cv c1 wceq vr cv c1 vx cv
-      cabs cfv cle vr cv c1 wceq id breq2d ralbidv rspcev mp2an pm3.2i cc0 vj
-      cv cabs cmin ccom co c1 cle wbr vj cc crab cc wss ccnfld ctopn cfv cc0
-      vj cv cabs cmin ccom co c1 cle wbr vj cc crab crest co ccmp wcel cc0 vj
-      cv cabs cmin ccom co c1 cle wbr vj cc crab ccnfld ctopn cfv ccld cfv
-      wcel vx cv cabs cfv vr cv cle wbr vx cc0 vj cv cabs cmin ccom co c1 cle
-      wbr vj cc crab wral vr cr wrex wa wb cc0 vj cv cabs cmin ccom co c1 cle
-      wbr vj cc ssrab2 vx ccnfld ctopn cfv cc0 vj cv cabs cmin ccom co c1 cle
-      wbr vj cc crab crest co ccnfld ctopn cfv cc0 vj cv cabs cmin ccom co c1
-      cle wbr vj cc crab vr ccnfld ctopn cfv eqid ccnfld ctopn cfv cc0 vj cv
-      cabs cmin ccom co c1 cle wbr vj cc crab crest co eqid cnheibor ax-mp
-      mpbir $.
+      cle wbr vj cc crab wcel id vj vx cv rmdiagcel rmfsx066 rgen vx cv cabs
+      cfv vr cv cle wbr vx cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc crab
+      wral vx cv cabs cfv c1 cle wbr vx cc0 vj cv cabs cmin ccom co c1 cle wbr
+      vj cc crab wral vr c1 cr vr cv c1 wceq vx cv cabs cfv vr cv cle wbr vx
+      cv cabs cfv c1 cle wbr vx cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc
+      crab vr cv c1 wceq vr cv c1 vx cv cabs cfv cle vr cv c1 wceq id breq2d
+      ralbidv rspcev mp2an pm3.2i cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc
+      crab cc wss ccnfld ctopn cfv cc0 vj cv cabs cmin ccom co c1 cle wbr vj
+      cc crab crest co ccmp wcel cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc
+      crab ccnfld ctopn cfv ccld cfv wcel vx cv cabs cfv vr cv cle wbr vx cc0
+      vj cv cabs cmin ccom co c1 cle wbr vj cc crab wral vr cr wrex wa wb cc0
+      vj cv cabs cmin ccom co c1 cle wbr vj cc ssrab2 vx ccnfld ctopn cfv cc0
+      vj cv cabs cmin ccom co c1 cle wbr vj cc crab crest co ccnfld ctopn cfv
+      cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc crab vr ccnfld ctopn cfv
+      eqid ccnfld ctopn cfv cc0 vj cv cabs cmin ccom co c1 cle wbr vj cc crab
+      crest co eqid cnheibor ax-mp mpbir $.
 $}
 
 ${

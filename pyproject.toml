@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riemann-mapping-theorem"
+version = "0.1.0"
+description = "The Riemann mapping theorem over set.mm"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["proof-scaffold==0.1.0", "parallel-postulate==0.1.0"]
+
+[project.urls]
+Repository = "https://github.com/epistemic-frontier/riemann-mapping-theorem"
+
+[tool.skfd]
+entry = "package.mm"
+build-dependencies = ["setmm", "parallel-postulate"]
+
+[tool.skfd.dependency-sha256]
+setmm = "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153"
+parallel-postulate = "8f1113d8f8e53cc4e2df42ea3021500f0e7a8d253ca6abb63aa00dfc20855e9e"
+
+[tool.setuptools]
+packages = ["riemann_mapping_theorem"]
+package-dir = { "riemann_mapping_theorem" = "." }
+include-package-data = false
+
+[tool.setuptools.package-data]
+riemann_mapping_theorem = ["pyproject.toml", "package.mm", "proofs/*.mm", "linked/*.mm"]
+
+[tool.setuptools.exclude-package-data]
+riemann_mapping_theorem = ["proofs/normalize.mm", "proofs/rmmbembed.mm", "proofs/extremal.mm"]

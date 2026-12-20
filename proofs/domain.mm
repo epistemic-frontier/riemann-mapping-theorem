@@ -13,17 +13,14 @@ ${
       ctopn cfv cnt cfv cfv wph cA cc cF cdv co cdm cA ccnfld ctopn cfv cnt
       cfv cfv rmanop.d wph cA cc cF ccnfld ctopn cfv ccnfld ctopn cfv cc cc
       wss wph cc ssid a1i wph cA cB cF rmanop.f rmanop.d rmanf wph cA cF
-      rmanop.d rmanss ccnfld ctopn cfv cc crest co ccnfld ctopn cfv ccnfld
-      ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq
-      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eqcomi ccnfld ctopn cfv eqid dvbssntr sstrd wph
-      ccnfld ctopn cfv ctop wcel cA cc wss cA ccnfld ctopn cfv cnt cfv cfv cA
-      wss ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop wph cA cF rmanop.d
-      rmanss cA ccnfld ctopn cfv cc unicntop ntrss2 sylancr eqssd wph ccnfld
-      ctopn cfv ctop wcel cA cc wss cA ccnfld ctopn cfv cnt cfv cfv ccnfld
-      ctopn cfv wcel ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop wph cA cF
-      rmanop.d rmanss cA ccnfld ctopn cfv cc unicntop ntropn sylancr eqeltrd
-      $.
+      rmanop.d rmanss ccnfld ctopn cfv cc crest co ccnfld ctopn cfv rmfsx033
+      eqcomi ccnfld ctopn cfv eqid dvbssntr sstrd wph ccnfld ctopn cfv ctop
+      wcel cA cc wss cA ccnfld ctopn cfv cnt cfv cfv cA wss ccnfld ctopn cfv
+      ccnfld ctopn cfv eqid cnfldtop wph cA cF rmanop.d rmanss cA ccnfld ctopn
+      cfv cc unicntop ntrss2 sylancr eqssd wph ccnfld ctopn cfv ctop wcel cA
+      cc wss cA ccnfld ctopn cfv cnt cfv cfv ccnfld ctopn cfv wcel ccnfld
+      ctopn cfv ccnfld ctopn cfv eqid cnfldtop wph cA cF rmanop.d rmanss cA
+      ccnfld ctopn cfv cc unicntop ntropn sylancr eqeltrd $.
   $( A holomorphic function is continuous into the complex plane. $)
   rmancn $p |- ( ph -> F e. ( A -cn-> CC ) ) $=
     wph cc cc wss cA cc cF wf cA cc wss w3a cc cF cdv co cdm cA wceq cF cA cc

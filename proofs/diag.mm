@@ -13,12 +13,10 @@ ${
       cfv cfv cB cn cB cA cmap co cF wf cX cA wcel wa vn cv cn wcel wa cA cB
       cX vn cv cF cfv cn cB cA cmap co cF wf cX cA wcel wa vn cv cn wcel wa vn
       cv cF cfv cB cA cmap co wcel cA cB vn cv cF cfv wf cn cB cA cmap co cF
-      wf cX cA wcel wa vn cv cn wcel wa cn cB cA cmap co vn cv cF cn cB cA
-      cmap co cF wf cX cA wcel wa cn cB cA cmap co cF wf vn cv cn wcel cn cB
-      cA cmap co cF wf cX cA wcel simpl adantr cn cB cA cmap co cF wf cX cA
-      wcel wa vn cv cn wcel simpr ffvelcdmd vn cv cF cfv cB cA elmapi syl cn
-      cB cA cmap co cF wf cX cA wcel wa cX cA wcel vn cv cn wcel cn cB cA cmap
-      co cF wf cX cA wcel simpr adantr ffvelcdmd fmpttd syl $.
+      wf cX cA wcel wa vn cn cB cA cmap co cF cn cB cA cmap co cF wf cX cA
+      wcel simpl rmts034 vn cv cF cfv cB cA elmapi syl cn cB cA cmap co cF wf
+      cX cA wcel wa cX cA wcel vn cv cn wcel cn cB cA cmap co cF wf cX cA wcel
+      simpr adantr ffvelcdmd fmpttd syl $.
 $}
 
 ${
@@ -54,24 +52,22 @@ ${
       cF cfv cfv cmpt cK wph cn cn cK wf vi cv cn wcel rmdiagcompose.3 adantr
       wph vi cv cn wcel simpr fvco3d wph vi cv cn wcel wa vi cv cK cfv cn wcel
       vi cv cK cfv vn cn cX vn cv cF cfv cfv cmpt cfv cX vi cv cK cfv cF cfv
-      cfv wceq wph vi cv cn wcel wa cn cn vi cv cK wph cn cn cK wf vi cv cn
-      wcel rmdiagcompose.3 adantr wph vi cv cn wcel simpr ffvelcdmd vn vi cv
-      cK cfv cX vn cv cF cfv cfv cX vi cv cK cfv cF cfv cfv cn vn cn cX vn cv
-      cF cfv cfv cmpt vn cv vi cv cK cfv wceq cX vn cv cF cfv vi cv cK cfv cF
-      cfv vn cv vi cv cK cfv wceq vn cv vi cv cK cfv cF vn cv vi cv cK cfv
-      wceq id fveq2d fveq1d vn cn cX vn cv cF cfv cfv cmpt eqid cX vi cv cK
-      cfv cF cfv fvex fvmpt syl eqtrd wph vi cv cn wcel wa vi cv vn cn cX vn
-      cv cF cK ccom cfv cfv cmpt cfv cX vi cv cF cK ccom cfv cfv cX vi cv cK
-      cfv cF cfv cfv wph vi cv cn wcel wa vi cv cn wcel vi cv vn cn cX vn cv
-      cF cK ccom cfv cfv cmpt cfv cX vi cv cF cK ccom cfv cfv wceq wph vi cv
-      cn wcel simpr vn vi cv cX vn cv cF cK ccom cfv cfv cX vi cv cF cK ccom
-      cfv cfv cn vn cn cX vn cv cF cK ccom cfv cfv cmpt vn cv vi cv wceq cX vn
-      cv cF cK ccom cfv vi cv cF cK ccom cfv vn cv vi cv wceq vn cv vi cv cF
-      cK ccom vn cv vi cv wceq id fveq2d fveq1d vn cn cX vn cv cF cK ccom cfv
-      cfv cmpt eqid cX vi cv cF cK ccom cfv fvex fvmpt syl wph vi cv cn wcel
-      wa cX vi cv cF cK ccom cfv vi cv cK cfv cF cfv wph vi cv cn wcel wa cn
-      cn vi cv cF cK wph cn cn cK wf vi cv cn wcel rmdiagcompose.3 adantr wph
-      vi cv cn wcel simpr fvco3d fveq1d eqtrd eqtr4d eqfnfvd $.
+      cfv wceq wph vi cn cn cK rmdiagcompose.3 rmts034 vn vi cv cK cfv cX vn
+      cv cF cfv cfv cX vi cv cK cfv cF cfv cfv cn vn cn cX vn cv cF cfv cfv
+      cmpt vn cv vi cv cK cfv wceq cX vn cv cF cfv vi cv cK cfv cF cfv vn vi
+      cv cK cfv cF rmfsx038 fveq1d vn cn cX vn cv cF cfv cfv cmpt eqid cX vi
+      cv cK cfv cF cfv fvex fvmpt syl eqtrd wph vi cv cn wcel wa vi cv vn cn
+      cX vn cv cF cK ccom cfv cfv cmpt cfv cX vi cv cF cK ccom cfv cfv cX vi
+      cv cK cfv cF cfv cfv wph vi cv cn wcel wa vi cv cn wcel vi cv vn cn cX
+      vn cv cF cK ccom cfv cfv cmpt cfv cX vi cv cF cK ccom cfv cfv wceq wph
+      vi cv cn wcel simpr vn vi cv cX vn cv cF cK ccom cfv cfv cX vi cv cF cK
+      ccom cfv cfv cn vn cn cX vn cv cF cK ccom cfv cfv cmpt vn cv vi cv wceq
+      cX vn cv cF cK ccom cfv vi cv cF cK ccom cfv vn vi cv cF cK ccom
+      rmfsx038 fveq1d vn cn cX vn cv cF cK ccom cfv cfv cmpt eqid cX vi cv cF
+      cK ccom cfv fvex fvmpt syl wph vi cv cn wcel wa cX vi cv cF cK ccom cfv
+      vi cv cK cfv cF cfv wph vi cv cn wcel wa cn cn vi cv cF cK wph cn cn cK
+      wf vi cv cn wcel rmdiagcompose.3 adantr wph vi cv cn wcel simpr fvco3d
+      fveq1d eqtrd eqtr4d eqfnfvd $.
 $}
 
 ${
@@ -315,30 +311,27 @@ ${
     wph cn cn cK wf vn cv c1 caddc co cK cfv vn cv cK cfv c1 caddc co cuz cfv
       wcel vn cn wral vn cn vx cv vn cv cF cK ccom cfv cfv cmpt vz cv cli wbr
       vz cB wrex vx cD wral rmdiagall.8 wph vl cv c1 caddc co cK cfv vl cv cK
-      cfv c1 caddc co cuz cfv wcel vl cn wral vn cv c1 caddc co cK cfv vn cv
-      cK cfv c1 caddc co cuz cfv wcel vn cn wral rmdiagall.9 vl cv c1 caddc co
-      cK cfv vl cv cK cfv c1 caddc co cuz cfv wcel vn cv c1 caddc co cK cfv vn
-      cv cK cfv c1 caddc co cuz cfv wcel vl vn cn vl cv vn cv wceq vl cv c1
+      cfv c1 caddc co cuz cfv wcel vn cv c1 caddc co cK cfv vn cv cK cfv c1
+      caddc co cuz cfv wcel vl vn cn rmdiagall.9 vl cv vn cv wceq vl cv c1
       caddc co cK cfv vn cv c1 caddc co cK cfv vl cv cK cfv c1 caddc co cuz
       cfv vn cv cK cfv c1 caddc co cuz cfv vl cv vn cv wceq vl cv c1 caddc co
       vn cv c1 caddc co cK vl cv vn cv wceq vl cv vn cv c1 caddc vl cv vn cv
       wceq id oveq1d fveq2d vl cv vn cv wceq vl cv cK cfv c1 caddc co vn cv cK
       cfv c1 caddc co cuz vl cv vn cv wceq vl cv cK cfv vn cv cK cfv c1 caddc
-      vl cv vn cv wceq vl cv vn cv cK vl cv vn cv wceq id fveq2d oveq1d fveq2d
-      eleq12d cbvralv sylib wph vn cn vx cv vn cv cF cK ccom cfv cfv cmpt vz
-      cv cli wbr vz cB wrex vx cD wph vx cv cD wcel wa vz vt cA cB cC cD cU vm
-      vn cF cK vx cv vs va vb wph cn cB cA cmap co cF wf vx cv cD wcel
-      rmdiagall.1 adantr wph vx cv cD wcel wa cD cA vx cv wph cD cA wss vx cv
-      cD wcel rmdiagall.2 adantr wph vx cv cD wcel simpr sseldd wph vx cv cD
-      wcel simpr wph cB cc wss vx cv cD wcel rmdiagall.3 adantr wph ccnfld
-      ctopn cfv cB crest co ccmp wcel vx cv cD wcel rmdiagall.4 adantr wph cU
-      cn cufil cfv wcel vx cv cD wcel rmdiagall.5 adantr wph cC ctb wcel vx cv
-      cD wcel rmdiagall.6 adantr wph cC ctg cfv ccnfld ctopn cfv cB crest co
-      wceq vx cv cD wcel rmdiagall.7 adantr wph cn cn cK wf vx cv cD wcel
-      rmdiagall.8 adantr wph vm cv cK cfv vs cv wcel vm vt cv cuz cfv wral vt
-      cn wrex vs va vb cD cC vn cn va cv vn cv cF cfv cfv cmpt ccnv vb cv cima
-      cmpo crn cU cin wral vx cv cD wcel rmdiagall.10 adantr rmdiagcoordinate
-      ralrimiva 3jca $.
+      vl vn cv cK rmfsx038 oveq1d fveq2d eleq12d rmts195 wph vn cn vx cv vn cv
+      cF cK ccom cfv cfv cmpt vz cv cli wbr vz cB wrex vx cD wph vx cv cD wcel
+      wa vz vt cA cB cC cD cU vm vn cF cK vx cv vs va vb wph cn cB cA cmap co
+      cF wf vx cv cD wcel rmdiagall.1 adantr wph vx cv cD wcel wa cD cA vx cv
+      wph cD cA wss vx cv cD wcel rmdiagall.2 adantr wph vx cv cD wcel simpr
+      sseldd wph vx cv cD wcel simpr wph cB cc wss vx cv cD wcel rmdiagall.3
+      adantr wph ccnfld ctopn cfv cB crest co ccmp wcel vx cv cD wcel
+      rmdiagall.4 adantr wph cU cn cufil cfv wcel vx cv cD wcel rmdiagall.5
+      adantr wph cC ctb wcel vx cv cD wcel rmdiagall.6 adantr wph cC ctg cfv
+      ccnfld ctopn cfv cB crest co wceq vx cv cD wcel rmdiagall.7 adantr wph
+      cn cn cK wf vx cv cD wcel rmdiagall.8 adantr wph vm cv cK cfv vs cv wcel
+      vm vt cv cuz cfv wral vt cn wrex vs va vb cD cC vn cn va cv vn cv cF cfv
+      cfv cmpt ccnv vb cv cima cmpo crn cU cin wral vx cv cD wcel rmdiagall.10
+      adantr rmdiagcoordinate ralrimiva 3jca $.
 $}
 
 ${

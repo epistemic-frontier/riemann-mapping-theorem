@@ -110,6 +110,20 @@ ${
       wcel wb rmexcnres.1 rmexcnres.5 rmexcnres.4 cB cF cA cres cJ cA crest co
       cJ cX cnrest2 syl3anc mpbid $.
 $}
+${
+  rmjointcut023.1 $e |- ( ph -> A e. ( TopOn ` C ) ) $.
+  rmjointcut023.2 $e |- ( ph -> B e. A ) $.
+  rmjointcut023.3 $e |- ( ph -> .|| e. ( ( A |`t B ) Cn A ) ) $.
+  $( Shared derivation using syl3anc, syl2anc, syl2anc, toponss, resttopon. $)
+  rmjointcut023 $p |- ( ph -> .|| : B --> C ) $=
+    wph cA cB crest co cB ctopon cfv wcel cA cC ctopon cfv wcel c.pa cA cB
+      crest co cA ccn co wcel cB cC c.pa wf wph cA cC ctopon cfv wcel cB cC
+      wss cA cB crest co cB ctopon cfv wcel rmjointcut023.1 wph cA cC ctopon
+      cfv wcel cB cA wcel cB cC wss rmjointcut023.1 rmjointcut023.2 cB cA cC
+      toponss syl2anc cB cA cC resttopon syl2anc rmjointcut023.1
+      rmjointcut023.3 c.pa cA cB crest co cA cB cC cnf2 syl3anc $.
+$}
+
 
 ${
   rmexshmeo.1 $e |- ( ph -> J e. ( TopOn ` X ) ) $.
@@ -122,47 +136,25 @@ ${
   rmexshmeo $p |- ( ph -> ( F |` ran G ) e. ( ( J |`t ran G ) Homeo ( J |`t U
     ) ) ) $=
     wph cF cG crn cres cG ccnv cJ cG crn crest co cJ cU crest co chmeo co wph
-      cU cF cG cX wph cJ cU crest co cU ctopon cfv wcel cJ cX ctopon cfv wcel
-      cG cJ cU crest co cJ ccn co wcel cU cX cG wf wph cJ cX ctopon cfv wcel
-      cU cX wss cJ cU crest co cU ctopon cfv wcel rmexshmeo.1 wph cJ cX ctopon
-      cfv wcel cU cJ wcel cU cX wss rmexshmeo.1 rmexshmeo.3 cU cJ cX toponss
-      syl2anc cU cJ cX resttopon syl2anc rmexshmeo.1 rmexshmeo.4 cG cJ cU
-      crest co cJ cU cX cnf2 syl3anc rmexshmeo.5 rmexsinv wph cG cJ cU crest
-      co cJ cG crn crest co chmeo co wcel cG ccnv cJ cG crn crest co cJ cU
-      crest co chmeo co wcel wph cG cJ cU crest co cJ cG crn crest co ccn co
-      wcel cG ccnv cJ cG crn crest co cJ cU crest co ccn co wcel cG cJ cU
-      crest co cJ cG crn crest co chmeo co wcel wph cG cJ cU crest co cJ ccn
-      co wcel cG cJ cU crest co cJ cG crn crest co ccn co wcel rmexshmeo.4 wph
-      cJ cX ctopon cfv wcel cG crn cG crn wss cG crn cX wss cG cJ cU crest co
-      cJ ccn co wcel cG cJ cU crest co cJ cG crn crest co ccn co wcel wb
-      rmexshmeo.1 wph cG crn ssidd wph cU cX cG wph cJ cU crest co cU ctopon
-      cfv wcel cJ cX ctopon cfv wcel cG cJ cU crest co cJ ccn co wcel cU cX cG
-      wf wph cJ cX ctopon cfv wcel cU cX wss cJ cU crest co cU ctopon cfv wcel
-      rmexshmeo.1 wph cJ cX ctopon cfv wcel cU cJ wcel cU cX wss rmexshmeo.1
-      rmexshmeo.3 cU cJ cX toponss syl2anc cU cJ cX resttopon syl2anc
-      rmexshmeo.1 rmexshmeo.4 cG cJ cU crest co cJ cU cX cnf2 syl3anc frnd cG
-      crn cG cJ cU crest co cJ cX cnrest2 syl3anc mpbid wph cF cG crn cres cG
-      ccnv cJ cG crn crest co cJ cU crest co ccn co wph cU cF cG cX wph cJ cU
-      crest co cU ctopon cfv wcel cJ cX ctopon cfv wcel cG cJ cU crest co cJ
-      ccn co wcel cU cX cG wf wph cJ cX ctopon cfv wcel cU cX wss cJ cU crest
-      co cU ctopon cfv wcel rmexshmeo.1 wph cJ cX ctopon cfv wcel cU cJ wcel
-      cU cX wss rmexshmeo.1 rmexshmeo.3 cU cJ cX toponss syl2anc cU cJ cX
-      resttopon syl2anc rmexshmeo.1 rmexshmeo.4 cG cJ cU crest co cJ cU cX
-      cnf2 syl3anc rmexshmeo.5 rmexsinv wph cG crn cU cF cJ cX rmexshmeo.1
-      rmexshmeo.2 wph cU cX cG wph cJ cU crest co cU ctopon cfv wcel cJ cX
-      ctopon cfv wcel cG cJ cU crest co cJ ccn co wcel cU cX cG wf wph cJ cX
-      ctopon cfv wcel cU cX wss cJ cU crest co cU ctopon cfv wcel rmexshmeo.1
-      wph cJ cX ctopon cfv wcel cU cJ wcel cU cX wss rmexshmeo.1 rmexshmeo.3
-      cU cJ cX toponss syl2anc cU cJ cX resttopon syl2anc rmexshmeo.1
-      rmexshmeo.4 cG cJ cU crest co cJ cU cX cnf2 syl3anc frnd wph cJ cX
-      ctopon cfv wcel cU cJ wcel cU cX wss rmexshmeo.1 rmexshmeo.3 cU cJ cX
-      toponss syl2anc wph cF cG crn cres crn cU wph cU cF cG cX wph cJ cU
-      crest co cU ctopon cfv wcel cJ cX ctopon cfv wcel cG cJ cU crest co cJ
-      ccn co wcel cU cX cG wf wph cJ cX ctopon cfv wcel cU cX wss cJ cU crest
-      co cU ctopon cfv wcel rmexshmeo.1 wph cJ cX ctopon cfv wcel cU cJ wcel
-      cU cX wss rmexshmeo.1 rmexshmeo.3 cU cJ cX toponss syl2anc cU cJ cX
-      resttopon syl2anc rmexshmeo.1 rmexshmeo.4 cG cJ cU crest co cJ cU cX
-      cnf2 syl3anc rmexshmeo.5 rmexsrn eqimssd rmexcnres eqeltrrd cG cJ cU
+      cU cF cG cX wph cJ cU cX cG rmexshmeo.1 rmexshmeo.3 rmexshmeo.4
+      rmjointcut023 rmexshmeo.5 rmexsinv wph cG cJ cU crest co cJ cG crn crest
+      co chmeo co wcel cG ccnv cJ cG crn crest co cJ cU crest co chmeo co wcel
+      wph cG cJ cU crest co cJ cG crn crest co ccn co wcel cG ccnv cJ cG crn
+      crest co cJ cU crest co ccn co wcel cG cJ cU crest co cJ cG crn crest co
+      chmeo co wcel wph cG cJ cU crest co cJ ccn co wcel cG cJ cU crest co cJ
+      cG crn crest co ccn co wcel rmexshmeo.4 wph cJ cX ctopon cfv wcel cG crn
+      cG crn wss cG crn cX wss cG cJ cU crest co cJ ccn co wcel cG cJ cU crest
+      co cJ cG crn crest co ccn co wcel wb rmexshmeo.1 wph cG crn ssidd wph cU
+      cX cG wph cJ cU cX cG rmexshmeo.1 rmexshmeo.3 rmexshmeo.4 rmjointcut023
+      frnd cG crn cG cJ cU crest co cJ cX cnrest2 syl3anc mpbid wph cF cG crn
+      cres cG ccnv cJ cG crn crest co cJ cU crest co ccn co wph cU cF cG cX
+      wph cJ cU cX cG rmexshmeo.1 rmexshmeo.3 rmexshmeo.4 rmjointcut023
+      rmexshmeo.5 rmexsinv wph cG crn cU cF cJ cX rmexshmeo.1 rmexshmeo.2 wph
+      cU cX cG wph cJ cU cX cG rmexshmeo.1 rmexshmeo.3 rmexshmeo.4
+      rmjointcut023 frnd wph cJ cX ctopon cfv wcel cU cJ wcel cU cX wss
+      rmexshmeo.1 rmexshmeo.3 cU cJ cX toponss syl2anc wph cF cG crn cres crn
+      cU wph cU cF cG cX wph cJ cU cX cG rmexshmeo.1 rmexshmeo.3 rmexshmeo.4
+      rmjointcut023 rmexshmeo.5 rmexsrn eqimssd rmexcnres eqeltrrd cG cJ cU
       crest co cJ cG crn crest co ishmeo sylanbrc cG cJ cU crest co cJ cG crn
       crest co hmeocnv syl eqeltrd $.
 $}
@@ -181,39 +173,35 @@ ${
       cdm cJ cF ccnv cU cima crest co ccld cfv wph cU cF cG cX wph cJ cX
       ctopon cfv wcel cJ cX ctopon cfv wcel cF cJ cJ ccn co wcel cX cX cF wf
       rmexscld.1 rmexscld.1 rmexscld.2 cF cJ cJ cX cX cnf2 syl3anc wph cJ cU
-      crest co cU ctopon cfv wcel cJ cX ctopon cfv wcel cG cJ cU crest co cJ
-      ccn co wcel cU cX cG wf wph cJ cX ctopon cfv wcel cU cX wss cJ cU crest
-      co cU ctopon cfv wcel rmexscld.1 wph cJ cX ctopon cfv wcel cU cJ wcel cU
-      cX wss rmexscld.1 rmexscld.3 cU cJ cX toponss syl2anc cU cJ cX resttopon
-      syl2anc rmexscld.1 rmexscld.4 cG cJ cU crest co cJ cU cX cnf2 syl3anc
-      rmexscld.5 rmexseql wph cG cF cF ccnv cU cima cres ccom cid cF ccnv cU
-      cima cres cJ cF ccnv cU cima crest co cJ rmexscld.6 wph cF cF ccnv cU
-      cima cres cJ cF ccnv cU cima crest co cJ cU crest co ccn co wcel cG cJ
-      cU crest co cJ ccn co wcel cG cF cF ccnv cU cima cres ccom cJ cF ccnv cU
-      cima crest co cJ ccn co wcel wph cF ccnv cU cima cU cF cJ cX rmexscld.1
-      rmexscld.2 wph cX cX cF ccnv cU cima cF cF cU cnvimass wph cJ cX ctopon
+      cX cG rmexscld.1 rmexscld.3 rmexscld.4 rmjointcut023 rmexscld.5 rmexseql
+      wph cG cF cF ccnv cU cima cres ccom cid cF ccnv cU cima cres cJ cF ccnv
+      cU cima crest co cJ rmexscld.6 wph cF cF ccnv cU cima cres cJ cF ccnv cU
+      cima crest co cJ cU crest co ccn co wcel cG cJ cU crest co cJ ccn co
+      wcel cG cF cF ccnv cU cima cres ccom cJ cF ccnv cU cima crest co cJ ccn
+      co wcel wph cF ccnv cU cima cU cF cJ cX rmexscld.1 rmexscld.2 wph cX cX
+      cF ccnv cU cima cF cF cU cnvimass wph cJ cX ctopon cfv wcel cJ cX ctopon
+      cfv wcel cF cJ cJ ccn co wcel cX cX cF wf rmexscld.1 rmexscld.1
+      rmexscld.2 cF cJ cJ cX cX cnf2 syl3anc fssdm wph cJ cX ctopon cfv wcel
+      cU cJ wcel cU cX wss rmexscld.1 rmexscld.3 cU cJ cX toponss syl2anc wph
+      cF ccnv cU cima cU cF cF ccnv cU cima cres wph cU cF cX wph cJ cX ctopon
       cfv wcel cJ cX ctopon cfv wcel cF cJ cJ ccn co wcel cX cX cF wf
-      rmexscld.1 rmexscld.1 rmexscld.2 cF cJ cJ cX cX cnf2 syl3anc fssdm wph
-      cJ cX ctopon cfv wcel cU cJ wcel cU cX wss rmexscld.1 rmexscld.3 cU cJ
-      cX toponss syl2anc wph cF ccnv cU cima cU cF cF ccnv cU cima cres wph cU
-      cF cX wph cJ cX ctopon cfv wcel cJ cX ctopon cfv wcel cF cJ cJ ccn co
-      wcel cX cX cF wf rmexscld.1 rmexscld.1 rmexscld.2 cF cJ cJ cX cX cnf2
-      syl3anc rmexsres frnd rmexcnres rmexscld.4 cF cF ccnv cU cima cres cG cJ
-      cF ccnv cU cima crest co cJ cU crest co cJ cnco syl2anc wph cJ cF ccnv
-      cU cima crest co cJ cF ccnv cU cima crest co ccn co cJ cF ccnv cU cima
-      crest co cJ ccn co cid cF ccnv cU cima cres wph cJ ctop wcel cJ cF ccnv
-      cU cima crest co cJ cF ccnv cU cima crest co ccn co cJ cF ccnv cU cima
-      crest co cJ ccn co wss wph cJ cX ctopon cfv wcel cJ ctop wcel rmexscld.1
-      cX cJ topontop syl cF ccnv cU cima cJ cF ccnv cU cima crest co cJ
-      cnrest2r syl wph cJ cF ccnv cU cima crest co cF ccnv cU cima ctopon cfv
-      wcel cid cF ccnv cU cima cres cJ cF ccnv cU cima crest co cJ cF ccnv cU
-      cima crest co ccn co wcel wph cJ cX ctopon cfv wcel cF ccnv cU cima cX
-      wss cJ cF ccnv cU cima crest co cF ccnv cU cima ctopon cfv wcel
-      rmexscld.1 wph cX cX cF ccnv cU cima cF cF cU cnvimass wph cJ cX ctopon
-      cfv wcel cJ cX ctopon cfv wcel cF cJ cJ ccn co wcel cX cX cF wf
-      rmexscld.1 rmexscld.1 rmexscld.2 cF cJ cJ cX cX cnf2 syl3anc fssdm cF
-      ccnv cU cima cJ cX resttopon syl2anc cJ cF ccnv cU cima crest co cF ccnv
-      cU cima idcn syl sseldd hauseqlcld eqeltrd $.
+      rmexscld.1 rmexscld.1 rmexscld.2 cF cJ cJ cX cX cnf2 syl3anc rmexsres
+      frnd rmexcnres rmexscld.4 cF cF ccnv cU cima cres cG cJ cF ccnv cU cima
+      crest co cJ cU crest co cJ cnco syl2anc wph cJ cF ccnv cU cima crest co
+      cJ cF ccnv cU cima crest co ccn co cJ cF ccnv cU cima crest co cJ ccn co
+      cid cF ccnv cU cima cres wph cJ ctop wcel cJ cF ccnv cU cima crest co cJ
+      cF ccnv cU cima crest co ccn co cJ cF ccnv cU cima crest co cJ ccn co
+      wss wph cJ cX ctopon cfv wcel cJ ctop wcel rmexscld.1 cX cJ topontop syl
+      cF ccnv cU cima cJ cF ccnv cU cima crest co cJ cnrest2r syl wph cJ cF
+      ccnv cU cima crest co cF ccnv cU cima ctopon cfv wcel cid cF ccnv cU
+      cima cres cJ cF ccnv cU cima crest co cJ cF ccnv cU cima crest co ccn co
+      wcel wph cJ cX ctopon cfv wcel cF ccnv cU cima cX wss cJ cF ccnv cU cima
+      crest co cF ccnv cU cima ctopon cfv wcel rmexscld.1 wph cX cX cF ccnv cU
+      cima cF cF cU cnvimass wph cJ cX ctopon cfv wcel cJ cX ctopon cfv wcel
+      cF cJ cJ ccn co wcel cX cX cF wf rmexscld.1 rmexscld.1 rmexscld.2 cF cJ
+      cJ cX cX cnf2 syl3anc fssdm cF ccnv cU cima cJ cX resttopon syl2anc cJ
+      cF ccnv cU cima crest co cF ccnv cU cima idcn syl sseldd hauseqlcld
+      eqeltrd $.
   $( Delete the image of one continuous section from the preimage of an open
     set. $)
   rmexscmp $p |- ( ph -> ( ( `' F " U ) \ ran G ) e. J ) $=

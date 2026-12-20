@@ -77,10 +77,8 @@ ${
     ( B ^m B ) ( B C_ dom ( CC _D l ) /\ ( l o. F ) = ( _I |` A ) ) ) ) $=
     wph cA cB cF wf cc0 cF cfv cc0 wceq cA cc cF cdv co cdm wss cB cc vl cv
       cdv co cdm wss vl cv cF ccom cid cA cres wceq wa vl cB cB cmap co wrex
-      w3a wph cF cC wcel cA cB cF wf cc0 cF cfv cc0 wceq cA cc cF cdv co cdm
-      wss cB cc vl cv cdv co cdm wss vl cv cF ccom cid cA cres wceq wa vl cB
-      cB cmap co wrex w3a wa rmcand.mem wph cA cB cC cF vd vl rmcand.def
-      rmcand.oa rmcand.ob rmfamiff mpbid simprd $.
+      w3a cF cC wcel rmcand.mem wph cA cB cC cF vd vl rmcand.def rmcand.oa
+      rmcand.ob rmfamiff rmws363 $.
   $( Normalized at zero. $)
   rmcand0 $p |- ( ph -> ( F ` 0 ) = 0 ) $=
     wph cc0 cF cfv cc0 wceq cA cc cF cdv co cdm wss cB cc vl cv cdv co cdm wss

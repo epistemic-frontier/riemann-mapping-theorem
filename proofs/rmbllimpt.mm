@@ -82,22 +82,20 @@ ${
     uniform convergence on each singleton. $)
   rmbllimpt $p |- ( ph -> A. j e. B ( n e. NN |-> ( ( L ` n ) ` j ) ) ~~> ( G
     ` j ) ) $=
-    wph vn cn vx cv vn cv cL cfv cfv cmpt vx cv cG cfv cli wbr vx cB wral vn
-      cn vj cv vn cv cL cfv cfv cmpt vj cv cG cfv cli wbr vj cB wral wph vn cn
-      vx cv vn cv cL cfv cfv cmpt vx cv cG cfv cli wbr vx cB wph vx cv cB wcel
-      wa vm vn cG vx cv csn cL vx cv wph vx cv cB wcel wa cB vm cG vx cv csn
-      cL vb wph ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cfv
-      vb cv cres cmpt cG vb cv cres vb cv culm cfv wbr wi vb cB cpw wral vx cv
-      cB wcel rmbllimpt.1 adantr wph vx cv cB wcel wa vx cv csn cB cvv vx cv
-      csn cvv wcel wph vx cv cB wcel wa vx cv snex a1i wph vx cv cB wcel wa vx
-      cv cB wph vx cv cB wcel simpr snssd elpwd ccnfld ctopn cfv vx cv csn
-      crest co ccmp wcel wph vx cv cB wcel wa vx cv rmbllmsn a1i rmbllms wph
-      vx cv cB wcel wa vx cv cB wcel vx cv vx cv csn wcel wph vx cv cB wcel
-      simpr vx cv cB snidg syl rmbllmupt ralrimiva vn cn vx cv vn cv cL cfv
-      cfv cmpt vx cv cG cfv cli wbr vn cn vj cv vn cv cL cfv cfv cmpt vj cv cG
-      cfv cli wbr vx vj cB vx cv vj cv wceq vn cn vx cv vn cv cL cfv cfv cmpt
-      vn cn vj cv vn cv cL cfv cfv cmpt vx cv cG cfv vj cv cG cfv cli vx cv vj
-      cv wceq vn cn vx cv vn cv cL cfv cfv vj cv vn cv cL cfv cfv vx cv vj cv
-      vn cv cL cfv fveq2 mpteq2dv vx cv vj cv cG fveq2 breq12d cbvralv sylib
-      $.
+    wph vn cn vx cv vn cv cL cfv cfv cmpt vx cv cG cfv cli wbr vn cn vj cv vn
+      cv cL cfv cfv cmpt vj cv cG cfv cli wbr vx vj cB wph vn cn vx cv vn cv
+      cL cfv cfv cmpt vx cv cG cfv cli wbr vx cB wph vx cv cB wcel wa vm vn cG
+      vx cv csn cL vx cv wph vx cv cB wcel wa cB vm cG vx cv csn cL vb wph
+      ccnfld ctopn cfv vb cv crest co ccmp wcel vm cn vm cv cL cfv vb cv cres
+      cmpt cG vb cv cres vb cv culm cfv wbr wi vb cB cpw wral vx cv cB wcel
+      rmbllimpt.1 adantr wph vx cv cB wcel wa vx cv csn cB cvv vx cv csn cvv
+      wcel wph vx cv cB wcel wa vx cv snex a1i wph vx cv cB wcel wa vx cv cB
+      wph vx cv cB wcel simpr snssd elpwd ccnfld ctopn cfv vx cv csn crest co
+      ccmp wcel wph vx cv cB wcel wa vx cv rmbllmsn a1i rmbllms wph vx cv cB
+      wcel wa vx cv cB wcel vx cv vx cv csn wcel wph vx cv cB wcel simpr vx cv
+      cB snidg syl rmbllmupt ralrimiva vx cv vj cv wceq vn cn vx cv vn cv cL
+      cfv cfv cmpt vn cn vj cv vn cv cL cfv cfv cmpt vx cv cG cfv vj cv cG cfv
+      cli vx cv vj cv wceq vn cn vx cv vn cv cL cfv cfv vj cv vn cv cL cfv cfv
+      vx cv vj cv vn cv cL cfv fveq2 mpteq2dv vx cv vj cv cG fveq2 breq12d
+      rmts195 $.
 $}

@@ -27,65 +27,44 @@ ${
   rmexqbound $p |- ( ph -> ( abs ` ( ( X - Y ) / ( Z ^ 2 ) ) ) <_ 8 ) $=
     wph cX cY cmin co cZ c2 cexp co cdiv co cabs cfv cX cY cmin co cabs cfv cZ
       c2 cexp co cabs cfv cdiv co c8 cle wph cX cY cmin co cZ c2 cexp co wph
-      cX cY wph cX cc wcel cX cabs cfv c1 clt wbr wph cX cc0 c1 cabs cmin ccom
-      cbl cfv co wcel cX cc wcel cX cabs cfv c1 clt wbr wa rmexqbound.1 cX
-      rmdkbel sylib simpld wph cY cc wcel cY cabs cfv c1 clt wbr wph cY cc0 c1
-      cabs cmin ccom cbl cfv co wcel cY cc wcel cY cabs cfv c1 clt wbr wa
-      rmexqbound.2 cY rmdkbel sylib simpld subcld wph cZ rmexqbound.3 sqcld
-      wph cZ c2 cexp co cc0 wne cZ cc0 wne rmexqbound.4 wph cZ cc wcel cZ c2
-      cexp co cc0 wne cZ cc0 wne wb rmexqbound.3 cZ sqne0 syl mpbird absdivd
-      wph cX cY cmin co cabs cfv cZ c2 cexp co cabs cfv cdiv co c8 cle wbr cX
-      cY cmin co cabs cfv c8 cZ c2 cexp co cabs cfv cmul co cle wbr wph cX cY
-      cmin co cabs cfv c2 c8 cZ c2 cexp co cabs cfv cmul co wph cX cY cmin co
-      wph cX cY wph cX cc wcel cX cabs cfv c1 clt wbr wph cX cc0 c1 cabs cmin
-      ccom cbl cfv co wcel cX cc wcel cX cabs cfv c1 clt wbr wa rmexqbound.1
-      cX rmdkbel sylib simpld wph cY cc wcel cY cabs cfv c1 clt wbr wph cY cc0
-      c1 cabs cmin ccom cbl cfv co wcel cY cc wcel cY cabs cfv c1 clt wbr wa
-      rmexqbound.2 cY rmdkbel sylib simpld subcld abscld c2 cr wcel wph 2re
-      a1i wph c8 cZ c2 cexp co cabs cfv c8 cr wcel wph 8re a1i wph cZ c2 cexp
-      co wph cZ rmexqbound.3 sqcld abscld remulcld wph cX cY cmin co cabs cfv
-      c1 c1 caddc co c2 cle wph cX cY c1 wph cX cc wcel cX cabs cfv c1 clt wbr
-      wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc wcel cX cabs cfv c1
-      clt wbr wa rmexqbound.1 cX rmdkbel sylib simpld wph cY cc wcel cY cabs
-      cfv c1 clt wbr wph cY cc0 c1 cabs cmin ccom cbl cfv co wcel cY cc wcel
-      cY cabs cfv c1 clt wbr wa rmexqbound.2 cY rmdkbel sylib simpld c1 cr
-      wcel wph 1re a1i wph cX cabs cfv c1 wph cX wph cX cc wcel cX cabs cfv c1
-      clt wbr wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc wcel cX cabs
-      cfv c1 clt wbr wa rmexqbound.1 cX rmdkbel sylib simpld abscld c1 cr wcel
-      wph 1re a1i wph cX cc wcel cX cabs cfv c1 clt wbr wph cX cc0 c1 cabs
-      cmin ccom cbl cfv co wcel cX cc wcel cX cabs cfv c1 clt wbr wa
-      rmexqbound.1 cX rmdkbel sylib simprd ltled wph cY cabs cfv c1 wph cY wph
-      cY cc wcel cY cabs cfv c1 clt wbr wph cY cc0 c1 cabs cmin ccom cbl cfv
-      co wcel cY cc wcel cY cabs cfv c1 clt wbr wa rmexqbound.2 cY rmdkbel
-      sylib simpld abscld c1 cr wcel wph 1re a1i wph cY cc wcel cY cabs cfv c1
-      clt wbr wph cY cc0 c1 cabs cmin ccom cbl cfv co wcel cY cc wcel cY cabs
-      cfv c1 clt wbr wa rmexqbound.2 cY rmdkbel sylib simprd ltled rmexabssub
-      c1 c1 caddc co c2 wceq wph 1p1e2 a1i breqtrd wph c8 c1 c2 cdiv co c1 c2
-      cdiv co cmul co cmul co c2 c8 cZ c2 cexp co cabs cfv cmul co cle c8 c1
-      c2 cdiv co c1 c2 cdiv co cmul co cmul co c2 wceq wph rmexh8 a1i wph c1
-      c2 cdiv co c1 c2 cdiv co cmul co cZ c2 cexp co cabs cfv c8 wph c1 c2
-      cdiv co c1 c2 cdiv co c1 c2 cdiv co cr wcel wph halfre a1i c1 c2 cdiv co
-      cr wcel wph halfre a1i remulcld wph cZ c2 cexp co wph cZ rmexqbound.3
-      sqcld abscld c8 cr wcel wph 8re a1i wph c8 c8 crp wcel wph 8rp a1i
-      rpge0d wph c1 c2 cdiv co c1 c2 cdiv co cmul co cZ cabs cfv cZ cabs cfv
-      cmul co cZ c2 cexp co cabs cfv cle wph c1 c2 cdiv co cZ cabs cfv c1 c2
-      cdiv co cZ cabs cfv c1 c2 cdiv co cr wcel wph halfre a1i wph cZ
-      rmexqbound.3 abscld c1 c2 cdiv co cr wcel wph halfre a1i wph cZ
-      rmexqbound.3 abscld cc0 c1 c2 cdiv co cle wbr wph halfge0 a1i cc0 c1 c2
-      cdiv co cle wbr wph halfge0 a1i rmexqbound.5 rmexqbound.5 lemul12ad wph
-      cZ c2 cexp co cabs cfv cZ cZ cmul co cabs cfv cZ cabs cfv cZ cabs cfv
-      cmul co wph cZ c2 cexp co cZ cZ cmul co cabs wph cZ rmexqbound.3 sqvald
-      fveq2d wph cZ cZ rmexqbound.3 rmexqbound.3 absmuld eqtrd breqtrrd
-      lemul2ad eqbrtrrd letrd wph cX cY cmin co cabs cfv c8 cZ c2 cexp co cabs
-      cfv wph cX cY cmin co wph cX cY wph cX cc wcel cX cabs cfv c1 clt wbr
-      wph cX cc0 c1 cabs cmin ccom cbl cfv co wcel cX cc wcel cX cabs cfv c1
-      clt wbr wa rmexqbound.1 cX rmdkbel sylib simpld wph cY cc wcel cY cabs
-      cfv c1 clt wbr wph cY cc0 c1 cabs cmin ccom cbl cfv co wcel cY cc wcel
-      cY cabs cfv c1 clt wbr wa rmexqbound.2 cY rmdkbel sylib simpld subcld
-      abscld c8 cr wcel wph 8re a1i wph cZ c2 cexp co wph cZ rmexqbound.3
-      sqcld wph cZ c2 cexp co cc0 wne cZ cc0 wne rmexqbound.4 wph cZ cc wcel
-      cZ c2 cexp co cc0 wne cZ cc0 wne wb rmexqbound.3 cZ sqne0 syl mpbird
-      absrpcld ledivmul2d mpbird eqbrtrd $.
+      cX cY wph cX rmexqbound.1 rmws319 wph cY rmexqbound.2 rmws319 subcld wph
+      cZ rmexqbound.3 sqcld wph cZ c2 cexp co cc0 wne cZ cc0 wne cZ cc wcel
+      rmexqbound.4 rmexqbound.3 cZ sqne0 rmut134 absdivd wph cX cY cmin co
+      cabs cfv cZ c2 cexp co cabs cfv cdiv co c8 cle wbr cX cY cmin co cabs
+      cfv c8 cZ c2 cexp co cabs cfv cmul co cle wbr wph cX cY cmin co cabs cfv
+      c2 c8 cZ c2 cexp co cabs cfv cmul co wph cX cY cmin co wph cX cY wph cX
+      rmexqbound.1 rmws319 wph cY rmexqbound.2 rmws319 subcld abscld c2 cr
+      wcel wph 2re a1i wph c8 cZ c2 cexp co cabs cfv c8 cr wcel wph 8re a1i
+      wph cZ c2 cexp co wph cZ rmexqbound.3 sqcld abscld remulcld wph cX cY
+      cmin co cabs cfv c1 c1 caddc co c2 cle wph cX cY c1 wph cX rmexqbound.1
+      rmws319 wph cY rmexqbound.2 rmws319 c1 cr wcel wph 1re a1i wph cX cabs
+      cfv c1 wph cX wph cX rmexqbound.1 rmws319 abscld c1 cr wcel wph 1re a1i
+      wph cX cc wcel cX cabs cfv c1 clt wbr cX cc0 c1 cabs cmin ccom cbl cfv
+      co wcel rmexqbound.1 cX rmdkbel rmfsx066 ltled wph cY cabs cfv c1 wph cY
+      wph cY rmexqbound.2 rmws319 abscld c1 cr wcel wph 1re a1i wph cY cc wcel
+      cY cabs cfv c1 clt wbr cY cc0 c1 cabs cmin ccom cbl cfv co wcel
+      rmexqbound.2 cY rmdkbel rmfsx066 ltled rmexabssub c1 c1 caddc co c2 wceq
+      wph 1p1e2 a1i breqtrd wph c8 c1 c2 cdiv co c1 c2 cdiv co cmul co cmul co
+      c2 c8 cZ c2 cexp co cabs cfv cmul co cle c8 c1 c2 cdiv co c1 c2 cdiv co
+      cmul co cmul co c2 wceq wph rmexh8 a1i wph c1 c2 cdiv co c1 c2 cdiv co
+      cmul co cZ c2 cexp co cabs cfv c8 wph c1 c2 cdiv co c1 c2 cdiv co c1 c2
+      cdiv co cr wcel wph halfre a1i c1 c2 cdiv co cr wcel wph halfre a1i
+      remulcld wph cZ c2 cexp co wph cZ rmexqbound.3 sqcld abscld c8 cr wcel
+      wph 8re a1i wph c8 c8 crp wcel wph 8rp a1i rpge0d wph c1 c2 cdiv co c1
+      c2 cdiv co cmul co cZ cabs cfv cZ cabs cfv cmul co cZ c2 cexp co cabs
+      cfv cle wph c1 c2 cdiv co cZ cabs cfv c1 c2 cdiv co cZ cabs cfv c1 c2
+      cdiv co cr wcel wph halfre a1i wph cZ rmexqbound.3 abscld c1 c2 cdiv co
+      cr wcel wph halfre a1i wph cZ rmexqbound.3 abscld cc0 c1 c2 cdiv co cle
+      wbr wph halfge0 a1i cc0 c1 c2 cdiv co cle wbr wph halfge0 a1i
+      rmexqbound.5 rmexqbound.5 lemul12ad wph cZ c2 cexp co cabs cZ cZ cmul co
+      cZ cabs cfv cZ cabs cfv cmul co wph cZ rmexqbound.3 sqvald wph cZ cZ
+      rmexqbound.3 rmexqbound.3 absmuld rmctrl217 breqtrrd lemul2ad eqbrtrrd
+      letrd wph cX cY cmin co cabs cfv c8 cZ c2 cexp co cabs cfv wph cX cY
+      cmin co wph cX cY wph cX rmexqbound.1 rmws319 wph cY rmexqbound.2
+      rmws319 subcld abscld c8 cr wcel wph 8re a1i wph cZ c2 cexp co wph cZ
+      rmexqbound.3 sqcld wph cZ c2 cexp co cc0 wne cZ cc0 wne cZ cc wcel
+      rmexqbound.4 rmexqbound.3 cZ sqne0 rmut134 absrpcld ledivmul2d mpbird
+      eqbrtrd $.
 $}
 
 ${
@@ -105,12 +84,12 @@ ${
       wph 8re a1i remulcld wph c4 cZ cabs cfv cD cabs cfv c4 cr wcel wph 4re
       a1i wph cZ rmexratio.2 abscld wph cD rmexratio.3 abscld wph cD
       rmexratio.3 absge0d rmexratio.5 lemul1ad wph cY cabs cfv cZ cabs cfv cD
-      cabs cfv cmul co c4 c8 cmul co cle wph cY cabs cfv cZ cD cmul co cabs
-      cfv cZ cabs cfv cD cabs cfv cmul co wph cY cZ cD cmul co cabs wph cY cD
-      cZ cmul co cZ cD cmul co rmexratio.6 wph cD cZ rmexratio.3 rmexratio.2
-      mulcomd eqtrd fveq2d wph cZ cD rmexratio.2 rmexratio.3 absmuld eqtrd
-      rmexratio.4 eqbrtrrd letrd wph cD cabs cfv c8 c4 wph cD rmexratio.3
-      abscld c8 cr wcel wph 8re a1i c4 crp wcel wph 4rp a1i lemul2d mpbird $.
+      cabs cfv cmul co c4 c8 cmul co cle wph cY cabs cZ cD cmul co cZ cabs cfv
+      cD cabs cfv cmul co wph cY cD cZ cmul co cZ cD cmul co rmexratio.6 wph
+      cD cZ rmexratio.3 rmexratio.2 mulcomd eqtrd wph cZ cD rmexratio.2
+      rmexratio.3 absmuld rmctrl217 rmexratio.4 eqbrtrrd letrd wph cD cabs cfv
+      c8 c4 wph cD rmexratio.3 abscld c8 cr wcel wph 8re a1i c4 crp wcel wph
+      4rp a1i lemul2d mpbird $.
 $}
 
 ${
@@ -139,12 +118,11 @@ ${
       ccom cbl cfv co cc0 csn cdif vx cv cF cfv cc0 cF cfv cmin co vx cv c2
       cexp co cdiv co cmpt cfv cZ cF cfv cc0 cF cfv cmin co cZ c2 cexp co cdiv
       co cc0 cc cF cdv co cfv cZ vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv
-      cmul co cc0 cc cF cdv co cfv c1 cZ cdiv co cmul co cmin wph vx cF cZ
-      rmexwpoint.1 rmexwpoint.2 rmexwpoint.3 rmmbgv wph cZ vx cc cc0 csn cdif
-      c1 vx cv cdiv co cmpt cfv c1 cZ cdiv co cc0 cc cF cdv co cfv cmul wph vx
-      cZ wph cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif cc cc0 csn cdif cZ
-      cc0 c1 cabs cmin ccom cbl cfv co cc0 csn cdif cc cc0 csn cdif wss wph
-      rmmbpss a1i rmexwpoint.3 sseldd rmmbkerfv oveq2d oveq12d eqtr4d $.
+      cmul c1 cZ cdiv co cmin wph vx cF cZ rmexwpoint.1 rmexwpoint.2
+      rmexwpoint.3 rmmbgv wph vx cZ wph cc0 c1 cabs cmin ccom cbl cfv co cc0
+      csn cdif cc cc0 csn cdif cZ cc0 c1 cabs cmin ccom cbl cfv co cc0 csn
+      cdif cc cc0 csn cdif wss wph rmmbpss a1i rmexwpoint.3 sseldd rmmbkerfv
+      rmut143 eqtr4d $.
   rmexgpoint.1 $e |- ( ph -> ran F C_ ( 0 ( ball ` ( abs o. - ) ) 1 ) ) $.
   rmexgpoint.2 $e |- ( ph -> ( 1 / 2 ) <_ ( abs ` Z ) ) $.
   $( The difference quotient on the outer square is bounded by eight. $)

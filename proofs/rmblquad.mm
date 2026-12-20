@@ -46,33 +46,28 @@ ${
     ) ) ) ) $=
     wph cA cB cmin co ci cC cD cmin co cmul co caddc co cE cF cmin co ci cG cC
       cmin co cmul co caddc co caddc co cA cB cmin co cE cF cmin co caddc co
-      ci cC cD cmin co cG cC cmin co caddc co cmul co caddc co cA cE caddc co
-      cB cF caddc co cmin co ci cG cD cmin co cmul co caddc co wph cA cB cC cD
-      cE cF cG cC rmbljoin.1 rmbljoin.2 rmbljoin.3 rmbljoin.4 rmbljoin.5
-      rmbljoin.6 rmbljoin.7 rmbljoin.3 rmblorsum wph cA cB cmin co cE cF cmin
-      co caddc co cA cE caddc co cB cF caddc co cmin co ci cC cD cmin co cG cC
-      cmin co caddc co cmul co ci cG cD cmin co cmul co caddc wph cA cE caddc
-      co cB cF caddc co cmin co cA cB cmin co cE cF cmin co caddc co wph cA cE
-      cB cF rmbljoin.1 rmbljoin.5 rmbljoin.2 rmbljoin.6 addsub4d eqcomd wph cC
-      cD cmin co cG cC cmin co caddc co cG cD cmin co ci cmul wph cC cD cG
-      rmbljoin.3 rmbljoin.4 rmbljoin.7 npncan3d oveq2d oveq12d eqtrd $.
+      ci cC cD cmin co cG cC cmin co caddc co cmul co caddc cA cE caddc co cB
+      cF caddc co cmin co ci cG cD cmin co cmul co wph cA cB cC cD cE cF cG cC
+      rmbljoin.1 rmbljoin.2 rmbljoin.3 rmbljoin.4 rmbljoin.5 rmbljoin.6
+      rmbljoin.7 rmbljoin.3 rmblorsum wph cA cE caddc co cB cF caddc co cmin
+      co cA cB cmin co cE cF cmin co caddc co wph cA cE cB cF rmbljoin.1
+      rmbljoin.5 rmbljoin.2 rmbljoin.6 addsub4d eqcomd wph cC cD cmin co cG cC
+      cmin co caddc co cG cD cmin co ci cmul wph cC cD cG rmbljoin.3
+      rmbljoin.4 rmbljoin.7 npncan3d oveq2d rmts267 $.
   $( Vertical juxtaposition cancels the common horizontal edge. $)
   rmbljoinv $p |- ( ph -> ( ( ( A - B ) + ( _i x. ( C - D ) ) ) + ( ( B - E )
     + ( _i x. ( F - G ) ) ) ) = ( ( A - E ) + ( _i x. ( ( C + F ) - ( D + G )
     ) ) ) ) $=
     wph cA cB cmin co ci cC cD cmin co cmul co caddc co cB cE cmin co ci cF cG
       cmin co cmul co caddc co caddc co cA cB cmin co cB cE cmin co caddc co
-      ci cC cD cmin co cF cG cmin co caddc co cmul co caddc co cA cE cmin co
-      ci cC cF caddc co cD cG caddc co cmin co cmul co caddc co wph cA cB cC
-      cD cB cE cF cG rmbljoin.1 rmbljoin.2 rmbljoin.3 rmbljoin.4 rmbljoin.2
-      rmbljoin.5 rmbljoin.6 rmbljoin.7 rmblorsum wph cA cB cmin co cB cE cmin
-      co caddc co cA cE cmin co ci cC cD cmin co cF cG cmin co caddc co cmul
-      co ci cC cF caddc co cD cG caddc co cmin co cmul co caddc wph cA cB cE
-      rmbljoin.1 rmbljoin.2 rmbljoin.5 npncand wph cC cD cmin co cF cG cmin co
-      caddc co cC cF caddc co cD cG caddc co cmin co ci cmul wph cC cF caddc
-      co cD cG caddc co cmin co cC cD cmin co cF cG cmin co caddc co wph cC cF
-      cD cG rmbljoin.3 rmbljoin.6 rmbljoin.4 rmbljoin.7 addsub4d eqcomd oveq2d
-      oveq12d eqtrd $.
+      ci cC cD cmin co cF cG cmin co caddc co cmul co caddc cA cE cmin co ci
+      cC cF caddc co cD cG caddc co cmin co cmul co wph cA cB cC cD cB cE cF
+      cG rmbljoin.1 rmbljoin.2 rmbljoin.3 rmbljoin.4 rmbljoin.2 rmbljoin.5
+      rmbljoin.6 rmbljoin.7 rmblorsum wph cA cB cE rmbljoin.1 rmbljoin.2
+      rmbljoin.5 npncand wph cC cD cmin co cF cG cmin co caddc co cC cF caddc
+      co cD cG caddc co cmin co ci cmul wph cC cF caddc co cD cG caddc co cmin
+      co cC cD cmin co cF cG cmin co caddc co wph cC cF cD cG rmbljoin.3
+      rmbljoin.6 rmbljoin.4 rmbljoin.7 addsub4d eqcomd oveq2d rmts267 $.
 $}
 
 ${
@@ -97,22 +92,17 @@ ${
     wph cA cC cmin co ci cI cG cmin co cmul co caddc co cB cD cmin co ci cK cI
       cmin co cmul co caddc co caddc co cC cE cmin co ci cJ cH cmin co cmul co
       caddc co cD cF cmin co ci cL cJ cmin co cmul co caddc co caddc co caddc
-      co cA cB caddc co cC cD caddc co cmin co ci cK cG cmin co cmul co caddc
-      co cC cD caddc co cE cF caddc co cmin co ci cL cH cmin co cmul co caddc
-      co caddc co cA cB caddc co cE cF caddc co cmin co ci cK cL caddc co cG
-      cH caddc co cmin co cmul co caddc co wph cA cC cmin co ci cI cG cmin co
-      cmul co caddc co cB cD cmin co ci cK cI cmin co cmul co caddc co caddc
-      co cA cB caddc co cC cD caddc co cmin co ci cK cG cmin co cmul co caddc
-      co cC cE cmin co ci cJ cH cmin co cmul co caddc co cD cF cmin co ci cL
-      cJ cmin co cmul co caddc co caddc co cC cD caddc co cE cF caddc co cmin
-      co ci cL cH cmin co cmul co caddc co caddc wph cA cC cI cG cB cD cK
-      rmblquad.1 rmblquad.3 rmblquad.9 rmblquad.7 rmblquad.2 rmblquad.4
-      rmblquad.11 rmbljoinh wph cC cE cJ cH cD cF cL rmblquad.3 rmblquad.5
-      rmblquad.10 rmblquad.8 rmblquad.4 rmblquad.6 rmblquad.12 rmbljoinh
-      oveq12d wph cA cB caddc co cC cD caddc co cK cG cE cF caddc co cL cH wph
-      cA cB rmblquad.1 rmblquad.2 addcld wph cC cD rmblquad.3 rmblquad.4
-      addcld rmblquad.11 rmblquad.7 wph cE cF rmblquad.5 rmblquad.6 addcld
-      rmblquad.12 rmblquad.8 rmbljoinv eqtrd $.
+      cA cB caddc co cC cD caddc co cmin co ci cK cG cmin co cmul co caddc co
+      cC cD caddc co cE cF caddc co cmin co ci cL cH cmin co cmul co caddc co
+      cA cB caddc co cE cF caddc co cmin co ci cK cL caddc co cG cH caddc co
+      cmin co cmul co caddc co wph cA cC cI cG cB cD cK rmblquad.1 rmblquad.3
+      rmblquad.9 rmblquad.7 rmblquad.2 rmblquad.4 rmblquad.11 rmbljoinh wph cC
+      cE cJ cH cD cF cL rmblquad.3 rmblquad.5 rmblquad.10 rmblquad.8
+      rmblquad.4 rmblquad.6 rmblquad.12 rmbljoinh wph cA cB caddc co cC cD
+      caddc co cK cG cE cF caddc co cL cH wph cA cB rmblquad.1 rmblquad.2
+      addcld wph cC cD rmblquad.3 rmblquad.4 addcld rmblquad.11 rmblquad.7 wph
+      cE cF rmblquad.5 rmblquad.6 addcld rmblquad.12 rmblquad.8 rmbljoinv
+      rmrg398 $.
 $}
 
 ${
@@ -143,49 +133,42 @@ ${
   rmblfrac $p |- ( ph -> ( T x. ( R ^ 2 ) ) = ( ( ( T x. ( ( R / 2 ) ^ 2 ) ) +
     ( T x. ( ( R / 2 ) ^ 2 ) ) ) + ( ( T x. ( ( R / 2 ) ^ 2 ) ) + ( T x. ( ( R
     / 2 ) ^ 2 ) ) ) ) ) $=
-    wph cT cR c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2
+    wph cT cR c2 cexp co cmul cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp
+      co caddc co cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co caddc co
+      caddc co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co
+      cmul co caddc co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co c2
+      cexp co cmul co caddc co caddc co wph cR c2 cdiv co cR c2 cdiv co caddc
+      co c2 cexp co cR c2 cexp co cR c2 cdiv co c2 cexp co cR c2 cdiv co c2
       cexp co caddc co cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co caddc
-      co caddc co cmul co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co
-      c2 cexp co cmul co caddc co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2
-      cdiv co c2 cexp co cmul co caddc co caddc co wph cR c2 cexp co cR c2
-      cdiv co c2 cexp co cR c2 cdiv co c2 cexp co caddc co cR c2 cdiv co c2
-      cexp co cR c2 cdiv co c2 cexp co caddc co caddc co cT cmul wph cR c2
-      cdiv co cR c2 cdiv co caddc co c2 cexp co cR c2 cexp co cR c2 cdiv co c2
-      cexp co cR c2 cdiv co c2 cexp co caddc co cR c2 cdiv co c2 cexp co cR c2
-      cdiv co c2 cexp co caddc co caddc co wph cR c2 cdiv co cR c2 cdiv co
-      caddc co cR c2 cexp wph cR wph cR rmblfrac.1 rpcnd 2halvesd oveq1d wph
-      cR c2 cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i
-      c2 cc0 wne wph 2ne0 a1i divcld rmblarea eqtr3d oveq2d wph cT cR c2 cdiv
-      co c2 cexp co cR c2 cdiv co c2 cexp co caddc co cR c2 cdiv co c2 cexp co
-      cR c2 cdiv co c2 cexp co caddc co caddc co cmul co cT cR c2 cdiv co c2
-      cexp co cR c2 cdiv co c2 cexp co caddc co cmul co cT cR c2 cdiv co c2
-      cexp co cR c2 cdiv co c2 cexp co caddc co cmul co caddc co cT cR c2 cdiv
-      co c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co cmul co caddc co cT cR
-      c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co cmul co caddc
-      co caddc co wph cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co
-      caddc co cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co caddc co wph
-      cT rmblfrac.2 rpcnd wph cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp
-      co wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph
-      2cn a1i c2 cc0 wne wph 2ne0 a1i divcld sqcld wph cR c2 cdiv co wph cR c2
-      wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i
-      divcld sqcld addcld wph cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp
-      co wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph
-      2cn a1i c2 cc0 wne wph 2ne0 a1i divcld sqcld wph cR c2 cdiv co wph cR c2
-      wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i
-      divcld sqcld addcld adddid wph cT cR c2 cdiv co c2 cexp co cR c2 cdiv co
-      c2 cexp co caddc co cmul co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2
-      cdiv co c2 cexp co cmul co caddc co cT cR c2 cdiv co c2 cexp co cR c2
-      cdiv co c2 cexp co caddc co cmul co cT cR c2 cdiv co c2 cexp co cmul co
-      cT cR c2 cdiv co c2 cexp co cmul co caddc co caddc wph cT cR c2 cdiv co
-      c2 cexp co cR c2 cdiv co c2 cexp co wph cT rmblfrac.2 rpcnd wph cR c2
-      cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0
-      wne wph 2ne0 a1i divcld sqcld wph cR c2 cdiv co wph cR c2 wph cR
-      rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i divcld
-      sqcld adddid wph cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co
-      wph cT rmblfrac.2 rpcnd wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1
+      co caddc co wph cR c2 cdiv co cR c2 cdiv co caddc co cR c2 cexp wph cR
+      wph cR rmblfrac.1 rpcnd 2halvesd oveq1d wph cR c2 cdiv co wph cR c2 wph
+      cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i
+      divcld rmblarea eqtr3d wph cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2
+      cexp co caddc co cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co caddc
+      co caddc co cmul co cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co
+      caddc co cmul co cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co
+      caddc co cmul co caddc cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv
+      co c2 cexp co cmul co caddc co cT cR c2 cdiv co c2 cexp co cmul co cT cR
+      c2 cdiv co c2 cexp co cmul co caddc co wph cT cR c2 cdiv co c2 cexp co
+      cR c2 cdiv co c2 cexp co caddc co cR c2 cdiv co c2 cexp co cR c2 cdiv co
+      c2 cexp co caddc co wph cT rmblfrac.2 rpcnd wph cR c2 cdiv co c2 cexp co
+      cR c2 cdiv co c2 cexp co wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1
       rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i divcld sqcld wph cR
       c2 cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2
-      cc0 wne wph 2ne0 a1i divcld sqcld adddid oveq12d eqtrd eqtrd $.
+      cc0 wne wph 2ne0 a1i divcld sqcld addcld wph cR c2 cdiv co c2 cexp co cR
+      c2 cdiv co c2 cexp co wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1
+      rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i divcld sqcld wph cR
+      c2 cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2
+      cc0 wne wph 2ne0 a1i divcld sqcld addcld adddid wph cT cR c2 cdiv co c2
+      cexp co cR c2 cdiv co c2 cexp co wph cT rmblfrac.2 rpcnd wph cR c2 cdiv
+      co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne
+      wph 2ne0 a1i divcld sqcld wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1
+      rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i divcld sqcld adddid
+      wph cT cR c2 cdiv co c2 cexp co cR c2 cdiv co c2 cexp co wph cT
+      rmblfrac.2 rpcnd wph cR c2 cdiv co wph cR c2 wph cR rmblfrac.1 rpcnd c2
+      cc wcel wph 2cn a1i c2 cc0 wne wph 2ne0 a1i divcld sqcld wph cR c2 cdiv
+      co wph cR c2 wph cR rmblfrac.1 rpcnd c2 cc wcel wph 2cn a1i c2 cc0 wne
+      wph 2ne0 a1i divcld sqcld adddid rmts267 rmcs300 $.
 $}
 
 ${
@@ -229,21 +212,19 @@ ${
       cB rmblfour.1 rmblfour.2 addcld wph cC cD rmblfour.3 rmblfour.4 addcld
       wph cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co cmul
       co wph cT cR c2 cdiv co c2 cexp co wph cT rmblfour.6 rpred wph cR c2
-      cdiv co wph cR c2 cdiv co wph cR c2 rmblfour.5 c2 crp wcel wph 2rp a1i
-      rpdivcld rpred resqcld remulcld wph cT cR c2 cdiv co c2 cexp co wph cT
-      rmblfour.6 rpred wph cR c2 cdiv co wph cR c2 cdiv co wph cR c2
-      rmblfour.5 c2 crp wcel wph 2rp a1i rpdivcld rpred resqcld remulcld
-      readdcld wph cA cB cT cR c2 cdiv co c2 cexp co cmul co rmblfour.1
-      rmblfour.2 wph cT cR c2 cdiv co c2 cexp co wph cT rmblfour.6 rpred wph
-      cR c2 cdiv co wph cR c2 cdiv co wph cR c2 rmblfour.5 c2 crp wcel wph 2rp
-      a1i rpdivcld rpred resqcld remulcld rmblfour.7 rmblfour.8 rmblsumle wph
-      cC cD cT cR c2 cdiv co c2 cexp co cmul co rmblfour.3 rmblfour.4 wph cT
-      cR c2 cdiv co c2 cexp co wph cT rmblfour.6 rpred wph cR c2 cdiv co wph
-      cR c2 cdiv co wph cR c2 rmblfour.5 c2 crp wcel wph 2rp a1i rpdivcld
-      rpred resqcld remulcld rmblfour.9 rmblfour.10 rmblsumle rmblsumle wph cT
-      cR c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv
-      co c2 cexp co cmul co caddc co cT cR c2 cdiv co c2 cexp co cmul co cT cR
-      c2 cdiv co c2 cexp co cmul co caddc co caddc co cA cB caddc co cC cD
-      caddc co caddc co cabs cfv cle wph cR cT rmblfour.5 rmblfour.6 rmblfrac
-      breq2d mpbird $.
+      cdiv co wph cR c2 cdiv co wph cR c2 rmblfour.5 2rp rmws056 rpred resqcld
+      remulcld wph cT cR c2 cdiv co c2 cexp co wph cT rmblfour.6 rpred wph cR
+      c2 cdiv co wph cR c2 cdiv co wph cR c2 rmblfour.5 2rp rmws056 rpred
+      resqcld remulcld readdcld wph cA cB cT cR c2 cdiv co c2 cexp co cmul co
+      rmblfour.1 rmblfour.2 wph cT cR c2 cdiv co c2 cexp co wph cT rmblfour.6
+      rpred wph cR c2 cdiv co wph cR c2 cdiv co wph cR c2 rmblfour.5 2rp
+      rmws056 rpred resqcld remulcld rmblfour.7 rmblfour.8 rmblsumle wph cC cD
+      cT cR c2 cdiv co c2 cexp co cmul co rmblfour.3 rmblfour.4 wph cT cR c2
+      cdiv co c2 cexp co wph cT rmblfour.6 rpred wph cR c2 cdiv co wph cR c2
+      cdiv co wph cR c2 rmblfour.5 2rp rmws056 rpred resqcld remulcld
+      rmblfour.9 rmblfour.10 rmblsumle rmblsumle wph cT cR c2 cexp co cmul co
+      cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co cmul co
+      caddc co cT cR c2 cdiv co c2 cexp co cmul co cT cR c2 cdiv co c2 cexp co
+      cmul co caddc co caddc co cA cB caddc co cC cD caddc co caddc co cabs
+      cfv cle wph cR cT rmblfour.5 rmblfour.6 rmblfrac breq2d mpbird $.
 $}

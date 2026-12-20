@@ -1,0 +1,82 @@
+{
+  "frames_compared": 53419,
+  "axiom": 3090,
+  "theorem": 50329,
+  "added_edges": [
+    [
+      "rmext",
+      "ppf1fd"
+    ],
+    [
+      "rmmbembbh",
+      "ppf1fd"
+    ],
+    [
+      "rmmbembed",
+      "ppf1fd"
+    ],
+    [
+      "rmrtnormal",
+      "ppf1fd"
+    ]
+  ],
+  "removed_edges": [
+    [
+      "rmext",
+      "f1f"
+    ],
+    [
+      "rmmbembbh",
+      "f1f"
+    ],
+    [
+      "rmmbembbh",
+      "wf"
+    ],
+    [
+      "rmmbembed",
+      "f1f"
+    ],
+    [
+      "rmmbembed",
+      "syl"
+    ],
+    [
+      "rmmbembed",
+      "wf"
+    ],
+    [
+      "rmmbembed",
+      "wf1"
+    ],
+    [
+      "rmrtnormal",
+      "f1f"
+    ],
+    [
+      "rmrtnormal",
+      "syl"
+    ],
+    [
+      "rmrtnormal",
+      "wf"
+    ]
+  ],
+  "rmfinal_to_ppf1fd": [
+    "rmfinal",
+    "rmfromdisk",
+    "rmdiskbound",
+    "rmestconditional",
+    "rmweakconditional",
+    "rmconditional",
+    "rmembed",
+    "rmrtembedd",
+    "rmrtembedstep",
+    "rmrtnormal",
+    "ppf1fd"
+  ],
+  "parallel_imports_in_rmfinal": [
+    "ppf1fd"
+  ],
+  "upstream_edges": "unchanged"
+}

@@ -39,50 +39,59 @@ ${
       cim fveq2 eleq1d anbi12d wph vt cv vz cv cre cfv cU cU cS caddc co cicc
       co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel
       wa vt cv cc wcel vt cv cre cfv cU cU cS caddc co cicc co wcel vt cv cim
-      cfv cV cV cS caddc co cicc co wcel wa wph vt cv vz cv cre cfv cU cU cS
+      cfv cV cV cS caddc co cicc co wcel wa vt cv vz cv cre cfv cU cU cS caddc
+      co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc
+      crab wph vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim
+      cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel simpr vz vt cv cS
+      cU cV rmrtsqel rmwt063 wph vt cv vz cv cre cfv cU cU cS caddc co cicc co
+      wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel wa
+      vt cv cre cfv cX cX cR caddc co cicc co wcel vt cv cim cfv cY cY cR
+      caddc co cicc co wcel wph vt cv vz cv cre cfv cU cU cS caddc co cicc co
+      wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel wa
+      cU cU cS caddc co cicc co cX cX cR caddc co cicc co vt cv cre cfv wph cU
+      cU cS caddc co cicc co cX cX cR caddc co cicc co wss vt cv vz cv cre cfv
+      cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co
+      wcel wa vz cc crab wcel rmrtsqss.1 adantr wph vt cv vz cv cre cfv cU cU
+      cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa
+      vz cc crab wcel wa vt cv cc wcel vt cv cre cfv cU cU cS caddc co cicc co
+      wcel vt cv cim cfv cV cV cS caddc co cicc co wcel wph vt cv vz cv cre
+      cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc
+      co wcel wa vz cc crab wcel wa vt cv vz cv cre cfv cU cU cS caddc co cicc
+      co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel
+      vt cv cc wcel vt cv cre cfv cU cU cS caddc co cicc co wcel vt cv cim cfv
+      cV cV cS caddc co cicc co wcel wa wa wph vt cv vz cv cre cfv cU cU cS
       caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz
-      cc crab wcel wa vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv
-      cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel vt cv cc wcel
-      vt cv cre cfv cU cU cS caddc co cicc co wcel vt cv cim cfv cV cV cS
-      caddc co cicc co wcel wa wa wph vt cv vz cv cre cfv cU cU cS caddc co
-      cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab
-      wcel simpr vz vt cv cS cU cV rmrtsqel sylib simpld wph vt cv vz cv cre
-      cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc
-      co wcel wa vz cc crab wcel wa vt cv cre cfv cX cX cR caddc co cicc co
-      wcel vt cv cim cfv cY cY cR caddc co cicc co wcel wph vt cv vz cv cre
-      cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc
-      co wcel wa vz cc crab wcel wa cU cU cS caddc co cicc co cX cX cR caddc
-      co cicc co vt cv cre cfv wph cU cU cS caddc co cicc co cX cX cR caddc co
-      cicc co wss vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim
-      cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel rmrtsqss.1 adantr
-      wph vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV
-      cV cS caddc co cicc co wcel wa vz cc crab wcel wa vt cv cc wcel vt cv
-      cre cfv cU cU cS caddc co cicc co wcel vt cv cim cfv cV cV cS caddc co
-      cicc co wcel wph vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz
-      cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel wa vt cv vz
-      cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc
-      co cicc co wcel wa vz cc crab wcel vt cv cc wcel vt cv cre cfv cU cU cS
-      caddc co cicc co wcel vt cv cim cfv cV cV cS caddc co cicc co wcel wa wa
-      wph vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV
-      cV cS caddc co cicc co wcel wa vz cc crab wcel simpr vz vt cv cS cU cV
-      rmrtsqel sylib simprld sseldd wph vt cv vz cv cre cfv cU cU cS caddc co
-      cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab
-      wcel wa cV cV cS caddc co cicc co cY cY cR caddc co cicc co vt cv cim
-      cfv wph cV cV cS caddc co cicc co cY cY cR caddc co cicc co wss vt cv vz
-      cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc
-      co cicc co wcel wa vz cc crab wcel rmrtsqss.2 adantr wph vt cv vz cv cre
-      cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc
-      co wcel wa vz cc crab wcel wa vt cv cc wcel vt cv cre cfv cU cU cS caddc
-      co cicc co wcel vt cv cim cfv cV cV cS caddc co cicc co wcel wph vt cv
-      vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS
-      caddc co cicc co wcel wa vz cc crab wcel wa vt cv vz cv cre cfv cU cU cS
-      caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz
-      cc crab wcel vt cv cc wcel vt cv cre cfv cU cU cS caddc co cicc co wcel
-      vt cv cim cfv cV cV cS caddc co cicc co wcel wa wa wph vt cv vz cv cre
-      cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV cS caddc co cicc
-      co wcel wa vz cc crab wcel simpr vz vt cv cS cU cV rmrtsqel sylib
-      simprrd sseldd jca elrabd ex ssrdv $.
+      cc crab wcel simpr vz vt cv cS cU cV rmrtsqel sylib simprld sseldd wph
+      vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV cV
+      cS caddc co cicc co wcel wa vz cc crab wcel wa cV cV cS caddc co cicc co
+      cY cY cR caddc co cicc co vt cv cim cfv wph cV cV cS caddc co cicc co cY
+      cY cR caddc co cicc co wss vt cv vz cv cre cfv cU cU cS caddc co cicc co
+      wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel
+      rmrtsqss.2 adantr wph vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel
+      vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel wa vt cv
+      cc wcel vt cv cre cfv cU cU cS caddc co cicc co wcel vt cv cim cfv cV cV
+      cS caddc co cicc co wcel wph vt cv vz cv cre cfv cU cU cS caddc co cicc
+      co wcel vz cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel
+      wa vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz cv cim cfv cV
+      cV cS caddc co cicc co wcel wa vz cc crab wcel vt cv cc wcel vt cv cre
+      cfv cU cU cS caddc co cicc co wcel vt cv cim cfv cV cV cS caddc co cicc
+      co wcel wa wa wph vt cv vz cv cre cfv cU cU cS caddc co cicc co wcel vz
+      cv cim cfv cV cV cS caddc co cicc co wcel wa vz cc crab wcel simpr vz vt
+      cv cS cU cV rmrtsqel sylib simprrd sseldd jca elrabd ex ssrdv $.
 $}
+${
+  rmfsx384.1 $e |- ( ph -> A e. RR ) $.
+  rmfsx384.2 $e |- ( ph -> B e. RR ) $.
+  rmfsx384.3 $e |- ( ph -> A <_ C ) $.
+  rmfsx384.4 $e |- ( ph -> .|| <_ B ) $.
+  $( Shared derivation using syl2anc, jca, jca, iccss. $)
+  rmfsx384 $p |- ( ph -> ( C [,] .|| ) C_ ( A [,] B ) ) $=
+    wph cA cr wcel cB cr wcel wa cA cC cle wbr c.pa cB cle wbr wa cC c.pa cicc
+      co cA cB cicc co wss wph cA cr wcel cB cr wcel rmfsx384.1 rmfsx384.2 jca
+      wph cA cC cle wbr c.pa cB cle wbr rmfsx384.3 rmfsx384.4 jca cA cB cC
+      c.pa iccss syl2anc $.
+$}
+
 
 ${
   rmrthalfint.1 $e |- ( ph -> X e. RR ) $.
@@ -90,41 +99,30 @@ ${
   $( The lower half of a closed interval lies in that interval. $)
   rmrthalf1 $p |- ( ph -> ( X [,] ( X + ( R / 2 ) ) ) C_ ( X [,] ( X + R ) ) )
     $=
-    wph cX cr wcel cX cR caddc co cr wcel wa cX cX cle wbr cX cR c2 cdiv co
-      caddc co cX cR caddc co cle wbr wa cX cX cR c2 cdiv co caddc co cicc co
-      cX cX cR caddc co cicc co wss wph cX cr wcel cX cR caddc co cr wcel
-      rmrthalfint.1 wph cX cR rmrthalfint.1 wph cR rmrthalfint.2 rpred
-      readdcld jca wph cX cX cle wbr cX cR c2 cdiv co caddc co cX cR caddc co
-      cle wbr wph cX rmrthalfint.1 leidd wph cR c2 cdiv co cR cX wph cR c2
-      cdiv co wph cR rmrthalfint.2 rphalfcld rpred wph cR rmrthalfint.2 rpred
-      rmrthalfint.1 wph cR c2 cdiv co cR wph cR c2 cdiv co wph cR
-      rmrthalfint.2 rphalfcld rpred wph cR rmrthalfint.2 rpred wph cR
-      rmrthalfint.2 rphalfltd ltled leadd2dd jca cX cX cR caddc co cX cX cR c2
-      cdiv co caddc co iccss syl2anc $.
+    wph cX cX cR caddc co cX cX cR c2 cdiv co caddc co rmrthalfint.1 wph cX cR
+      rmrthalfint.1 rmrthalfint.2 rmut039 wph cX rmrthalfint.1 leidd wph cR c2
+      cdiv co cR cX wph cR c2 cdiv co wph cR rmrthalfint.2 rphalfcld rpred wph
+      cR rmrthalfint.2 rpred rmrthalfint.1 wph cR c2 cdiv co cR wph cR c2 cdiv
+      co wph cR rmrthalfint.2 rphalfcld rpred wph cR rmrthalfint.2 rpred wph
+      cR rmrthalfint.2 rphalfltd ltled leadd2dd rmfsx384 $.
   $( The upper half of a closed interval lies in that interval. $)
   rmrthalf2 $p |- ( ph -> ( ( X + ( R / 2 ) ) [,] ( ( X + ( R / 2 ) ) + ( R /
     2 ) ) ) C_ ( X [,] ( X + R ) ) ) $=
-    wph cX cr wcel cX cR caddc co cr wcel wa cX cX cR c2 cdiv co caddc co cle
-      wbr cX cR c2 cdiv co caddc co cR c2 cdiv co caddc co cX cR caddc co cle
-      wbr wa cX cR c2 cdiv co caddc co cX cR c2 cdiv co caddc co cR c2 cdiv co
-      caddc co cicc co cX cX cR caddc co cicc co wss wph cX cr wcel cX cR
-      caddc co cr wcel rmrthalfint.1 wph cX cR rmrthalfint.1 wph cR
-      rmrthalfint.2 rpred readdcld jca wph cX cX cR c2 cdiv co caddc co cle
-      wbr cX cR c2 cdiv co caddc co cR c2 cdiv co caddc co cX cR caddc co cle
-      wbr wph cc0 cR c2 cdiv co cle wbr cX cX cR c2 cdiv co caddc co cle wbr
-      wph cR c2 cdiv co wph cR rmrthalfint.2 rphalfcld rpge0d wph cX cR c2
-      cdiv co rmrthalfint.1 wph cR c2 cdiv co wph cR rmrthalfint.2 rphalfcld
-      rpred addge01d mpbid wph cX cR c2 cdiv co caddc co cR c2 cdiv co caddc
-      co cX cR caddc co cX cR caddc co cle wph cX cR c2 cdiv co caddc co cR c2
-      cdiv co caddc co cX cR c2 cdiv co cR c2 cdiv co caddc co caddc co cX cR
-      caddc co wph cX cR c2 cdiv co cR c2 cdiv co wph cX rmrthalfint.1 recnd
-      wph cR c2 cdiv co wph cR c2 cdiv co wph cR rmrthalfint.2 rphalfcld rpred
-      recnd wph cR c2 cdiv co wph cR c2 cdiv co wph cR rmrthalfint.2 rphalfcld
-      rpred recnd addassd wph cR c2 cdiv co cR c2 cdiv co caddc co cR cX caddc
-      wph cR wph cR wph cR rmrthalfint.2 rpred recnd 2halvesd oveq2d eqtrd wph
-      cX cR caddc co wph cX cR rmrthalfint.1 wph cR rmrthalfint.2 rpred
-      readdcld leidd eqbrtrd jca cX cX cR caddc co cX cR c2 cdiv co caddc co
-      cX cR c2 cdiv co caddc co cR c2 cdiv co caddc co iccss syl2anc $.
+    wph cX cX cR caddc co cX cR c2 cdiv co caddc co cX cR c2 cdiv co caddc co
+      cR c2 cdiv co caddc co rmrthalfint.1 wph cX cR rmrthalfint.1
+      rmrthalfint.2 rmut039 wph cc0 cR c2 cdiv co cle wbr cX cX cR c2 cdiv co
+      caddc co cle wbr wph cR c2 cdiv co wph cR rmrthalfint.2 rphalfcld rpge0d
+      wph cX cR c2 cdiv co rmrthalfint.1 wph cR c2 cdiv co wph cR
+      rmrthalfint.2 rphalfcld rpred addge01d mpbid wph cX cR c2 cdiv co caddc
+      co cR c2 cdiv co caddc co cX cR caddc co cX cR caddc co cle wph cX cR c2
+      cdiv co caddc co cR c2 cdiv co caddc co cX cR c2 cdiv co cR c2 cdiv co
+      caddc co caddc co cX cR caddc co wph cX cR c2 cdiv co cR c2 cdiv co wph
+      cX rmrthalfint.1 recnd wph cR c2 cdiv co wph cR c2 cdiv co wph cR
+      rmrthalfint.2 rphalfcld rpred recnd wph cR c2 cdiv co wph cR c2 cdiv co
+      wph cR rmrthalfint.2 rphalfcld rpred recnd addassd wph cR c2 cdiv co cR
+      c2 cdiv co caddc co cR cX caddc wph cR wph cR wph cR rmrthalfint.2 rpred
+      recnd 2halvesd oveq2d eqtrd wph cX cR caddc co wph cX cR rmrthalfint.1
+      rmrthalfint.2 rmut039 leidd eqbrtrd rmfsx384 $.
 $}
 
 ${

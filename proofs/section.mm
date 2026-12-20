@@ -39,9 +39,8 @@ ${
       cA cM rmrtsect.m divccncf syl2anc $.
   $( Function type of the coordinate change. $)
   rmrtsectf $p |- ( ph -> M : CC --> CC ) $=
-    wph cM cc cc ccncf co wcel cc cc cM wf wph vy cA cD cU cM rmrtsect.d
-      rmrtsect.m rmrtsect.u rmrtsect.a rmrtsect.n rmrtsectm cc cc cM cncff syl
-      $.
+    wph cM cc cc wph vy cA cD cU cM rmrtsect.d rmrtsect.m rmrtsect.u
+      rmrtsect.a rmrtsect.n rmrtsectm rmut148 $.
   $( The preimage of the slit plane is open. $)
   rmrtsectop $p |- ( ph -> U e. ( TopOpen ` CCfld ) ) $=
     wph cU cM ccnv cD cima ccnfld ctopn cfv rmrtsect.u wph cM ccnfld ctopn cfv
@@ -65,10 +64,9 @@ ${
       rmrtsect.a rmrtsect.n dividd eqtrd cD rmrtsect.d rmrtslit1 eqeltrdi jca
       wph cA cU wcel cA cM ccnv cD cima wcel cA cc wcel cA cM cfv cD wcel wa
       cA cU wcel cA cM ccnv cD cima wcel wb wph cU cM ccnv cD cima cA
-      rmrtsect.u eleq2i a1i wph cM cc wfn cA cM ccnv cD cima wcel cA cc wcel
-      cA cM cfv cD wcel wa wb wph cc cc cM wph vy cA cD cU cM rmrtsect.d
-      rmrtsect.m rmrtsect.u rmrtsect.a rmrtsect.n rmrtsectf ffnd cc cA cD cM
-      elpreima syl bitrd mpbird $.
+      rmrtsect.u eleq2i a1i wph cM cc cA cD cc wph vy cA cD cU cM rmrtsect.d
+      rmrtsect.m rmrtsect.u rmrtsect.a rmrtsect.n rmrtsectf rmrg238 bitrd
+      mpbird $.
   $( Zero does not belong to the neighbourhood. $)
   rmrtsectnz $p |- ( ph -> -. 0 e. U ) $=
     wph cc0 cU wcel cc0 cc wcel cc0 cM cfv cD wcel wa wph cc0 cM cfv cD wcel
@@ -79,10 +77,8 @@ ${
       eleq1d mtbird cc0 cc wcel cc0 cM cfv cD wcel simpr nsyl wph cc0 cU wcel
       cc0 cM ccnv cD cima wcel cc0 cc wcel cc0 cM cfv cD wcel wa cc0 cU wcel
       cc0 cM ccnv cD cima wcel wb wph cU cM ccnv cD cima cc0 rmrtsect.u eleq2i
-      a1i wph cM cc wfn cc0 cM ccnv cD cima wcel cc0 cc wcel cc0 cM cfv cD
-      wcel wa wb wph cc cc cM wph vy cA cD cU cM rmrtsect.d rmrtsect.m
-      rmrtsect.u rmrtsect.a rmrtsect.n rmrtsectf ffnd cc cc0 cD cM elpreima
-      syl bitrd mtbird $.
+      a1i wph cM cc cc0 cD cc wph vy cA cD cU cM rmrtsect.d rmrtsect.m
+      rmrtsect.u rmrtsect.a rmrtsect.n rmrtsectf rmrg238 bitrd mtbird $.
   $( The restricted coordinate map takes values in the slit plane. $)
   rmrtsectresf $p |- ( ph -> ( M |` U ) : U --> D ) $=
     wph cc cc cU cD cM wph vy cA cD cU cM rmrtsect.d rmrtsect.m rmrtsect.u
@@ -152,16 +148,15 @@ ${
       wph cU cD cM cU cres wf vx cv cU wcel wph vy cA cD cU cM rmrtlift.d
       rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectresf adantr wph vx
       cv cU wcel simpr fvco3d wph vx cv cU wcel wa vx cv cM cU cres cfv cD
-      csqrt wph vx cv cU wcel wa cU cD vx cv cM cU cres wph cU cD cM cU cres
-      wf vx cv cU wcel wph vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u
-      rmrtlift.a rmrtlift.n rmrtsectresf adantr wph vx cv cU wcel simpr
-      ffvelcdmd fvresd wph vx cv cU wcel wa vx cv cM cU cres cfv vx cv cA cdiv
-      co csqrt wph vx cv cU wcel wa vx cv cM cU cres cfv vx cv cM cfv vx cv cA
-      cdiv co wph vx cv cU wcel wa vx cv cU cM wph vx cv cU wcel simpr fvresd
-      wph vx cv cU wcel wa vy cA cM vx cv rmrtlift.m wph cA cc wcel vx cv cU
-      wcel rmrtlift.a adantr wph cA cc0 wne vx cv cU wcel rmrtlift.n adantr
-      wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u
-      rmrtlift.a rmrtlift.n rmrtsectss sselda rmrtquot eqtrd fveq2d 3eqtrd $.
+      csqrt wph vx cU cD cM cU cres wph vy cA cD cU cM rmrtlift.d rmrtlift.m
+      rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectresf rmts034 fvresd wph vx cv
+      cU wcel wa vx cv cM cU cres cfv vx cv cA cdiv co csqrt wph vx cv cU wcel
+      wa vx cv cM cU cres cfv vx cv cM cfv vx cv cA cdiv co wph vx cv cU wcel
+      wa vx cv cU cM wph vx cv cU wcel simpr fvresd wph vx cv cU wcel wa vy cA
+      cM vx cv rmrtlift.m wph cA cc wcel vx cv cU wcel rmrtlift.a adantr wph
+      cA cc0 wne vx cv cU wcel rmrtlift.n adantr wph cU cc vx cv wph vy cA cD
+      cU cM rmrtlift.d rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectss
+      sselda rmrtquot eqtrd fveq2d 3eqtrd $.
   $( Formula for the continuous local section. $)
   rmrtsectv $p |- ( ( ph /\ x e. U ) -> ( G ` x ) = ( ( sqrt ` A ) x. ( sqrt `
     ( x / A ) ) ) ) $=
@@ -175,59 +170,55 @@ ${
       cres ccom ccom rmrtlift.g fveq1i wph vx cv cU wcel wa cU cc vx cv vt cc
       cA csqrt cfv vt cv cmul co cmpt csqrt cD cres cM cU cres ccom wph cU cc
       csqrt cD cres cM cU cres ccom wf vx cv cU wcel wph csqrt cD cres cM cU
-      cres ccom cU cc ccncf co wcel cU cc csqrt cD cres cM cU cres ccom wf wph
-      vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n
-      rmrtsectinner cU cc csqrt cD cres cM cU cres ccom cncff syl adantr wph
-      vx cv cU wcel simpr fvco3d eqtrid wph vx cv cU wcel wa vx cv csqrt cD
-      cres cM cU cres ccom cfv vx cv cA cdiv co csqrt cfv vt cc cA csqrt cfv
-      vt cv cmul co cmpt wph vx vy vt cA cD cU cG cM rmrtlift.d rmrtlift.m
-      rmrtlift.u rmrtlift.a rmrtlift.n rmrtlift.g rmrtsectinnerv fveq2d wph vx
-      cv cU wcel wa vx cv cA cdiv co csqrt cfv cc wcel cA csqrt cfv vx cv cA
-      cdiv co csqrt cfv cmul co cc wcel vx cv cA cdiv co csqrt cfv vt cc cA
-      csqrt cfv vt cv cmul co cmpt cfv cA csqrt cfv vx cv cA cdiv co csqrt cfv
-      cmul co wceq wph vx cv cU wcel wa vx cv cA cdiv co wph vx cv cU wcel wa
-      vx cv cA wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d rmrtlift.m
-      rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectss sselda wph cA cc wcel vx cv
-      cU wcel rmrtlift.a adantr wph cA cc0 wne vx cv cU wcel rmrtlift.n adantr
-      divcld sqrtcld wph vx cv cU wcel wa cA csqrt cfv vx cv cA cdiv co csqrt
-      cfv wph cA csqrt cfv cc wcel vx cv cU wcel wph cA rmrtlift.a sqrtcld
-      adantr wph vx cv cU wcel wa vx cv cA cdiv co wph vx cv cU wcel wa vx cv
-      cA wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u
+      cres ccom cU cc wph vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u
+      rmrtlift.a rmrtlift.n rmrtsectinner rmut148 adantr wph vx cv cU wcel
+      simpr fvco3d eqtrid wph vx cv cU wcel wa vx cv csqrt cD cres cM cU cres
+      ccom cfv vx cv cA cdiv co csqrt cfv vt cc cA csqrt cfv vt cv cmul co
+      cmpt wph vx vy vt cA cD cU cG cM rmrtlift.d rmrtlift.m rmrtlift.u
+      rmrtlift.a rmrtlift.n rmrtlift.g rmrtsectinnerv fveq2d wph vx cv cU wcel
+      wa vx cv cA cdiv co csqrt cfv cc wcel cA csqrt cfv vx cv cA cdiv co
+      csqrt cfv cmul co cc wcel vx cv cA cdiv co csqrt cfv vt cc cA csqrt cfv
+      vt cv cmul co cmpt cfv cA csqrt cfv vx cv cA cdiv co csqrt cfv cmul co
+      wceq wph vx cv cU wcel wa vx cv cA cdiv co wph vx cv cU wcel wa vx cv cA
+      wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u
       rmrtlift.a rmrtlift.n rmrtsectss sselda wph cA cc wcel vx cv cU wcel
       rmrtlift.a adantr wph cA cc0 wne vx cv cU wcel rmrtlift.n adantr divcld
-      sqrtcld mulcld vt vx cv cA cdiv co csqrt cfv cA csqrt cfv vt cv cmul co
-      cA csqrt cfv vx cv cA cdiv co csqrt cfv cmul co cc cc vt cc cA csqrt cfv
-      vt cv cmul co cmpt vt cv vx cv cA cdiv co csqrt cfv cA csqrt cfv cmul
-      oveq2 vt cc cA csqrt cfv vt cv cmul co cmpt eqid fvmptg syl2anc 3eqtrd
-      $.
+      sqrtcld wph vx cU cA csqrt cfv vx cv cA cdiv co csqrt cfv wph cA
+      rmrtlift.a sqrtcld wph vx cv cU wcel wa vx cv cA cdiv co wph vx cv cU
+      wcel wa vx cv cA wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d
+      rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectss sselda wph cA cc
+      wcel vx cv cU wcel rmrtlift.a adantr wph cA cc0 wne vx cv cU wcel
+      rmrtlift.n adantr divcld sqrtcld rmctrl111 vt vx cv cA cdiv co csqrt cfv
+      cA csqrt cfv vt cv cmul co cA csqrt cfv vx cv cA cdiv co csqrt cfv cmul
+      co cc cc vt cc cA csqrt cfv vt cv cmul co cmpt vt cv vx cv cA cdiv co
+      csqrt cfv cA csqrt cfv cmul oveq2 vt cc cA csqrt cfv vt cv cmul co cmpt
+      eqid fvmptg syl2anc 3eqtrd $.
   $( Squaring the value of the local section recovers its argument. $)
   rmrtsectsq $p |- ( ( ph /\ x e. U ) -> ( ( G ` x ) ^ 2 ) = x ) $=
-    wph vx cv cU wcel wa vx cv cG cfv c2 cexp co cA csqrt cfv vx cv cA cdiv co
-      csqrt cfv cmul co c2 cexp co vx cv wph vx cv cU wcel wa vx cv cG cfv cA
-      csqrt cfv vx cv cA cdiv co csqrt cfv cmul co c2 cexp wph vx vy vt cA cD
-      cU cG cM rmrtlift.d rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n
-      rmrtlift.g rmrtsectv oveq1d wph vx cv cU wcel wa cA csqrt cfv vx cv cA
-      cdiv co csqrt cfv cmul co c2 cexp co cA csqrt cfv c2 cexp co vx cv cA
-      cdiv co csqrt cfv c2 cexp co cmul co cA vx cv cA cdiv co cmul co vx cv
-      wph vx cv cU wcel wa cA csqrt cfv vx cv cA cdiv co csqrt cfv wph cA
-      csqrt cfv cc wcel vx cv cU wcel wph cA rmrtlift.a sqrtcld adantr wph vx
-      cv cU wcel wa vx cv cA cdiv co wph vx cv cU wcel wa vx cv cA wph cU cc
-      vx cv wph vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u rmrtlift.a
-      rmrtlift.n rmrtsectss sselda wph cA cc wcel vx cv cU wcel rmrtlift.a
-      adantr wph cA cc0 wne vx cv cU wcel rmrtlift.n adantr divcld sqrtcld
-      sqmuld wph vx cv cU wcel wa cA csqrt cfv c2 cexp co cA vx cv cA cdiv co
-      csqrt cfv c2 cexp co vx cv cA cdiv co cmul wph vx cv cU wcel wa cA cc
-      wcel cA csqrt cfv c2 cexp co cA wceq wph cA cc wcel vx cv cU wcel
-      rmrtlift.a adantr cA sqrtth syl wph vx cv cU wcel wa vx cv cA cdiv co cc
-      wcel vx cv cA cdiv co csqrt cfv c2 cexp co vx cv cA cdiv co wceq wph vx
+    wph vx cv cU wcel wa vx cv cG cfv c2 cexp cA csqrt cfv vx cv cA cdiv co
+      csqrt cfv cmul co vx cv wph vx vy vt cA cD cU cG cM rmrtlift.d
+      rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtlift.g rmrtsectv wph vx
+      cv cU wcel wa cA csqrt cfv vx cv cA cdiv co csqrt cfv cmul co c2 cexp co
+      cA csqrt cfv c2 cexp co vx cv cA cdiv co csqrt cfv c2 cexp co cmul co cA
+      vx cv cA cdiv co cmul co vx cv wph vx cv cU wcel wa cA csqrt cfv vx cv
+      cA cdiv co csqrt cfv wph cA csqrt cfv cc wcel vx cv cU wcel wph cA
+      rmrtlift.a sqrtcld adantr wph vx cv cU wcel wa vx cv cA cdiv co wph vx
       cv cU wcel wa vx cv cA wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d
       rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectss sselda wph cA cc
       wcel vx cv cU wcel rmrtlift.a adantr wph cA cc0 wne vx cv cU wcel
-      rmrtlift.n adantr divcld vx cv cA cdiv co sqrtth syl oveq12d wph vx cv
-      cU wcel wa vx cv cA wph cU cc vx cv wph vy cA cD cU cM rmrtlift.d
-      rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectss sselda wph cA cc
-      wcel vx cv cU wcel rmrtlift.a adantr wph cA cc0 wne vx cv cU wcel
-      rmrtlift.n adantr divcan2d 3eqtrd eqtrd $.
+      rmrtlift.n adantr divcld sqrtcld sqmuld wph vx cv cU wcel wa cA csqrt
+      cfv c2 cexp co cA vx cv cA cdiv co csqrt cfv c2 cexp co vx cv cA cdiv co
+      cmul wph vx cv cU wcel wa cA cc wcel cA csqrt cfv c2 cexp co cA wceq wph
+      cA cc wcel vx cv cU wcel rmrtlift.a adantr cA sqrtth syl wph vx cv cU
+      wcel wa vx cv cA cdiv co cc wcel vx cv cA cdiv co csqrt cfv c2 cexp co
+      vx cv cA cdiv co wceq wph vx cv cU wcel wa vx cv cA wph cU cc vx cv wph
+      vy cA cD cU cM rmrtlift.d rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n
+      rmrtsectss sselda wph cA cc wcel vx cv cU wcel rmrtlift.a adantr wph cA
+      cc0 wne vx cv cU wcel rmrtlift.n adantr divcld vx cv cA cdiv co sqrtth
+      syl oveq12d wph vx cv cU wcel wa vx cv cA wph cU cc vx cv wph vy cA cD
+      cU cM rmrtlift.d rmrtlift.m rmrtlift.u rmrtlift.a rmrtlift.n rmrtsectss
+      sselda wph cA cc wcel vx cv cU wcel rmrtlift.a adantr wph cA cc0 wne vx
+      cv cU wcel rmrtlift.n adantr divcan2d 3eqtrd rmut248 $.
 ${
   $d x G $.
   $d x U $.

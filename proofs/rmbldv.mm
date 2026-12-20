@@ -10,15 +10,10 @@ ${
     1 x. A ) + ( D x. x ) ) ) ) $=
     wph vx vx cv c1 cA cD cc cc cc cX cc cr cc cpr wcel wph cnelprrecn a1i wph
       cX cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld
-      ctopn cfv ccnfld ctopn cfv cc crest co rmblp.op ccnfld ctopn cfv ctop
-      wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eleqtrrdi dvdmsscn sselda wph vx cv cX wcel wa 1cnd wph vx cX cc
-      cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld
-      ctopn cfv cc crest co rmblp.op ccnfld ctopn cfv ctop wcel ccnfld ctopn
-      cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv
-      eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi
-      dvmptidg rmblp.a rmblp.d rmblp.der dvmptmul $.
+      ctopn cfv ccnfld ctopn cfv cc crest co rmblp.op rmfsx033 eleqtrrdi
+      dvdmsscn sselda wph vx cv cX wcel wa 1cnd wph vx cX cc cc cr cc cpr wcel
+      wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
+      rmblp.op rmfsx033 eleqtrrdi dvmptidg rmblp.a rmblp.d rmblp.der dvmptmul $.
   $( The product is holomorphic on the same open set. $)
   rmblpdm $p |- ( ph -> dom ( CC _D ( x e. X |-> ( x x. A ) ) ) = X ) $=
     wph cc vx cX vx cv cA cmul co cmpt cdv co cdm vx cX c1 cA cmul co cD vx cv
@@ -30,11 +25,8 @@ ${
       vx cv cX wcel wa c1 cA cmul co cD vx cv cmul co wph vx cv cX wcel wa c1
       cA wph vx cv cX wcel wa 1cnd rmblp.a mulcld wph vx cv cX wcel wa cD vx
       cv rmblp.d wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn
-      a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblp.op ccnfld
-      ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq
-      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld addcld dmmptd
-      eqtrd $.
+      a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblp.op
+      rmfsx033 eleqtrrdi dvdmsscn sselda mulcld addcld dmmptd eqtrd $.
   $d x T $.
   rmblp.0 $e |- ( ph -> 0 e. X ) $.
   rmblp.t $e |- ( ph -> T e. CC ) $.
@@ -74,27 +66,17 @@ ${
       wph cnelprrecn a1i wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd
       adantr wph vx cv cX wcel wa 0cnd wph vx cX cT cc cc cr cc cpr wcel wph
       cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi wph cT rmblq.2 recnd
-      dvmptconst wph vx cv cX wcel wa cC vx cv wph cC cc wcel vx cv cX wcel
-      rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
+      rmblq.1 rmfsx033 eleqtrrdi wph cT rmblq.2 recnd dvmptconst wph vx cX cC
+      vx cv rmblq.3 wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn
+      a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1
+      rmfsx033 eleqtrrdi dvdmsscn sselda rmctrl111 wph vx cX cC c1 rmblq.3 wph
+      vx cv cX wcel wa 1cnd rmctrl111 wph vx vx cv c1 cC cc cc cX cc cr cc cpr
+      wcel wph cnelprrecn a1i wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
       cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld
-      wph vx cv cX wcel wa cC c1 wph cC cc wcel vx cv cX wcel rmblq.3 adantr
-      wph vx cv cX wcel wa 1cnd mulcld wph vx vx cv c1 cC cc cc cX cc cr cc
-      cpr wcel wph cnelprrecn a1i wph cX cc vx cv wph cc cX cc cr cc cpr wcel
-      wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda wph vx
-      cv cX wcel wa 1cnd wph vx cX cc cc cr cc cpr wcel wph cnelprrecn a1i wph
-      cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 ccnfld ctopn
-      cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld
-      ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi dvmptidg rmblq.3 dvmptcmul dvmptsub $.
+      rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda wph vx cv cX wcel wa 1cnd wph
+      vx cX cc cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv
+      ccnfld ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi dvmptidg rmblq.3
+      dvmptcmul dvmptsub $.
   $( Derivative of the affine denominator before applying the quotient rule.
     $)
   rmblddv $p |- ( ph -> ( CC _D ( x e. X |-> ( 1 - ( T x. ( C x. x ) ) ) ) ) =
@@ -102,40 +84,24 @@ ${
     wph vx c1 cc0 cT cC vx cv cmul co cmul co cT cC c1 cmul co cmul co cc cc
       cc cX cc cr cc cpr wcel wph cnelprrecn a1i wph vx cv cX wcel wa 1cnd wph
       vx cv cX wcel wa 0cnd wph vx cX c1 cc cc cr cc cpr wcel wph cnelprrecn
-      a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 ccnfld
-      ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq
-      ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi wph 1cnd dvmptconst wph vx cv cX wcel wa
-      cT cC vx cv cmul co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd
-      adantr wph vx cv cX wcel wa cC vx cv wph cC cc wcel vx cv cX wcel
-      rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
-      cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld
-      mulcld wph vx cv cX wcel wa cT cC c1 cmul co wph cT cc wcel vx cv cX
-      wcel wph cT rmblq.2 recnd adantr wph vx cv cX wcel wa cC c1 wph cC cc
-      wcel vx cv cX wcel rmblq.3 adantr wph vx cv cX wcel wa 1cnd mulcld
-      mulcld wph vx cC vx cv cmul co cC c1 cmul co cT cc cc cX cc cr cc cpr
-      wcel wph cnelprrecn a1i wph vx cv cX wcel wa cC vx cv wph cC cc wcel vx
-      cv cX wcel rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr cc cpr wcel
+      a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1
+      rmfsx033 eleqtrrdi wph 1cnd dvmptconst wph vx cX cT cC vx cv cmul co wph
+      cT rmblq.2 recnd wph vx cX cC vx cv rmblq.3 wph cX cc vx cv wph cc cX cc
+      cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn
+      cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda rmctrl111
+      rmctrl111 wph vx cX cT cC c1 cmul co wph cT rmblq.2 recnd wph vx cX cC
+      c1 rmblq.3 wph vx cv cX wcel wa 1cnd rmctrl111 rmctrl111 wph vx cC vx cv
+      cmul co cC c1 cmul co cT cc cc cX cc cr cc cpr wcel wph cnelprrecn a1i
+      wph vx cX cC vx cv rmblq.3 wph cX cc vx cv wph cc cX cc cr cc cpr wcel
       wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld
-      wph vx cv cX wcel wa cC c1 wph cC cc wcel vx cv cX wcel rmblq.3 adantr
-      wph vx cv cX wcel wa 1cnd mulcld wph vx vx cv c1 cC cc cc cX cc cr cc
-      cpr wcel wph cnelprrecn a1i wph cX cc vx cv wph cc cX cc cr cc cpr wcel
-      wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda wph vx
-      cv cX wcel wa 1cnd wph vx cX cc cc cr cc cpr wcel wph cnelprrecn a1i wph
-      cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 ccnfld ctopn
-      cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld
-      ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi dvmptidg rmblq.3 dvmptcmul wph cT
-      rmblq.2 recnd dvmptcmul dvmptsub $.
+      rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda rmctrl111 wph vx cX cC c1
+      rmblq.3 wph vx cv cX wcel wa 1cnd rmctrl111 wph vx vx cv c1 cC cc cc cX
+      cc cr cc cpr wcel wph cnelprrecn a1i wph cX cc vx cv wph cc cX cc cr cc
+      cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc
+      crest co rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda wph vx cv cX wcel wa
+      1cnd wph vx cX cc cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld
+      ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi
+      dvmptidg rmblq.3 dvmptcmul wph cT rmblq.2 recnd dvmptcmul dvmptsub $.
   $( Complex derivative of the rotated disk factor on any open set avoiding
     its pole. $)
   rmblqdv $p |- ( ph -> ( CC _D ( x e. X |-> ( ( T - ( C x. x ) ) / ( 1 - ( T
@@ -146,51 +112,37 @@ ${
       cv cmul co cmul co cmin co cc0 cT cC c1 cmul co cmul co cmin co cc cc cX
       cc cr cc cpr wcel wph cnelprrecn a1i wph vx cv cX wcel wa cT cC vx cv
       cmul co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd adantr wph vx
-      cv cX wcel wa cC vx cv wph cC cc wcel vx cv cX wcel rmblq.3 adantr wph
-      cX cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld
-      ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 ccnfld ctopn cfv ctop
-      wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eleqtrrdi dvdmsscn sselda mulcld subcld wph vx cv cX wcel wa cc0
-      cC c1 cmul co wph vx cv cX wcel wa 0cnd wph vx cv cX wcel wa cC c1 wph
-      cC cc wcel vx cv cX wcel rmblq.3 adantr wph vx cv cX wcel wa 1cnd mulcld
-      subcld wph vx cC cT cX rmblq.1 rmblq.2 rmblq.3 rmblq.nz rmblndv wph vx
-      cv cX wcel wa c1 cT cC vx cv cmul co cmul co cmin co cc cc0 wph vx cv cX
-      wcel wa c1 cT cC vx cv cmul co cmul co wph vx cv cX wcel wa 1cnd wph vx
-      cv cX wcel wa cT cC vx cv cmul co wph cT cc wcel vx cv cX wcel wph cT
-      rmblq.2 recnd adantr wph vx cv cX wcel wa cC vx cv wph cC cc wcel vx cv
-      cX wcel rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
+      cX cC vx cv rmblq.3 wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
       cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld
-      mulcld subcld rmblq.nz eldifsnd wph vx cv cX wcel wa cc0 cT cC c1 cmul
-      co cmul co wph vx cv cX wcel wa 0cnd wph vx cv cX wcel wa cT cC c1 cmul
-      co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd adantr wph vx cv cX
-      wcel wa cC c1 wph cC cc wcel vx cv cX wcel rmblq.3 adantr wph vx cv cX
-      wcel wa 1cnd mulcld mulcld subcld wph vx cC cT cX rmblq.1 rmblq.2
-      rmblq.3 rmblq.nz rmblddv dvmptdiv $.
+      rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda rmctrl111 subcld wph vx cv cX
+      wcel wa cc0 cC c1 cmul co wph vx cv cX wcel wa 0cnd wph vx cX cC c1
+      rmblq.3 wph vx cv cX wcel wa 1cnd rmctrl111 subcld wph vx cC cT cX
+      rmblq.1 rmblq.2 rmblq.3 rmblq.nz rmblndv wph vx cv cX wcel wa c1 cT cC
+      vx cv cmul co cmul co cmin co cc cc0 wph vx cv cX wcel wa c1 cT cC vx cv
+      cmul co cmul co wph vx cv cX wcel wa 1cnd wph vx cX cT cC vx cv cmul co
+      wph cT rmblq.2 recnd wph vx cX cC vx cv rmblq.3 wph cX cc vx cv wph cc
+      cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld
+      ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda
+      rmctrl111 rmctrl111 subcld rmblq.nz eldifsnd wph vx cv cX wcel wa cc0 cT
+      cC c1 cmul co cmul co wph vx cv cX wcel wa 0cnd wph vx cX cT cC c1 cmul
+      co wph cT rmblq.2 recnd wph vx cX cC c1 rmblq.3 wph vx cv cX wcel wa
+      1cnd rmctrl111 rmctrl111 subcld wph vx cC cT cX rmblq.1 rmblq.2 rmblq.3
+      rmblq.nz rmblddv dvmptdiv $.
   $( The rotated disk factor is complex wherever its denominator does not
     vanish. $)
   rmblqcl $p |- ( ( ph /\ x e. X ) -> ( ( T - ( C x. x ) ) / ( 1 - ( T x. ( C
     x. x ) ) ) ) e. CC ) $=
     wph vx cv cX wcel wa cT cC vx cv cmul co cmin co c1 cT cC vx cv cmul co
       cmul co cmin co wph vx cv cX wcel wa cT cC vx cv cmul co wph cT cc wcel
-      vx cv cX wcel wph cT rmblq.2 recnd adantr wph vx cv cX wcel wa cC vx cv
-      wph cC cc wcel vx cv cX wcel rmblq.3 adantr wph cX cc vx cv wph cc cX cc
-      cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn
-      cfv cc crest co rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc
-      crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid
-      cnfldtop ccnfld ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi
-      dvdmsscn sselda mulcld subcld wph vx cv cX wcel wa c1 cT cC vx cv cmul
-      co cmul co wph vx cv cX wcel wa 1cnd wph vx cv cX wcel wa cT cC vx cv
-      cmul co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd adantr wph vx
-      cv cX wcel wa cC vx cv wph cC cc wcel vx cv cX wcel rmblq.3 adantr wph
+      vx cv cX wcel wph cT rmblq.2 recnd adantr wph vx cX cC vx cv rmblq.3 wph
       cX cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld
-      ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 ccnfld ctopn cfv ctop
-      wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eleqtrrdi dvdmsscn sselda mulcld mulcld subcld rmblq.nz divcld $.
+      ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi
+      dvdmsscn sselda rmctrl111 subcld wph vx cv cX wcel wa c1 cT cC vx cv
+      cmul co cmul co wph vx cv cX wcel wa 1cnd wph vx cX cT cC vx cv cmul co
+      wph cT rmblq.2 recnd wph vx cX cC vx cv rmblq.3 wph cX cc vx cv wph cc
+      cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld
+      ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda
+      rmctrl111 rmctrl111 subcld rmblq.nz divcld $.
   $( The quotient rule gives a complex value at every point of that set. $)
   rmblqdcl $p |- ( ( ph /\ x e. X ) -> ( ( ( ( 0 - ( C x. 1 ) ) x. ( 1 - ( T
     x. ( C x. x ) ) ) ) - ( ( 0 - ( T x. ( C x. 1 ) ) ) x. ( T - ( C x. x ) )
@@ -202,53 +154,35 @@ ${
       cmul co cmul co cmin co cmul co cc0 cT cC c1 cmul co cmul co cmin co cT
       cC vx cv cmul co cmin co cmul co wph vx cv cX wcel wa cc0 cC c1 cmul co
       cmin co c1 cT cC vx cv cmul co cmul co cmin co wph vx cv cX wcel wa cc0
-      cC c1 cmul co wph vx cv cX wcel wa 0cnd wph vx cv cX wcel wa cC c1 wph
-      cC cc wcel vx cv cX wcel rmblq.3 adantr wph vx cv cX wcel wa 1cnd mulcld
-      subcld wph vx cv cX wcel wa c1 cT cC vx cv cmul co cmul co wph vx cv cX
-      wcel wa 1cnd wph vx cv cX wcel wa cT cC vx cv cmul co wph cT cc wcel vx
-      cv cX wcel wph cT rmblq.2 recnd adantr wph vx cv cX wcel wa cC vx cv wph
-      cC cc wcel vx cv cX wcel rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr
-      cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv
-      cc crest co rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest
-      co ccnfld ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop
-      ccnfld ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda
-      mulcld mulcld subcld mulcld wph vx cv cX wcel wa cc0 cT cC c1 cmul co
-      cmul co cmin co cT cC vx cv cmul co cmin co wph vx cv cX wcel wa cc0 cT
-      cC c1 cmul co cmul co wph vx cv cX wcel wa 0cnd wph vx cv cX wcel wa cT
-      cC c1 cmul co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd adantr
-      wph vx cv cX wcel wa cC c1 wph cC cc wcel vx cv cX wcel rmblq.3 adantr
-      wph vx cv cX wcel wa 1cnd mulcld mulcld subcld wph vx cv cX wcel wa cT
-      cC vx cv cmul co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd
-      adantr wph vx cv cX wcel wa cC vx cv wph cC cc wcel vx cv cX wcel
-      rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
-      cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld
-      subcld mulcld subcld wph vx cv cX wcel wa c1 cT cC vx cv cmul co cmul co
-      cmin co wph vx cv cX wcel wa c1 cT cC vx cv cmul co cmul co wph vx cv cX
-      wcel wa 1cnd wph vx cv cX wcel wa cT cC vx cv cmul co wph cT cc wcel vx
-      cv cX wcel wph cT rmblq.2 recnd adantr wph vx cv cX wcel wa cC vx cv wph
-      cC cc wcel vx cv cX wcel rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr
-      cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv
-      cc crest co rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest
-      co ccnfld ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop
-      ccnfld ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda
-      mulcld mulcld subcld sqcld wph vx cv cX wcel wa c1 cT cC vx cv cmul co
-      cmul co cmin co c2 cexp co cc0 wne c1 cT cC vx cv cmul co cmul co cmin
-      co cc0 wne rmblq.nz wph vx cv cX wcel wa c1 cT cC vx cv cmul co cmul co
-      cmin co cc wcel c1 cT cC vx cv cmul co cmul co cmin co c2 cexp co cc0
-      wne c1 cT cC vx cv cmul co cmul co cmin co cc0 wne wb wph vx cv cX wcel
-      wa c1 cT cC vx cv cmul co cmul co wph vx cv cX wcel wa 1cnd wph vx cv cX
-      wcel wa cT cC vx cv cmul co wph cT cc wcel vx cv cX wcel wph cT rmblq.2
-      recnd adantr wph vx cv cX wcel wa cC vx cv wph cC cc wcel vx cv cX wcel
-      rmblq.3 adantr wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph
-      cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
-      rmblq.1 ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi dvdmsscn sselda mulcld
-      mulcld subcld c1 cT cC vx cv cmul co cmul co cmin co sqne0 syl mpbird
-      divcld $.
+      cC c1 cmul co wph vx cv cX wcel wa 0cnd wph vx cX cC c1 rmblq.3 wph vx
+      cv cX wcel wa 1cnd rmctrl111 subcld wph vx cv cX wcel wa c1 cT cC vx cv
+      cmul co cmul co wph vx cv cX wcel wa 1cnd wph vx cX cT cC vx cv cmul co
+      wph cT rmblq.2 recnd wph vx cX cC vx cv rmblq.3 wph cX cc vx cv wph cc
+      cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld
+      ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda
+      rmctrl111 rmctrl111 subcld mulcld wph vx cv cX wcel wa cc0 cT cC c1 cmul
+      co cmul co cmin co cT cC vx cv cmul co cmin co wph vx cv cX wcel wa cc0
+      cT cC c1 cmul co cmul co wph vx cv cX wcel wa 0cnd wph vx cX cT cC c1
+      cmul co wph cT rmblq.2 recnd wph vx cX cC c1 rmblq.3 wph vx cv cX wcel
+      wa 1cnd rmctrl111 rmctrl111 subcld wph vx cv cX wcel wa cT cC vx cv cmul
+      co wph cT cc wcel vx cv cX wcel wph cT rmblq.2 recnd adantr wph vx cX cC
+      vx cv rmblq.3 wph cX cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn
+      a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1
+      rmfsx033 eleqtrrdi dvdmsscn sselda rmctrl111 subcld mulcld subcld wph vx
+      cv cX wcel wa c1 cT cC vx cv cmul co cmul co cmin co wph vx cv cX wcel
+      wa c1 cT cC vx cv cmul co cmul co wph vx cv cX wcel wa 1cnd wph vx cX cT
+      cC vx cv cmul co wph cT rmblq.2 recnd wph vx cX cC vx cv rmblq.3 wph cX
+      cc vx cv wph cc cX cc cr cc cpr wcel wph cnelprrecn a1i wph cX ccnfld
+      ctopn cfv ccnfld ctopn cfv cc crest co rmblq.1 rmfsx033 eleqtrrdi
+      dvdmsscn sselda rmctrl111 rmctrl111 subcld sqcld wph vx cv cX wcel wa c1
+      cT cC vx cv cmul co cmul co cmin co c2 cexp co cc0 wne c1 cT cC vx cv
+      cmul co cmul co cmin co cc0 wne c1 cT cC vx cv cmul co cmul co cmin co
+      cc wcel rmblq.nz wph vx cv cX wcel wa c1 cT cC vx cv cmul co cmul co wph
+      vx cv cX wcel wa 1cnd wph vx cX cT cC vx cv cmul co wph cT rmblq.2 recnd
+      wph vx cX cC vx cv rmblq.3 wph cX cc vx cv wph cc cX cc cr cc cpr wcel
+      wph cnelprrecn a1i wph cX ccnfld ctopn cfv ccnfld ctopn cfv cc crest co
+      rmblq.1 rmfsx033 eleqtrrdi dvdmsscn sselda rmctrl111 rmctrl111 subcld c1
+      cT cC vx cv cmul co cmul co cmin co sqne0 rmut134 divcld $.
   $( The correction is holomorphic on any open set avoiding the pole. $)
   rmblhdm $p |- ( ph -> dom ( CC _D ( x e. X |-> ( x x. ( ( T - ( C x. x ) ) /
     ( 1 - ( T x. ( C x. x ) ) ) ) ) ) ) = X ) $=
@@ -304,24 +238,23 @@ ${
       cT cr wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblfn.1 adantr
       wph cc0 cT cle wbr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblfn.2
       adantr wph cT c1 clt wbr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      rmblfn.3 adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cC vx
-      cv wph cC cc wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblfn.4
-      adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1
+      rmblfn.3 adantr wph vx cc0 c1 cabs cmin ccom cbl cfv co cC vx cv
+      rmblfn.4 wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1
       cabs cmin ccom cbl cfv co wcel vx cv cc wcel wph vx cv cc0 c1 cabs cmin
       ccom cbl cfv co wcel simpr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv rmdkbel simplbi syl mulcld
-      wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cC vx cv wph cC cc
-      wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblfn.4 adantr wph cC
-      cabs cfv c1 wceq vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblfn.5
-      adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1
-      cabs cmin ccom cbl cfv co wcel vx cv cc wcel wph vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel simpr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv rmdkbel simplbi syl wph vx
-      cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0 c1 cabs cmin ccom
-      cbl cfv co wcel vx cv cabs cfv c1 clt wbr wph vx cv cc0 c1 cabs cmin
-      ccom cbl cfv co wcel simpr vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel
-      vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv rmdkbel simprbi syl
-      rmblrtlt rmmbden $.
+      vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv rmdkbel simplbi syl
+      rmctrl111 wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa cC vx cv
+      wph cC cc wcel vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel rmblfn.4
+      adantr wph cC cabs cfv c1 wceq vx cv cc0 c1 cabs cmin ccom cbl cfv co
+      wcel rmblfn.5 adantr wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa
+      vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel vx cv cc wcel wph vx cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel simpr vx cv cc0 c1 cabs cmin ccom cbl
+      cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv rmdkbel
+      simplbi syl wph vx cv cc0 c1 cabs cmin ccom cbl cfv co wcel wa vx cv cc0
+      c1 cabs cmin ccom cbl cfv co wcel vx cv cabs cfv c1 clt wbr wph vx cv
+      cc0 c1 cabs cmin ccom cbl cfv co wcel simpr vx cv cc0 c1 cabs cmin ccom
+      cbl cfv co wcel vx cv cc wcel vx cv cabs cfv c1 clt wbr vx cv rmdkbel
+      simprbi syl rmblrtlt rmmbden $.
   $( The Blaschke correction as a function from the open unit disk into
     itself. $)
   rmblf $p |- ( ph -> ( x e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( x x. ( ( T
@@ -369,9 +302,9 @@ ${
   rmbldm $p |- ( ph -> dom ( CC _D ( x e. ( 0 ( ball ` ( abs o. - ) ) 1 ) |->
     ( x x. ( ( T - ( C x. x ) ) / ( 1 - ( T x. ( C x. x ) ) ) ) ) ) ) = ( 0 (
     ball ` ( abs o. - ) ) 1 ) ) $=
-    wph vx cC cT cc0 c1 cabs cmin ccom cbl cfv co cc0 c1 cabs cmin ccom cbl
-      cfv co ccnfld ctopn cfv wcel wph rmdkbop a1i rmblfn.1 rmblfn.4 wph vx cC
-      cT rmblfn.1 rmblfn.2 rmblfn.3 rmblfn.4 rmblfn.5 rmblfnnz rmblhdm $.
+    wph vx cC cT cc0 c1 cabs cmin ccom cbl cfv co wph rmts206 rmblfn.1
+      rmblfn.4 wph vx cC cT rmblfn.1 rmblfn.2 rmblfn.3 rmblfn.4 rmblfn.5
+      rmblfnnz rmblhdm $.
   $( Holomorphicity in the domain-inclusion form. $)
   rmblhol $p |- ( ph -> ( 0 ( ball ` ( abs o. - ) ) 1 ) C_ dom ( CC _D ( x e.
     ( 0 ( ball ` ( abs o. - ) ) 1 ) |-> ( x x. ( ( T - ( C x. x ) ) / ( 1 - (
@@ -406,18 +339,17 @@ ${
       co cdiv co cT cC cZ cmul co cmin co c1 cT cC cZ cmul co cmul co cmin co
       cdiv co cmul wph vx cv cZ wceq simpr wph vx cv cZ wceq wa cT cC vx cv
       cmul co cmin co cT cC cZ cmul co cmin co c1 cT cC vx cv cmul co cmul co
-      cmin co c1 cT cC cZ cmul co cmul co cmin co cdiv wph vx cv cZ wceq wa cC
-      vx cv cmul co cC cZ cmul co cT cmin wph vx cv cZ wceq wa vx cv cZ cC
-      cmul wph vx cv cZ wceq simpr oveq2d oveq2d wph vx cv cZ wceq wa cT cC vx
-      cv cmul co cmul co cT cC cZ cmul co cmul co c1 cmin wph vx cv cZ wceq wa
-      cC vx cv cmul co cC cZ cmul co cT cmul wph vx cv cZ wceq wa vx cv cZ cC
-      cmul wph vx cv cZ wceq simpr oveq2d oveq2d oveq2d oveq12d oveq12d
-      rmblfn.z wph cC cT cZ rmblfn.1 rmblfn.2 rmblfn.3 rmblfn.4 rmblfn.5 wph
-      cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc wcel rmblfn.z cZ cc0 c1
-      cabs cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr cZ
-      rmdkbel simplbi syl wph cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cabs
-      cfv c1 clt wbr rmblfn.z cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ cc
-      wcel cZ cabs cfv c1 clt wbr cZ rmdkbel simprbi syl rmblcl fvmptd2 $.
+      cmin cT cC cZ cmul co cmul co cdiv wph vx cv cZ wceq wa cC vx cv cmul co
+      cC cZ cmul co cT cmin wph vx cv cZ wceq wa vx cv cZ cC cmul wph vx cv cZ
+      wceq simpr oveq2d oveq2d wph vx cv cZ wceq wa cC vx cv cmul co cC cZ
+      cmul co cT cmul wph vx cv cZ wceq wa vx cv cZ cC cmul wph vx cv cZ wceq
+      simpr oveq2d oveq2d rmut143 oveq12d rmblfn.z wph cC cT cZ rmblfn.1
+      rmblfn.2 rmblfn.3 rmblfn.4 rmblfn.5 wph cZ cc0 c1 cabs cmin ccom cbl cfv
+      co wcel cZ cc wcel rmblfn.z cZ cc0 c1 cabs cmin ccom cbl cfv co wcel cZ
+      cc wcel cZ cabs cfv c1 clt wbr cZ rmdkbel simplbi syl wph cZ cc0 c1 cabs
+      cmin ccom cbl cfv co wcel cZ cabs cfv c1 clt wbr rmblfn.z cZ cc0 c1 cabs
+      cmin ccom cbl cfv co wcel cZ cc wcel cZ cabs cfv c1 clt wbr cZ rmdkbel
+      simprbi syl rmblcl fvmptd2 $.
 $}
 
 ${

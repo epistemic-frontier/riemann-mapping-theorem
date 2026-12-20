@@ -5,11 +5,8 @@ ${
     e. A |-> 0 ) ) $=
     cA ccnfld ctopn cfv wcel vw cA cc0 cc cc cr cc cpr wcel cA ccnfld ctopn
       cfv wcel cnelprrecn a1i cA ccnfld ctopn cfv wcel cA ccnfld ctopn cfv
-      ccnfld ctopn cfv cc crest co cA ccnfld ctopn cfv wcel id ccnfld ctopn
-      cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld
-      ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc
-      unicntop restid ax-mp eleqtrrdi cc0 cc wcel cA ccnfld ctopn cfv wcel 0cn
-      a1i dvmptconst $.
+      ccnfld ctopn cfv cc crest co cA ccnfld ctopn cfv wcel id rmfsx033
+      eleqtrrdi cc0 cc wcel cA ccnfld ctopn cfv wcel 0cn a1i dvmptconst $.
   rmzerof $p |- ( T. -> ( w e. A |-> 0 ) : A --> ( 0 ( ball ` ( abs o. - ) ) 1
     ) ) $=
     wtru vw cA cc0 cc0 c1 cabs cmin ccom cbl cfv co cc0 cc0 c1 cabs cmin ccom
@@ -58,18 +55,14 @@ ${
     ) $=
     wph cX cF cfv cX vw cA cc0 cmpt cfv cmin co cabs cfv cX cF cfv cabs cfv c1
       clt wph cX cF cfv cX vw cA cc0 cmpt cfv cmin co cX cF cfv cabs wph cX cF
-      cfv cX vw cA cc0 cmpt cfv cmin co cX cF cfv cc0 cmin co cX cF cfv wph cX
-      vw cA cc0 cmpt cfv cc0 cX cF cfv cmin wph cX cA wcel cX vw cA cc0 cmpt
-      cfv cc0 wceq rmzerol.x vw cA cX rmzeroval syl oveq2d wph cX cF cfv wph
-      cX cF cfv cc wcel cX cF cfv cabs cfv c1 clt wbr wph cX cF cfv cc0 c1
-      cabs cmin ccom cbl cfv co wcel cX cF cfv cc wcel cX cF cfv cabs cfv c1
-      clt wbr wa wph cA cc0 c1 cabs cmin ccom cbl cfv co cX cF wph cA cF vr
-      rmzerol.f rmbllmf rmzerol.x ffvelcdmd cX cF cfv rmdkbel sylib simpld
-      subid1d eqtrd fveq2d wph cX cF cfv cc wcel cX cF cfv cabs cfv c1 clt wbr
-      wph cX cF cfv cc0 c1 cabs cmin ccom cbl cfv co wcel cX cF cfv cc wcel cX
-      cF cfv cabs cfv c1 clt wbr wa wph cA cc0 c1 cabs cmin ccom cbl cfv co cX
-      cF wph cA cF vr rmzerol.f rmbllmf rmzerol.x ffvelcdmd cX cF cfv rmdkbel
-      sylib simprd eqbrtrd $.
+      cfv cX vw cA cc0 cmpt cfv cmin cc0 cX cF cfv wph cX cA wcel cX vw cA cc0
+      cmpt cfv cc0 wceq rmzerol.x vw cA cX rmzeroval syl wph cX cF cfv wph cX
+      cF cfv wph cA cc0 c1 cabs cmin ccom cbl cfv co cX cF wph cA cF vr
+      rmzerol.f rmbllmf rmzerol.x ffvelcdmd rmws319 subid1d rmcs300 fveq2d wph
+      cX cF cfv cc wcel cX cF cfv cabs cfv c1 clt wbr cX cF cfv cc0 c1 cabs
+      cmin ccom cbl cfv co wcel wph cA cc0 c1 cabs cmin ccom cbl cfv co cX cF
+      wph cA cF vr rmzerol.f rmbllmf rmzerol.x ffvelcdmd cX cF cfv rmdkbel
+      rmfsx066 eqbrtrd $.
   rmzerol.op $e |- ( ph -> A e. ( TopOpen ` CCfld ) ) $.
   rmzerol.c $e |- ( ph -> C e. RR+ ) $.
   rmzerol.b $e |- ( ph -> ( abs ` ( ( ( CC _D F ) ` X ) - ( ( CC _D ( w e. A
@@ -83,18 +76,15 @@ ${
       rmzerol.x sseldd ffvelcdmd abscld wph cC rmzerol.c rpred wph cX cc cF
       cdv co cfv cX cc vw cA cc0 cmpt cdv co cfv cmin co cabs cfv cC c1 cmul
       co clt wbr cX cc cF cdv co cfv cabs cfv cC clt wbr rmzerol.b wph cX cc
-      cF cdv co cfv cX cc vw cA cc0 cmpt cdv co cfv cmin co cabs cfv cX cc cF
-      cdv co cfv cabs cfv cC c1 cmul co cC clt wph cX cc cF cdv co cfv cX cc
-      vw cA cc0 cmpt cdv co cfv cmin co cX cc cF cdv co cfv cabs wph cX cc cF
-      cdv co cfv cX cc vw cA cc0 cmpt cdv co cfv cmin co cX cc cF cdv co cfv
-      cc0 cmin co cX cc cF cdv co cfv wph cX cc vw cA cc0 cmpt cdv co cfv cc0
-      cX cc cF cdv co cfv cmin wph cX cc vw cA cc0 cmpt cdv co cfv cX vw cA
-      cc0 cmpt cfv cc0 wph cX cc vw cA cc0 cmpt cdv co vw cA cc0 cmpt wph cA
-      ccnfld ctopn cfv wcel cc vw cA cc0 cmpt cdv co vw cA cc0 cmpt wceq
-      rmzerol.op vw cA rmzerod syl fveq1d wph cX cA wcel cX vw cA cc0 cmpt cfv
-      cc0 wceq rmzerol.x vw cA cX rmzeroval syl eqtrd oveq2d wph cX cc cF cdv
-      co cfv wph cc cF cdv co cdm cc cX cc cF cdv co cc cF cdv co cdm cc cc cF
-      cdv co wf wph cF dvfcn a1i wph cA cc cF cdv co cdm cX wph cA cF vr
-      rmzerol.f rmbllmhol rmzerol.x sseldd ffvelcdmd subid1d eqtrd fveq2d wph
-      cC wph cC wph cC rmzerol.c rpred recnd mulridd breq12d mpbid ltled $.
+      cF cdv co cfv cX cc vw cA cc0 cmpt cdv co cfv cmin co cabs cX cc cF cdv
+      co cfv cC c1 cmul co cC clt wph cX cc cF cdv co cfv cX cc vw cA cc0 cmpt
+      cdv co cfv cmin cc0 cX cc cF cdv co cfv wph cX cc vw cA cc0 cmpt cdv co
+      cfv cX vw cA cc0 cmpt cfv cc0 wph cX cc vw cA cc0 cmpt cdv co vw cA cc0
+      cmpt wph cA ccnfld ctopn cfv wcel cc vw cA cc0 cmpt cdv co vw cA cc0
+      cmpt wceq rmzerol.op vw cA rmzerod syl fveq1d wph cX cA wcel cX vw cA
+      cc0 cmpt cfv cc0 wceq rmzerol.x vw cA cX rmzeroval syl eqtrd wph cX cc
+      cF cdv co cfv wph cc cF cdv co cdm cc cX cc cF cdv co cc cF cdv co cdm
+      cc cc cF cdv co wf wph cF dvfcn a1i wph cA cc cF cdv co cdm cX wph cA cF
+      vr rmzerol.f rmbllmhol rmzerol.x sseldd ffvelcdmd subid1d rmcs300 wph cC
+      wph cC wph cC rmzerol.c rpred recnd mulridd rmrg379 mpbid ltled $.
 $}

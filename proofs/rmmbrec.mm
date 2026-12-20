@@ -9,6 +9,23 @@ ${
       rmmbpun.1 cC ccnfld ctopn cfv cc unicntop t1sncld sylancr cC csn ccnfld
       ctopn cfv cc unicntop cldopn syl $.
 $}
+${
+  $d A x $.
+  $d ph x $.
+  rmwt177.1 $e |- ( ph -> ( CC _D ( x e. A |-> ( B ./ ( C D .|| ) ) ) ) = ( x
+    e. A |-> ( P ./ .+ ) ) ) $.
+  rmwt177.2 $e |- ( x e. A |-> ( P ./ .+ ) ) = ( x e. A |-> ( P ./ .+ ) ) $.
+  rmwt177.3 $e |- ( ( ph /\ x e. A ) -> ( P ./ .+ ) e. .+^ ) $.
+  $( Shared derivation using sseqtrrid, ssid, eqtrd, dmeqd, dmmptd. $)
+  rmwt177 $p |- ( ph -> A C_ dom ( CC _D ( x e. A |-> ( B ./ ( C D .|| ) ) ) )
+    ) $=
+    wph cA cA cc vx cA cB cC c.pa cD co c.dv co cmpt cdv co cdm cA ssid wph cc
+      vx cA cB cC c.pa cD co c.dv co cmpt cdv co cdm vx cA cP c.pl c.dv co
+      cmpt cdm cA wph cc vx cA cB cC c.pa cD co c.dv co cmpt cdv co vx cA cP
+      c.pl c.dv co cmpt rmwt177.1 dmeqd wph vx vx cA cP c.pl c.dv co cmpt cA
+      cP c.pl c.dv co c.pd rmwt177.2 rmwt177.3 dmmptd eqtrd sseqtrrid $.
+$}
+
 
 ${
   $d x ph $.
@@ -29,33 +46,20 @@ ${
       cv cc cC csn cdif wcel wa cL vx cv cC cmin co cdiv co cc cc0 wph vx cv
       cc cC csn cdif wcel wa cL vx cv cC cmin co wph cL cc wcel vx cv cc cC
       csn cdif wcel rmmbkr.2 adantr wph vx cv cc cC csn cdif wcel wa vx cv cC
-      wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc
-      cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne
-      wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld
-      wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr subcld wph vx
-      cv cc cC csn cdif wcel wa vx cv cC wph vx cv cc cC csn cdif wcel wa vx
-      cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn
-      cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel
-      simpr vx cv cc cC eldifsn sylib simpld wph cC cc wcel vx cv cc cC csn
-      cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa vx cv cc wcel
-      vx cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn cdif wcel
-      vx cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel simpr vx cv
-      cc cC eldifsn sylib simprd subne0d divcld wph vx cv cc cC csn cdif wcel
-      wa cL vx cv cC cmin co wph cL cc wcel vx cv cc cC csn cdif wcel rmmbkr.2
-      adantr wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx cv cc cC csn
-      cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa
-      vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC
-      csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph cC cc wcel vx
-      cv cc cC csn cdif wcel rmmbkr.1 adantr subcld wph cL cc0 wne vx cv cc cC
-      csn cdif wcel rmmbkr.3 adantr wph vx cv cc cC csn cdif wcel wa vx cv cC
-      wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc
-      cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne
-      wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld
-      wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC
-      csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif
-      wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx
-      cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simprd subne0d
-      divne0d eldifsnd fmpttd $.
+      wph vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1
+      adantr subcld wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx cc cC
+      rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx
+      cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne vx cv cc cC csn
+      cdif wcel wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn
+      rmfsx066 subne0d divcld wph vx cv cc cC csn cdif wcel wa cL vx cv cC
+      cmin co wph cL cc wcel vx cv cc cC csn cdif wcel rmmbkr.2 adantr wph vx
+      cv cc cC csn cdif wcel wa vx cv cC wph vx cc cC rmts381 wph cC cc wcel
+      vx cv cc cC csn cdif wcel rmmbkr.1 adantr subcld wph cL cc0 wne vx cv cc
+      cC csn cdif wcel rmmbkr.3 adantr wph vx cv cc cC csn cdif wcel wa vx cv
+      cC wph vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel
+      rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC
+      wne vx cv cc cC csn cdif wcel wph vx cv cc cC csn cdif wcel simpr vx cv
+      cc cC eldifsn rmfsx066 subne0d divne0d eldifsnd fmpttd $.
   $( Adding C back after reciprocal scaling gives the reverse map. $)
   rmmbjf $p |- ( ph -> ( y e. ( CC \ { 0 } ) |-> ( C + ( L / y ) ) ) : ( CC \
     { 0 } ) --> ( CC \ { C } ) ) $=
@@ -63,45 +67,30 @@ ${
       cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co caddc co cc cC wph vy cv
       cc cc0 csn cdif wcel wa cC cL vy cv cdiv co wph cC cc wcel vy cv cc cc0
       csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel wa cL vy cv
-      wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cv cc
-      cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn
-      cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa
-      wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simpld
-      wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv
-      cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv
-      cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn
-      sylib simprd divcld addcld wph vy cv cc cc0 csn cdif wcel wa cC cL vy cv
-      cdiv co caddc co cC wph vy cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv
-      co wph cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv
-      cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn cdif
-      wcel rmmbkr.2 adantr wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy
-      cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel
-      vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy
-      cv cc cc0 eldifsn sylib simpld wph vy cv cc cc0 csn cdif wcel wa vy cv
-      cc wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn
-      cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel
-      simpr vy cv cc cc0 eldifsn sylib simprd divcld addcld wph cC cc wcel vy
-      cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel
-      wa cC cL vy cv cdiv co caddc co cC cmin co cL vy cv cdiv co cc0 wph vy
-      cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co wph cC cc wcel vy cv cc
-      cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel wa cL
-      vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simpld wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph
-      vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel
-      vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0
-      eldifsn sylib simprd divcld pncan2d wph vy cv cc cc0 csn cdif wcel wa cL
-      vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simpld wph cL cc0 wne vy cv cc cc0 csn cdif wcel rmmbkr.3 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simprd divne0d eqnetrd subne0ad eldifsnd fmpttd $.
+      wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cc cc0
+      rmts381 wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne vy
+      cv cc cc0 csn cdif wcel wph vy cv cc cc0 csn cdif wcel simpr vy cv cc
+      cc0 eldifsn rmfsx066 divcld addcld wph vy cv cc cc0 csn cdif wcel wa cC
+      cL vy cv cdiv co caddc co cC wph vy cv cc cc0 csn cdif wcel wa cC cL vy
+      cv cdiv co wph cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph
+      vy cv cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn
+      cdif wcel rmmbkr.2 adantr wph vy cc cc0 rmts381 wph vy cv cc cc0 csn
+      cdif wcel wa vy cv cc wcel vy cv cc0 wne vy cv cc cc0 csn cdif wcel wph
+      vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn rmfsx066 divcld
+      addcld wph cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy
+      cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co caddc co cC cmin co cL vy
+      cv cdiv co cc0 wph vy cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co wph
+      cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0
+      csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel
+      rmmbkr.2 adantr wph vy cc cc0 rmts381 wph vy cv cc cc0 csn cdif wcel wa
+      vy cv cc wcel vy cv cc0 wne vy cv cc cc0 csn cdif wcel wph vy cv cc cc0
+      csn cdif wcel simpr vy cv cc cc0 eldifsn rmfsx066 divcld pncan2d wph vy
+      cv cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn cdif
+      wcel rmmbkr.2 adantr wph vy cc cc0 rmts381 wph cL cc0 wne vy cv cc cc0
+      csn cdif wcel rmmbkr.3 adantr wph vy cv cc cc0 csn cdif wcel wa vy cv cc
+      wcel vy cv cc0 wne vy cv cc cc0 csn cdif wcel wph vy cv cc cc0 csn cdif
+      wcel simpr vy cv cc cc0 eldifsn rmfsx066 divne0d eqnetrd subne0ad
+      eldifsnd fmpttd $.
   $( The reverse map is a left inverse. $)
   rmmbjk $p |- ( ph -> ( ( y e. ( CC \ { 0 } ) |-> ( C + ( L / y ) ) ) o. ( x
     e. ( CC \ { C } ) |-> ( L / ( x - C ) ) ) ) = ( _I |` ( CC \ { C } ) ) )
@@ -118,61 +107,38 @@ ${
       cc cC csn cdif wcel wa cL vx cv cC cmin co cdiv co cc cc0 wph vx cv cc
       cC csn cdif wcel wa cL vx cv cC cmin co wph cL cc wcel vx cv cc cC csn
       cdif wcel rmmbkr.2 adantr wph vx cv cc cC csn cdif wcel wa vx cv cC wph
-      vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC
-      csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa
-      wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph
-      cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr subcld wph vx cv cc
-      cC csn cdif wcel wa vx cv cC wph vx cv cc cC csn cdif wcel wa vx cv cc
-      wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn cdif
-      wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel simpr
-      vx cv cc cC eldifsn sylib simpld wph cC cc wcel vx cv cc cC csn cdif
-      wcel rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx
-      cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx
-      cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel simpr vx cv cc
-      cC eldifsn sylib simprd subne0d divcld wph vx cv cc cC csn cdif wcel wa
-      cL vx cv cC cmin co wph cL cc wcel vx cv cc cC csn cdif wcel rmmbkr.2
-      adantr wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx cv cc cC csn
-      cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa
-      vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC
-      csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph cC cc wcel vx
-      cv cc cC csn cdif wcel rmmbkr.1 adantr subcld wph cL cc0 wne vx cv cc cC
-      csn cdif wcel rmmbkr.3 adantr wph vx cv cc cC csn cdif wcel wa vx cv cC
-      wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc
-      cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne
-      wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld
-      wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC
-      csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif
-      wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx
-      cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simprd subne0d
-      divne0d eldifsnd wph vx cc cC csn cdif cL vx cv cC cmin co cdiv co cmpt
-      eqidd wph vy cc cc0 csn cdif cC cL vy cv cdiv co caddc co cmpt eqidd vy
-      cv cL vx cv cC cmin co cdiv co wceq cL vy cv cdiv co cL cL vx cv cC cmin
-      co cdiv co cdiv co cC caddc vy cv cL vx cv cC cmin co cdiv co cL cdiv
-      oveq2 oveq2d fmptco wph vx cc cC csn cdif cC cL cL vx cv cC cmin co cdiv
-      co cdiv co caddc co vx cv wph vx cv cc cC csn cdif wcel wa cC cL cL vx
-      cv cC cmin co cdiv co cdiv co caddc co cC vx cv cC cmin co caddc co vx
-      cv wph vx cv cc cC csn cdif wcel wa cL cL vx cv cC cmin co cdiv co cdiv
-      co vx cv cC cmin co cC caddc wph vx cv cc cC csn cdif wcel wa cL vx cv
-      cC cmin co wph cL cc wcel vx cv cc cC csn cdif wcel rmmbkr.2 adantr wph
-      vx cv cc cC csn cdif wcel wa vx cv cC wph vx cv cc cC csn cdif wcel wa
-      vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC
-      csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif
-      wcel simpr vx cv cc cC eldifsn sylib simpld wph cC cc wcel vx cv cc cC
-      csn cdif wcel rmmbkr.1 adantr subcld wph cL cc0 wne vx cv cc cC csn cdif
-      wcel rmmbkr.3 adantr wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx cv
-      cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn
-      cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph
-      vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph cC
-      cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn
-      cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa
-      vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC
-      csn cdif wcel simpr vx cv cc cC eldifsn sylib simprd subne0d ddcand
-      oveq2d wph vx cv cc cC csn cdif wcel wa cC vx cv wph cC cc wcel vx cv cc
-      cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa vx cv
-      cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn
-      cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel
-      simpr vx cv cc cC eldifsn sylib simpld pncan3d eqtrd mpteq2dva eqtrd vx
-      cc cC csn cdif mptresid eqtr4di $.
+      vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1
+      adantr subcld wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx cc cC
+      rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx
+      cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne vx cv cc cC csn
+      cdif wcel wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn
+      rmfsx066 subne0d divcld wph vx cv cc cC csn cdif wcel wa cL vx cv cC
+      cmin co wph cL cc wcel vx cv cc cC csn cdif wcel rmmbkr.2 adantr wph vx
+      cv cc cC csn cdif wcel wa vx cv cC wph vx cc cC rmts381 wph cC cc wcel
+      vx cv cc cC csn cdif wcel rmmbkr.1 adantr subcld wph cL cc0 wne vx cv cc
+      cC csn cdif wcel rmmbkr.3 adantr wph vx cv cc cC csn cdif wcel wa vx cv
+      cC wph vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel
+      rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC
+      wne vx cv cc cC csn cdif wcel wph vx cv cc cC csn cdif wcel simpr vx cv
+      cc cC eldifsn rmfsx066 subne0d divne0d eldifsnd wph vx cc cC csn cdif cL
+      vx cv cC cmin co cdiv co cmpt eqidd wph vy cc cc0 csn cdif cC cL vy cv
+      cdiv co caddc co cmpt eqidd vy cv cL vx cv cC cmin co cdiv co wceq cL vy
+      cv cdiv co cL cL vx cv cC cmin co cdiv co cdiv co cC caddc vy cv cL vx
+      cv cC cmin co cdiv co cL cdiv oveq2 oveq2d fmptco wph vx cc cC csn cdif
+      cC cL cL vx cv cC cmin co cdiv co cdiv co caddc co vx cv wph vx cv cc cC
+      csn cdif wcel wa cC cL cL vx cv cC cmin co cdiv co cdiv co caddc vx cv
+      cC cmin co vx cv wph vx cv cc cC csn cdif wcel wa cL vx cv cC cmin co
+      wph cL cc wcel vx cv cc cC csn cdif wcel rmmbkr.2 adantr wph vx cv cc cC
+      csn cdif wcel wa vx cv cC wph vx cc cC rmts381 wph cC cc wcel vx cv cc
+      cC csn cdif wcel rmmbkr.1 adantr subcld wph cL cc0 wne vx cv cc cC csn
+      cdif wcel rmmbkr.3 adantr wph vx cv cc cC csn cdif wcel wa vx cv cC wph
+      vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1
+      adantr wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne vx cv
+      cc cC csn cdif wcel wph vx cv cc cC csn cdif wcel simpr vx cv cc cC
+      eldifsn rmfsx066 subne0d ddcand wph vx cv cc cC csn cdif wcel wa cC vx
+      cv wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cc cC
+      rmts381 pncan3d rmcs300 mpteq2dva eqtrd vx cc cC csn cdif mptresid
+      eqtr4di $.
   $( The reverse map is a right inverse. $)
   rmmbkj $p |- ( ph -> ( ( x e. ( CC \ { C } ) |-> ( L / ( x - C ) ) ) o. ( y
     e. ( CC \ { 0 } ) |-> ( C + ( L / y ) ) ) ) = ( _I |` ( CC \ { 0 } ) ) )
@@ -189,72 +155,48 @@ ${
       cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co caddc co cc cC wph vy cv
       cc cc0 csn cdif wcel wa cC cL vy cv cdiv co wph cC cc wcel vy cv cc cc0
       csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel wa cL vy cv
-      wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cv cc
-      cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn
-      cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa
-      wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simpld
-      wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv
-      cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv
-      cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn
-      sylib simprd divcld addcld wph vy cv cc cc0 csn cdif wcel wa cC cL vy cv
-      cdiv co caddc co cC wph vy cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv
-      co wph cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv
-      cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn cdif
-      wcel rmmbkr.2 adantr wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy
-      cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel
-      vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy
-      cv cc cc0 eldifsn sylib simpld wph vy cv cc cc0 csn cdif wcel wa vy cv
-      cc wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn
-      cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel
-      simpr vy cv cc cc0 eldifsn sylib simprd divcld addcld wph cC cc wcel vy
-      cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel
-      wa cC cL vy cv cdiv co caddc co cC cmin co cL vy cv cdiv co cc0 wph vy
-      cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co wph cC cc wcel vy cv cc
-      cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel wa cL
-      vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simpld wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph
-      vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel
-      vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0
-      eldifsn sylib simprd divcld pncan2d wph vy cv cc cc0 csn cdif wcel wa cL
-      vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simpld wph cL cc0 wne vy cv cc cc0 csn cdif wcel rmmbkr.3 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simprd divne0d eqnetrd subne0ad eldifsnd wph vy cc cc0 csn cdif cC cL vy
-      cv cdiv co caddc co cmpt eqidd wph vx cc cC csn cdif cL vx cv cC cmin co
-      cdiv co cmpt eqidd vx cv cC cL vy cv cdiv co caddc co wceq vx cv cC cmin
-      co cC cL vy cv cdiv co caddc co cC cmin co cL cdiv vx cv cC cL vy cv
-      cdiv co caddc co cC cmin oveq1 oveq2d fmptco wph vy cc cc0 csn cdif cL
-      cC cL vy cv cdiv co caddc co cC cmin co cdiv co vy cv wph vy cv cc cc0
-      csn cdif wcel wa cL cC cL vy cv cdiv co caddc co cC cmin co cdiv co cL
-      cL vy cv cdiv co cdiv co vy cv wph vy cv cc cc0 csn cdif wcel wa cC cL
-      vy cv cdiv co caddc co cC cmin co cL vy cv cdiv co cL cdiv wph vy cv cc
-      cc0 csn cdif wcel wa cC cL vy cv cdiv co wph cC cc wcel vy cv cc cc0 csn
+      wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cc cc0
+      rmts381 wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne vy
+      cv cc cc0 csn cdif wcel wph vy cv cc cc0 csn cdif wcel simpr vy cv cc
+      cc0 eldifsn rmfsx066 divcld addcld wph vy cv cc cc0 csn cdif wcel wa cC
+      cL vy cv cdiv co caddc co cC wph vy cv cc cc0 csn cdif wcel wa cC cL vy
+      cv cdiv co wph cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph
+      vy cv cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn
+      cdif wcel rmmbkr.2 adantr wph vy cc cc0 rmts381 wph vy cv cc cc0 csn
+      cdif wcel wa vy cv cc wcel vy cv cc0 wne vy cv cc cc0 csn cdif wcel wph
+      vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn rmfsx066 divcld
+      addcld wph cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy
+      cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co caddc co cC cmin co cL vy
+      cv cdiv co cc0 wph vy cv cc cc0 csn cdif wcel wa cC cL vy cv cdiv co wph
+      cC cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0
+      csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel
+      rmmbkr.2 adantr wph vy cc cc0 rmts381 wph vy cv cc cc0 csn cdif wcel wa
+      vy cv cc wcel vy cv cc0 wne vy cv cc cc0 csn cdif wcel wph vy cv cc cc0
+      csn cdif wcel simpr vy cv cc cc0 eldifsn rmfsx066 divcld pncan2d wph vy
+      cv cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy cv cc cc0 csn cdif
+      wcel rmmbkr.2 adantr wph vy cc cc0 rmts381 wph cL cc0 wne vy cv cc cc0
+      csn cdif wcel rmmbkr.3 adantr wph vy cv cc cc0 csn cdif wcel wa vy cv cc
+      wcel vy cv cc0 wne vy cv cc cc0 csn cdif wcel wph vy cv cc cc0 csn cdif
+      wcel simpr vy cv cc cc0 eldifsn rmfsx066 divne0d eqnetrd subne0ad
+      eldifsnd wph vy cc cc0 csn cdif cC cL vy cv cdiv co caddc co cmpt eqidd
+      wph vx cc cC csn cdif cL vx cv cC cmin co cdiv co cmpt eqidd vx cv cC cL
+      vy cv cdiv co caddc co wceq vx cv cC cmin co cC cL vy cv cdiv co caddc
+      co cC cmin co cL cdiv vx cv cC cL vy cv cdiv co caddc co cC cmin oveq1
+      oveq2d fmptco wph vy cc cc0 csn cdif cL cC cL vy cv cdiv co caddc co cC
+      cmin co cdiv co vy cv wph vy cv cc cc0 csn cdif wcel wa cL cC cL vy cv
+      cdiv co caddc co cC cmin co cdiv cL vy cv cdiv co vy cv wph vy cv cc cc0
+      csn cdif wcel wa cC cL vy cv cdiv co wph cC cc wcel vy cv cc cc0 csn
       cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel wa cL vy cv wph
-      cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif
-      wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy
-      cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simpld wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simprd divcld pncan2d oveq2d wph vy cv cc cc0 csn cdif wcel wa cL vy cv
-      wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cv cc
-      cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn
-      cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa
-      wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simpld
-      wph cL cc0 wne vy cv cc cc0 csn cdif wcel rmmbkr.3 adantr wph vy cv cc
-      cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn
-      cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa
-      wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simprd
-      ddcand eqtrd mpteq2dva eqtrd vy cc cc0 csn cdif mptresid eqtr4di $.
+      cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cc cc0
+      rmts381 wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne vy
+      cv cc cc0 csn cdif wcel wph vy cv cc cc0 csn cdif wcel simpr vy cv cc
+      cc0 eldifsn rmfsx066 divcld pncan2d wph vy cv cc cc0 csn cdif wcel wa cL
+      vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy
+      cc cc0 rmts381 wph cL cc0 wne vy cv cc cc0 csn cdif wcel rmmbkr.3 adantr
+      wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne vy cv cc
+      cc0 csn cdif wcel wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0
+      eldifsn rmfsx066 ddcand rmcs300 mpteq2dva eqtrd vy cc cc0 csn cdif
+      mptresid eqtr4di $.
   $( The quotient rule makes the scaled reciprocal holomorphic away from C. $)
   rmmbkh $p |- ( ph -> ( CC \ { C } ) C_ dom ( CC _D ( x e. ( CC \ { C } ) |->
     ( L / ( x - C ) ) ) ) ) $=
@@ -270,80 +212,52 @@ ${
       csn cdif wcel rmmbkr.2 adantr wph vx cv cc cC csn cdif wcel wa 0cnd wph
       vx cc cC csn cdif cL cc cc cr cc cpr wcel wph cnelprrecn a1i wph cc cC
       csn cdif ccnfld ctopn cfv ccnfld ctopn cfv cc crest co wph cC rmmbkr.1
-      rmmbpun ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld
-      ctopn cfv wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld
-      ctopn cfv ctop cc unicntop restid ax-mp eleqtrrdi rmmbkr.2 dvmptconst
-      wph vx cv cc cC csn cdif wcel wa vx cv cC cmin co cc cc0 wph vx cv cc cC
-      csn cdif wcel wa vx cv cC wph vx cv cc cC csn cdif wcel wa vx cv cc wcel
-      vx cv cC wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn cdif wcel
-      vx cv cc wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel simpr vx cv
-      cc cC eldifsn sylib simpld wph cC cc wcel vx cv cc cC csn cdif wcel
+      rmmbpun rmfsx033 eleqtrrdi rmmbkr.2 dvmptconst wph vx cv cc cC csn cdif
+      wcel wa vx cv cC cmin co cc cc0 wph vx cv cc cC csn cdif wcel wa vx cv
+      cC wph vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel
       rmmbkr.1 adantr subcld wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx
-      cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn
-      cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph
-      vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph cC
-      cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn
-      cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa
-      vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC
-      csn cdif wcel simpr vx cv cc cC eldifsn sylib simprd subne0d eldifsnd
-      wph vx cv cc cC csn cdif wcel wa c1 cc0 wph vx cv cc cC csn cdif wcel wa
-      1cnd wph vx cv cc cC csn cdif wcel wa 0cnd subcld wph vx vx cv c1 cC cc0
-      cc cc cc cc cC csn cdif cc cr cc cpr wcel wph cnelprrecn a1i wph vx cv
-      cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn
-      cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph
-      vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph vx
-      cv cc cC csn cdif wcel wa 1cnd wph vx cc cC csn cdif cc cc cr cc cpr
-      wcel wph cnelprrecn a1i wph cc cC csn cdif ccnfld ctopn cfv ccnfld ctopn
-      cfv cc crest co wph cC rmmbkr.1 rmmbpun ccnfld ctopn cfv ctop wcel
-      ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eleqtrrdi dvmptidg wph cC cc wcel vx cv cc cC csn cdif wcel
-      rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa 0cnd wph vx cc cC csn
-      cdif cC cc cc cr cc cpr wcel wph cnelprrecn a1i wph cc cC csn cdif
-      ccnfld ctopn cfv ccnfld ctopn cfv cc crest co wph cC rmmbkr.1 rmmbpun
-      ccnfld ctopn cfv ctop wcel ccnfld ctopn cfv cc crest co ccnfld ctopn cfv
-      wceq ccnfld ctopn cfv ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv
-      ctop cc unicntop restid ax-mp eleqtrrdi rmmbkr.1 dvmptconst dvmptsub
-      dvmptdiv dmeqd wph vx vx cc cC csn cdif cc0 vx cv cC cmin co cmul co c1
-      cc0 cmin co cL cmul co cmin co vx cv cC cmin co c2 cexp co cdiv co cmpt
-      cc cC csn cdif cc0 vx cv cC cmin co cmul co c1 cc0 cmin co cL cmul co
-      cmin co vx cv cC cmin co c2 cexp co cdiv co cc vx cc cC csn cdif cc0 vx
-      cv cC cmin co cmul co c1 cc0 cmin co cL cmul co cmin co vx cv cC cmin co
-      c2 cexp co cdiv co cmpt eqid wph vx cv cc cC csn cdif wcel wa cc0 vx cv
-      cC cmin co cmul co c1 cc0 cmin co cL cmul co cmin co vx cv cC cmin co c2
-      cexp co wph vx cv cc cC csn cdif wcel wa cc0 vx cv cC cmin co cmul co c1
-      cc0 cmin co cL cmul co wph vx cv cc cC csn cdif wcel wa cc0 vx cv cC
-      cmin co wph vx cv cc cC csn cdif wcel wa 0cnd wph vx cv cc cC csn cdif
-      wcel wa vx cv cC wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC
-      wne wph vx cv cc cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc
-      wcel vx cv cC wne wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC
-      eldifsn sylib simpld wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1
-      adantr subcld mulcld wph vx cv cc cC csn cdif wcel wa c1 cc0 cmin co cL
-      wph vx cv cc cC csn cdif wcel wa c1 cc0 wph vx cv cc cC csn cdif wcel wa
-      1cnd wph vx cv cc cC csn cdif wcel wa 0cnd subcld wph cL cc wcel vx cv
-      cc cC csn cdif wcel rmmbkr.2 adantr mulcld subcld wph vx cv cc cC csn
-      cdif wcel wa vx cv cC cmin co wph vx cv cc cC csn cdif wcel wa vx cv cC
+      cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr
       wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc
       cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne
-      wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld
-      wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr subcld sqcld
-      wph vx cv cc cC csn cdif wcel wa vx cv cC cmin co c2 cexp co cc0 wne vx
-      cv cC cmin co cc0 wne wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx
-      cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn
-      cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph
-      vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simpld wph cC
-      cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn
+      wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn sylib simprd
+      subne0d eldifsnd wph vx cv cc cC csn cdif wcel wa c1 cc0 wph vx cv cc cC
+      csn cdif wcel wa 1cnd wph vx cv cc cC csn cdif wcel wa 0cnd subcld wph
+      vx vx cv c1 cC cc0 cc cc cc cc cC csn cdif cc cr cc cpr wcel wph
+      cnelprrecn a1i wph vx cc cC rmts381 wph vx cv cc cC csn cdif wcel wa
+      1cnd wph vx cc cC csn cdif cc cc cr cc cpr wcel wph cnelprrecn a1i wph
+      cc cC csn cdif ccnfld ctopn cfv ccnfld ctopn cfv cc crest co wph cC
+      rmmbkr.1 rmmbpun rmfsx033 eleqtrrdi dvmptidg wph cC cc wcel vx cv cc cC
+      csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn cdif wcel wa 0cnd wph
+      vx cc cC csn cdif cC cc cc cr cc cpr wcel wph cnelprrecn a1i wph cc cC
+      csn cdif ccnfld ctopn cfv ccnfld ctopn cfv cc crest co wph cC rmmbkr.1
+      rmmbpun rmfsx033 eleqtrrdi rmmbkr.1 dvmptconst dvmptsub dvmptdiv dmeqd
+      wph vx vx cc cC csn cdif cc0 vx cv cC cmin co cmul co c1 cc0 cmin co cL
+      cmul co cmin co vx cv cC cmin co c2 cexp co cdiv co cmpt cc cC csn cdif
+      cc0 vx cv cC cmin co cmul co c1 cc0 cmin co cL cmul co cmin co vx cv cC
+      cmin co c2 cexp co cdiv co cc vx cc cC csn cdif cc0 vx cv cC cmin co
+      cmul co c1 cc0 cmin co cL cmul co cmin co vx cv cC cmin co c2 cexp co
+      cdiv co cmpt eqid wph vx cv cc cC csn cdif wcel wa cc0 vx cv cC cmin co
+      cmul co c1 cc0 cmin co cL cmul co cmin co vx cv cC cmin co c2 cexp co
+      wph vx cv cc cC csn cdif wcel wa cc0 vx cv cC cmin co cmul co c1 cc0
+      cmin co cL cmul co wph vx cv cc cC csn cdif wcel wa cc0 vx cv cC cmin co
+      wph vx cv cc cC csn cdif wcel wa 0cnd wph vx cv cc cC csn cdif wcel wa
+      vx cv cC wph vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel
+      rmmbkr.1 adantr subcld mulcld wph vx cv cc cC csn cdif wcel wa c1 cc0
+      cmin co cL wph vx cv cc cC csn cdif wcel wa c1 cc0 wph vx cv cc cC csn
+      cdif wcel wa 1cnd wph vx cv cc cC csn cdif wcel wa 0cnd subcld wph cL cc
+      wcel vx cv cc cC csn cdif wcel rmmbkr.2 adantr mulcld subcld wph vx cv
+      cc cC csn cdif wcel wa vx cv cC cmin co wph vx cv cc cC csn cdif wcel wa
+      vx cv cC wph vx cc cC rmts381 wph cC cc wcel vx cv cc cC csn cdif wcel
+      rmmbkr.1 adantr subcld sqcld wph vx cv cc cC csn cdif wcel wa vx cv cC
+      cmin co c2 cexp co cc0 wne vx cv cC cmin co cc0 wne vx cv cC cmin co cc
+      wcel wph vx cv cc cC csn cdif wcel wa vx cv cC wph vx cc cC rmts381 wph
+      cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr wph vx cv cc cC csn
       cdif wcel wa vx cv cc wcel vx cv cC wne wph vx cv cc cC csn cdif wcel wa
       vx cv cc cC csn cdif wcel vx cv cc wcel vx cv cC wne wa wph vx cv cc cC
       csn cdif wcel simpr vx cv cc cC eldifsn sylib simprd subne0d wph vx cv
-      cc cC csn cdif wcel wa vx cv cC cmin co cc wcel vx cv cC cmin co c2 cexp
-      co cc0 wne vx cv cC cmin co cc0 wne wb wph vx cv cc cC csn cdif wcel wa
-      vx cv cC wph vx cv cc cC csn cdif wcel wa vx cv cc wcel vx cv cC wne wph
-      vx cv cc cC csn cdif wcel wa vx cv cc cC csn cdif wcel vx cv cc wcel vx
-      cv cC wne wa wph vx cv cc cC csn cdif wcel simpr vx cv cc cC eldifsn
-      sylib simpld wph cC cc wcel vx cv cc cC csn cdif wcel rmmbkr.1 adantr
-      subcld vx cv cC cmin co sqne0 syl mpbird divcld dmmptd eqtrd sseqtrrid
-      $.
+      cc cC csn cdif wcel wa vx cv cC wph vx cc cC rmts381 wph cC cc wcel vx
+      cv cc cC csn cdif wcel rmmbkr.1 adantr subcld vx cv cC cmin co sqne0
+      rmut134 divcld dmmptd eqtrd sseqtrrid $.
   $( The inverse map is holomorphic away from zero. $)
   rmmbjh $p |- ( ph -> ( CC \ { 0 } ) C_ dom ( CC _D ( y e. ( CC \ { 0 } ) |->
     ( C + ( L / y ) ) ) ) ) $=
@@ -358,56 +272,37 @@ ${
       cc0 csn cdif wcel rmmbkr.1 adantr wph vy cv cc cc0 csn cdif wcel wa 0cnd
       wph vy cc cc0 csn cdif cC cc cc cr cc cpr wcel wph cnelprrecn a1i wph cc
       cc0 csn cdif ccnfld ctopn cfv ccnfld ctopn cfv cc crest co cc cc0 csn
-      cdif ccnfld ctopn cfv wcel wph cnn0opn a1i ccnfld ctopn cfv ctop wcel
-      ccnfld ctopn cfv cc crest co ccnfld ctopn cfv wceq ccnfld ctopn cfv
-      ccnfld ctopn cfv eqid cnfldtop ccnfld ctopn cfv ctop cc unicntop restid
-      ax-mp eleqtrrdi rmmbkr.1 dvmptconst wph vy cv cc cc0 csn cdif wcel wa cL
-      vy cv wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy
-      cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne
-      wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib
-      simpld wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph
-      vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel
-      vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0
-      eldifsn sylib simprd divcld wph vy cv cc cc0 csn cdif wcel wa cL vy cv
-      c2 cexp co cdiv co wph vy cv cc cc0 csn cdif wcel wa cL vy cv c2 cexp co
-      wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cv cc
-      cc0 csn cdif wcel wa vy cv wph vy cv cc cc0 csn cdif wcel wa vy cv cc
-      wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn
-      cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel
-      simpr vy cv cc cc0 eldifsn sylib simpld sqcld wph vy cv cc cc0 csn cdif
-      wcel wa vy cv c2 cexp co cc0 wne vy cv cc0 wne wph vy cv cc cc0 csn cdif
-      wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy
-      cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0
-      csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simprd wph vy cv cc cc0
-      csn cdif wcel wa vy cv cc wcel vy cv c2 cexp co cc0 wne vy cv cc0 wne wb
-      wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv
-      cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv
-      cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn
-      sylib simpld vy cv sqne0 syl mpbird divcld negcld wph cL cc wcel cc vy
-      cc cc0 csn cdif cL vy cv cdiv co cmpt cdv co vy cc cc0 csn cdif cL vy cv
-      c2 cexp co cdiv co cneg cmpt wceq rmmbkr.2 vy cL dvrec syl dvmptadd
-      dmeqd wph vy vy cc cc0 csn cdif cc0 cL vy cv c2 cexp co cdiv co cneg
-      caddc co cmpt cc cc0 csn cdif cc0 cL vy cv c2 cexp co cdiv co cneg caddc
-      co cc vy cc cc0 csn cdif cc0 cL vy cv c2 cexp co cdiv co cneg caddc co
-      cmpt eqid wph vy cv cc cc0 csn cdif wcel wa cc0 cL vy cv c2 cexp co cdiv
-      co cneg wph vy cv cc cc0 csn cdif wcel wa 0cnd wph vy cv cc cc0 csn cdif
-      wcel wa cL vy cv c2 cexp co cdiv co wph vy cv cc cc0 csn cdif wcel wa cL
-      vy cv c2 cexp co wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2
-      adantr wph vy cv cc cc0 csn cdif wcel wa vy cv wph vy cv cc cc0 csn cdif
-      wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy
-      cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0
-      csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simpld sqcld wph vy cv cc
-      cc0 csn cdif wcel wa vy cv c2 cexp co cc0 wne vy cv cc0 wne wph vy cv cc
-      cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn
+      cdif ccnfld ctopn cfv wcel wph cnn0opn a1i rmfsx033 eleqtrrdi rmmbkr.1
+      dvmptconst wph vy cv cc cc0 csn cdif wcel wa cL vy cv wph cL cc wcel vy
+      cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cc cc0 rmts381 wph vy cv
+      cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn
       cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa
       wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simprd
-      wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv c2 cexp co cc0 wne
-      vy cv cc0 wne wb wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv
-      cc0 wne wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy
-      cv cc wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv
-      cc cc0 eldifsn sylib simpld vy cv sqne0 syl mpbird divcld negcld addcld
-      dmmptd eqtrd sseqtrrid $.
+      divcld wph vy cv cc cc0 csn cdif wcel wa cL vy cv c2 cexp co cdiv co wph
+      vy cv cc cc0 csn cdif wcel wa cL vy cv c2 cexp co wph cL cc wcel vy cv
+      cc cc0 csn cdif wcel rmmbkr.2 adantr wph vy cv cc cc0 csn cdif wcel wa
+      vy cv wph vy cc cc0 rmts381 sqcld wph vy cv cc cc0 csn cdif wcel wa vy
+      cv c2 cexp co cc0 wne vy cv cc0 wne vy cv cc wcel wph vy cv cc cc0 csn
+      cdif wcel wa vy cv cc wcel vy cv cc0 wne wph vy cv cc cc0 csn cdif wcel
+      wa vy cv cc cc0 csn cdif wcel vy cv cc wcel vy cv cc0 wne wa wph vy cv
+      cc cc0 csn cdif wcel simpr vy cv cc cc0 eldifsn sylib simprd wph vy cc
+      cc0 rmts381 vy cv sqne0 rmut134 divcld negcld wph cL cc wcel cc vy cc
+      cc0 csn cdif cL vy cv cdiv co cmpt cdv co vy cc cc0 csn cdif cL vy cv c2
+      cexp co cdiv co cneg cmpt wceq rmmbkr.2 vy cL dvrec syl dvmptadd dmeqd
+      wph vy vy cc cc0 csn cdif cc0 cL vy cv c2 cexp co cdiv co cneg caddc co
+      cmpt cc cc0 csn cdif cc0 cL vy cv c2 cexp co cdiv co cneg caddc co cc vy
+      cc cc0 csn cdif cc0 cL vy cv c2 cexp co cdiv co cneg caddc co cmpt eqid
+      wph vy cv cc cc0 csn cdif wcel wa cc0 cL vy cv c2 cexp co cdiv co cneg
+      wph vy cv cc cc0 csn cdif wcel wa 0cnd wph vy cv cc cc0 csn cdif wcel wa
+      cL vy cv c2 cexp co cdiv co wph vy cv cc cc0 csn cdif wcel wa cL vy cv
+      c2 cexp co wph cL cc wcel vy cv cc cc0 csn cdif wcel rmmbkr.2 adantr wph
+      vy cv cc cc0 csn cdif wcel wa vy cv wph vy cc cc0 rmts381 sqcld wph vy
+      cv cc cc0 csn cdif wcel wa vy cv c2 cexp co cc0 wne vy cv cc0 wne vy cv
+      cc wcel wph vy cv cc cc0 csn cdif wcel wa vy cv cc wcel vy cv cc0 wne
+      wph vy cv cc cc0 csn cdif wcel wa vy cv cc cc0 csn cdif wcel vy cv cc
+      wcel vy cv cc0 wne wa wph vy cv cc cc0 csn cdif wcel simpr vy cv cc cc0
+      eldifsn sylib simprd wph vy cc cc0 rmts381 vy cv sqne0 rmut134 divcld
+      negcld addcld dmmptd eqtrd sseqtrrid $.
   $( A translated and scaled reciprocal is biholomorphic between the punctured
     planes. $)
   rmmbkbh $p |- ( ph -> ( ( x e. ( CC \ { C } ) |-> ( L / ( x - C ) ) ) : ( CC

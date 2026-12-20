@@ -12,14 +12,14 @@ ${
       wceq rmdiagtail.2 cU cint c0 wne wn cU cint c0 wceq wb wph cU cint c0
       nne a1i mpbird wph c1 cN cfz co cU wcel cU cint c0 wne wph c1 cN cfz co
       cU wcel wa cU cn cfil cfv wcel c1 cN cfz co cU wcel c1 cN cfz co cfn
-      wcel cU cint c0 wne wph cU cn cfil cfv wcel c1 cN cfz co cU wcel wph cU
-      cn cufil cfv wcel cU cn cfil cfv wcel rmdiagtail.1 cU cn ufilfil syl
-      adantr wph c1 cN cfz co cU wcel simpr wph c1 cN cfz co cfn wcel c1 cN
-      cfz co cU wcel wph c1 cN fzfid adantr c1 cN cfz co cU cn filfinnfr
-      syl3anc ex mtod wph cU cn cufil cfv wcel c1 cN cfz co cn wss c1 cN cfz
-      co cU wcel wn cn c1 cN cfz co cdif cU wcel wb rmdiagtail.1 wph c1 cn
-      wcel c1 cN cfz co cn wss c1 cn wcel wph 1nn a1i c1 cN fzssnn syl c1 cN
-      cfz co cU cn ufilb syl2anc mpbid eqeltrrd $.
+      wcel cU cint c0 wne wph cU cn cfil cfv wcel c1 cN cfz co cU wcel cU cn
+      cufil cfv wcel rmdiagtail.1 cU cn ufilfil rmctrl088 wph c1 cN cfz co cU
+      wcel simpr wph c1 cN cfz co cfn wcel c1 cN cfz co cU wcel wph c1 cN
+      fzfid adantr c1 cN cfz co cU cn filfinnfr syl3anc ex mtod wph cU cn
+      cufil cfv wcel c1 cN cfz co cn wss c1 cN cfz co cU wcel wn cn c1 cN cfz
+      co cdif cU wcel wb rmdiagtail.1 wph c1 cn wcel c1 cN cfz co cn wss c1 cn
+      wcel wph 1nn a1i c1 cN fzssnn syl c1 cN cfz co cU cn ufilb syl2anc mpbid
+      eqeltrrd $.
 $}
 
 ${
@@ -256,9 +256,9 @@ ${
       c1 caddc co cK vn cv cN wceq vn cv cN c1 caddc vn cv cN wceq id oveq1d
       fveq2d vn cv cN wceq vn cv cN vn cv cK cfv cN cK cfv vi vj cn cn vj cv
       c1 caddc co cuz cfv cH c1 vi cv cfz co cima cint cin cmpo vn cv cN wceq
-      id vn cv cN wceq vn cv cN cK vn cv cN wceq id fveq2d oveq12d eleq12d
-      rspcv syl mpd wph vi vj cH cN cK cfv cN rmdiagelem.3 wph cn cn cN cK
-      rmdiagelem.1 rmdiagelem.3 ffvelcdmd rmdiagstep eleqtrd elin2d $.
+      id vn cN cK rmfsx038 oveq12d eleq12d rspcv syl mpd wph vi vj cH cN cK
+      cfv cN rmdiagelem.3 wph cn cn cN cK rmdiagelem.1 rmdiagelem.3 ffvelcdmd
+      rmdiagstep eleqtrd elin2d $.
 $}
 
 ${
@@ -342,21 +342,28 @@ ${
     $=
     wph vm cv cK cfv cS wcel vm vt cv cuz cfv wral vm cv cK cfv cS wcel vm cT
       c1 caddc co cuz cfv wral vt cT c1 caddc co cn vt cv cT c1 caddc co wceq
-      vm cv cK cfv cS wcel vm vt cv cuz cfv cT c1 caddc co cuz cfv vt cv cT c1
-      caddc co wceq vt cv cT c1 caddc co cuz vt cv cT c1 caddc co wceq id
-      fveq2d raleqdv wph cT rmdiagevent.4 peano2nnd wph vm cv cK cfv cS wcel
-      vm cT c1 caddc co cuz cfv wph vm cv cT c1 caddc co cuz cfv wcel wa vm cv
-      cK cfv cT cH cfv cS wph vm cv cT c1 caddc co cuz cfv wcel wa cT cU vi vj
-      vn cH cK vm cv wph cn cU cH wf vm cv cT c1 caddc co cuz cfv wcel
-      rmdiagevent.1 adantr wph cn cn cK wf vm cv cT c1 caddc co cuz cfv wcel
-      rmdiagevent.2 adantr wph vn cv c1 caddc co cK cfv vn cv vn cv cK cfv vi
-      vj cn cn vj cv c1 caddc co cuz cfv cH c1 vi cv cfz co cima cint cin cmpo
-      co wcel vn cn wral vm cv cT c1 caddc co cuz cfv wcel rmdiagevent.3
-      adantr wph cT cn wcel vm cv cT c1 caddc co cuz cfv wcel rmdiagevent.4
-      adantr wph vm cv cT c1 caddc co cuz cfv wcel simpr rmdiagthrough wph cS
-      cT cH cfv wceq vm cv cT c1 caddc co cuz cfv wcel rmdiagevent.5 adantr
-      eleqtrrd ralrimiva rspcedvdw $.
+      vm cv cK cfv cS wcel vm vt cv cuz cfv cT c1 caddc co cuz cfv vt cT c1
+      caddc co cuz rmfsx038 raleqdv wph cT rmdiagevent.4 peano2nnd wph vm cv
+      cK cfv cS wcel vm cT c1 caddc co cuz cfv wph vm cv cT c1 caddc co cuz
+      cfv wcel wa vm cv cK cfv cT cH cfv cS wph vm cv cT c1 caddc co cuz cfv
+      wcel wa cT cU vi vj vn cH cK vm cv wph cn cU cH wf vm cv cT c1 caddc co
+      cuz cfv wcel rmdiagevent.1 adantr wph cn cn cK wf vm cv cT c1 caddc co
+      cuz cfv wcel rmdiagevent.2 adantr wph vn cv c1 caddc co cK cfv vn cv vn
+      cv cK cfv vi vj cn cn vj cv c1 caddc co cuz cfv cH c1 vi cv cfz co cima
+      cint cin cmpo co wcel vn cn wral vm cv cT c1 caddc co cuz cfv wcel
+      rmdiagevent.3 adantr wph cT cn wcel vm cv cT c1 caddc co cuz cfv wcel
+      rmdiagevent.4 adantr wph vm cv cT c1 caddc co cuz cfv wcel simpr
+      rmdiagthrough wph cS cT cH cfv wceq vm cv cT c1 caddc co cuz cfv wcel
+      rmdiagevent.5 adantr eleqtrrd ralrimiva rspcedvdw $.
 $}
+${
+  rmrg336.1 $e |- ( ph -> ( ta /\ et /\ ch ) ) $.
+  $( Shared derivation using adantr, adantr, simp3d. $)
+  rmrg336 $p |- ( ( ( ph /\ ps ) /\ th ) -> ch ) $=
+    wph wps wa wch wth wph wch wps wph wta wet wch rmrg336.1 simp3d adantr
+      adantr $.
+$}
+
 
 ${
   $d i j n t m s a $.
@@ -430,20 +437,15 @@ ${
       cK wf c1 cK cfv c1 wceq vn cv c1 caddc co cK cfv vn cv vn cv cK cfv vi
       vj cn cn vj cv c1 caddc co cuz cfv cH c1 vi cv cfz co cima cint cin cmpo
       co wcel vn cn wral rmdiagfollow.3 simp1d adantr adantr wph vs cv cE wcel
-      wa vn cv c1 caddc co cK cfv vn cv vn cv cK cfv vi vj cn cn vj cv c1
-      caddc co cuz cfv cH c1 vi cv cfz co cima cint cin cmpo co wcel vn cn
-      wral va cv cn wcel vs cv va cv cH cfv wceq wa wph vn cv c1 caddc co cK
-      cfv vn cv vn cv cK cfv vi vj cn cn vj cv c1 caddc co cuz cfv cH c1 vi cv
-      cfz co cima cint cin cmpo co wcel vn cn wral vs cv cE wcel wph cn cn cK
-      wf c1 cK cfv c1 wceq vn cv c1 caddc co cK cfv vn cv vn cv cK cfv vi vj
-      cn cn vj cv c1 caddc co cuz cfv cH c1 vi cv cfz co cima cint cin cmpo co
-      wcel vn cn wral rmdiagfollow.3 simp3d adantr adantr wph vs cv cE wcel wa
-      va cv cn wcel vs cv va cv cH cfv wceq wa wa va cv cn wcel vs cv va cv cH
-      cfv wceq wph vs cv cE wcel wa va cv cn wcel vs cv va cv cH cfv wceq wa
-      simpr simpld wph vs cv cE wcel wa va cv cn wcel vs cv va cv cH cfv wceq
-      wa wa va cv cn wcel vs cv va cv cH cfv wceq wph vs cv cE wcel wa va cv
-      cn wcel vs cv va cv cH cfv wceq wa simpr simprd rmdiagevent rexlimddv
-      ralrimiva 3jca $.
+      vn cv c1 caddc co cK cfv vn cv vn cv cK cfv vi vj cn cn vj cv c1 caddc
+      co cuz cfv cH c1 vi cv cfz co cima cint cin cmpo co wcel vn cn wral va
+      cv cn wcel vs cv va cv cH cfv wceq wa cn cn cK wf c1 cK cfv c1 wceq
+      rmdiagfollow.3 rmrg336 wph vs cv cE wcel wa va cv cn wcel vs cv va cv cH
+      cfv wceq wa wa va cv cn wcel vs cv va cv cH cfv wceq wph vs cv cE wcel
+      wa va cv cn wcel vs cv va cv cH cfv wceq wa simpr simpld wph vs cv cE
+      wcel wa va cv cn wcel vs cv va cv cH cfv wceq wa wa va cv cn wcel vs cv
+      va cv cH cfv wceq wph vs cv cE wcel wa va cv cn wcel vs cv va cv cH cfv
+      wceq wa simpr simprd rmdiagevent rexlimddv ralrimiva 3jca $.
 $}
 
 ${
@@ -503,40 +505,40 @@ ${
       cE cn csn cun vh cv wf wph cn cE cn csn cun vh cv wfo simpr cn cE cn csn
       cun vh cv fof syl wph cn cE cn csn cun vh cv wfo wa cE cn csn cU wph cE
       cU wss cn cE cn csn cun vh cv wfo rmdiagpick.3 adantr wph cn cE cn csn
-      cun vh cv wfo wa cn cU wph cn cU wcel cn cE cn csn cun vh cv wfo wph cU
-      cn cfil cfv wcel cn cU wcel wph cU cn cufil cfv wcel cU cn cfil cfv wcel
-      rmdiagpick.1 cU cn ufilfil syl cU cn filtop syl adantr snssd unssd fssd
-      rmdiagdc wph cn cE cn csn cun vh cv wfo wa cn cn vk cv wf c1 vk cv cfv
-      c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj
-      cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co wcel
-      vn cn wral w3a cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv
-      cfv c1 caddc co cuz cfv wcel vn cn wral vm cv vk cv cfv vs cv wcel vm vt
-      cv cuz cfv wral vt cn wrex vs cE wral w3a vk wph cn cE cn csn cun vh cv
-      wfo wa cn cn vk cv wf c1 vk cv cfv c1 wceq vn cv c1 caddc co vk cv cfv
-      vn cv vn cv vk cv cfv vi vj cn cn vj cv c1 caddc co cuz cfv vh cv c1 vi
-      cv cfz co cima cint cin cmpo co wcel vn cn wral w3a cn cn vk cv wf vn cv
-      c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn
-      wral vm cv vk cv cfv vs cv wcel vm vt cv cuz cfv wral vt cn wrex vs cE
-      wral w3a wph cn cE cn csn cun vh cv wfo wa cn cn vk cv wf c1 vk cv cfv
-      c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj
-      cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co wcel
-      vn cn wral w3a wa vt cU vi vj vm vn cE vh cv vk cv vs wph cn cE cn csn
-      cun vh cv wfo wa cE cU wss cn cn vk cv wf c1 vk cv cfv c1 wceq vn cv c1
+      cun vh cv wfo wa cn cU wph cn cU wcel cn cE cn csn cun vh cv wfo cU cn
+      cfil cfv wcel wph cU cn cufil cfv wcel cU cn cfil cfv wcel rmdiagpick.1
+      cU cn ufilfil syl cU cn filtop rmctrl088 snssd unssd fssd rmdiagdc wph
+      cn cE cn csn cun vh cv wfo wa cn cn vk cv wf c1 vk cv cfv c1 wceq vn cv
+      c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj cv c1 caddc
+      co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co wcel vn cn wral
+      w3a cn cn vk cv wf vn cv c1 caddc co vk cv cfv vn cv vk cv cfv c1 caddc
+      co cuz cfv wcel vn cn wral vm cv vk cv cfv vs cv wcel vm vt cv cuz cfv
+      wral vt cn wrex vs cE wral w3a vk wph cn cE cn csn cun vh cv wfo wa cn
+      cn vk cv wf c1 vk cv cfv c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv
+      vk cv cfv vi vj cn cn vj cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co
+      cima cint cin cmpo co wcel vn cn wral w3a cn cn vk cv wf vn cv c1 caddc
+      co vk cv cfv vn cv vk cv cfv c1 caddc co cuz cfv wcel vn cn wral vm cv
+      vk cv cfv vs cv wcel vm vt cv cuz cfv wral vt cn wrex vs cE wral w3a wph
+      cn cE cn csn cun vh cv wfo wa cn cn vk cv wf c1 vk cv cfv c1 wceq vn cv
+      c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj cv c1 caddc
+      co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co wcel vn cn wral
+      w3a wa vt cU vi vj vm vn cE vh cv vk cv vs wph cn cE cn csn cun vh cv
+      wfo wa cE cU wss cn cn vk cv wf c1 vk cv cfv c1 wceq vn cv c1 caddc co
+      vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj cv c1 caddc co cuz cfv vh
+      cv c1 vi cv cfz co cima cint cin cmpo co wcel vn cn wral w3a wph cE cU
+      wss cn cE cn csn cun vh cv wfo rmdiagpick.3 adantr adantr wph cn cE cn
+      csn cun vh cv wfo wa cn cE cn csn cun vh cv wfo cn cn vk cv wf c1 vk cv
+      cfv c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn
+      cn vj cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co
+      wcel vn cn wral w3a wph cn cE cn csn cun vh cv wfo simpr adantr wph cn
+      cE cn csn cun vh cv wfo wa cn cn vk cv wf c1 vk cv cfv c1 wceq vn cv c1
       caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj cv c1 caddc co
       cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co wcel vn cn wral w3a
-      wph cE cU wss cn cE cn csn cun vh cv wfo rmdiagpick.3 adantr adantr wph
-      cn cE cn csn cun vh cv wfo wa cn cE cn csn cun vh cv wfo cn cn vk cv wf
-      c1 vk cv cfv c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv cfv
-      vi vj cn cn vj cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima cint
-      cin cmpo co wcel vn cn wral w3a wph cn cE cn csn cun vh cv wfo simpr
-      adantr wph cn cE cn csn cun vh cv wfo wa cn cn vk cv wf c1 vk cv cfv c1
-      wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj cn cn vj cv
-      c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo co wcel vn
-      cn wral w3a simpr wph cn cE cn csn cun vh cv wfo wa cn cU wcel cn cn vk
-      cv wf c1 vk cv cfv c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv
-      cfv vi vj cn cn vj cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima
-      cint cin cmpo co wcel vn cn wral w3a wph cn cU wcel cn cE cn csn cun vh
-      cv wfo wph cU cn cfil cfv wcel cn cU wcel wph cU cn cufil cfv wcel cU cn
-      cfil cfv wcel rmdiagpick.1 cU cn ufilfil syl cU cn filtop syl adantr
-      adantr rmdiagfollow ex eximdv mpd exlimddv $.
+      simpr wph cn cE cn csn cun vh cv wfo wa cn cU wcel cn cn vk cv wf c1 vk
+      cv cfv c1 wceq vn cv c1 caddc co vk cv cfv vn cv vn cv vk cv cfv vi vj
+      cn cn vj cv c1 caddc co cuz cfv vh cv c1 vi cv cfz co cima cint cin cmpo
+      co wcel vn cn wral w3a wph cn cU wcel cn cE cn csn cun vh cv wfo cU cn
+      cfil cfv wcel wph cU cn cufil cfv wcel cU cn cfil cfv wcel rmdiagpick.1
+      cU cn ufilfil syl cU cn filtop rmctrl088 adantr rmdiagfollow ex eximdv
+      mpd exlimddv $.
 $}

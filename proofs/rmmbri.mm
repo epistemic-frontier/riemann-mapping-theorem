@@ -23,10 +23,9 @@ ${
   rmmbunit.2 $e |- ( ph -> ( abs ` C ) = 1 ) $.
   $( A unit direction is nonzero. $)
   rmmbunit $p |- ( ph -> C =/= 0 ) $=
-    wph cC cc0 wne cc0 cC cabs cfv clt wbr wph cc0 c1 cC cabs cfv clt cc0 c1
-      clt wbr wph 0lt1 a1i wph cC cabs cfv c1 rmmbunit.2 eqcomd breqtrd wph cC
-      cc wcel cC cc0 wne cc0 cC cabs cfv clt wbr wb rmmbunit.1 cC absgt0 syl
-      mpbird $.
+    wph cC cc0 wne cc0 cC cabs cfv clt wbr cC cc wcel wph cc0 c1 cC cabs cfv
+      clt cc0 c1 clt wbr wph 0lt1 a1i wph cC cabs cfv c1 rmmbunit.2 eqcomd
+      breqtrd rmmbunit.1 cC absgt0 rmut134 $.
   $( The product of a unit direction and its conjugate is one. $)
   rmmbprod $p |- ( ph -> ( C x. ( * ` C ) ) = 1 ) $=
     wph cC cC ccj cfv cmul co c1 c2 cexp co c1 wph cC cC ccj cfv cmul co cC
@@ -134,37 +133,34 @@ ${
       cmin co cR csqrt cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co
       cmin co cdiv co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY
       cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul
-      co cmin co c1 cR csqrt cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY
-      cmul co cmin co cdiv co cmul co cmin co cdiv wph cC cC ccj cfv cR csqrt
-      cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul
-      co cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cR
-      csqrt cfv cmin wph cC cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co
-      cmin co cdiv co rmmbroot.4 rmmbroot.5 wph cR csqrt cfv cY wph cR
+      co cmin cR csqrt cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co
+      cmin co cdiv co cmul co cdiv wph cC cC ccj cfv cR csqrt cfv cY cmin co
+      c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cR csqrt cfv
+      cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cR csqrt cfv cmin
+      wph cC cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv
+      co rmmbroot.4 rmmbroot.5 wph cR csqrt cfv cY wph cR rmmbroot.1
+      rmmbroot.2 rmmbroot.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red wph cR
+      rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cR rmmbroot.1 rmmbroot.2
+      rmmbroot.3 rmrtsqpos ltled wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3
+      rmrtsqlt rmmbroot.8 wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3
+      rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9
+      rmmbroot rmmbcl rmmbunrot oveq2d wph cC cC ccj cfv cR csqrt cfv cY cmin
+      co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cR csqrt
+      cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cR csqrt cfv
+      cmul wph cC cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co
+      cdiv co rmmbroot.4 rmmbroot.5 wph cR csqrt cfv cY wph cR rmmbroot.1
+      rmmbroot.2 rmmbroot.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red wph cR
+      rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cR rmmbroot.1 rmmbroot.2
+      rmmbroot.3 rmrtsqpos ltled wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3
+      rmrtsqlt rmmbroot.8 wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3
+      rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9
+      rmmbroot rmmbcl rmmbunrot oveq2d rmut143 wph cR csqrt cfv cY wph cR
       rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red
       wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cR rmmbroot.1
       rmmbroot.2 rmmbroot.3 rmrtsqpos ltled wph cR rmmbroot.1 rmmbroot.2
       rmmbroot.3 rmrtsqlt rmmbroot.8 wph cC cR cW cY rmmbroot.1 rmmbroot.2
       rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8
-      rmmbroot.9 rmmbroot rmmbcl rmmbunrot oveq2d wph cR csqrt cfv cC cC ccj
-      cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co
-      cmul co cmul co cmul co cR csqrt cfv cR csqrt cfv cY cmin co c1 cR csqrt
-      cfv cY cmul co cmin co cdiv co cmul co c1 cmin wph cC cC ccj cfv cR
-      csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co
-      cmul co cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv
-      co cR csqrt cfv cmul wph cC cR csqrt cfv cY cmin co c1 cR csqrt cfv cY
-      cmul co cmin co cdiv co rmmbroot.4 rmmbroot.5 wph cR csqrt cfv cY wph cR
-      rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red
-      wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cR rmmbroot.1
-      rmmbroot.2 rmmbroot.3 rmrtsqpos ltled wph cR rmmbroot.1 rmmbroot.2
-      rmmbroot.3 rmrtsqlt rmmbroot.8 wph cC cR cW cY rmmbroot.1 rmmbroot.2
-      rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8
-      rmmbroot.9 rmmbroot rmmbcl rmmbunrot oveq2d oveq2d oveq12d wph cR csqrt
-      cfv cY wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cc0 cR csqrt
-      cfv wph 0red wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqre wph cR
-      rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtsqpos ltled wph cR rmmbroot.1
-      rmmbroot.2 rmmbroot.3 rmrtsqlt rmmbroot.8 wph cC cR cW cY rmmbroot.1
-      rmmbroot.2 rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7
-      rmmbroot.8 rmmbroot.9 rmmbroot rmmbinv eqtrd $.
+      rmmbroot.9 rmmbroot rmmbinv eqtrd $.
   $( Right inverse identity for any chosen value of the square root. In
     particular this applies pointwise to a holomorphic choice, if one has been
     made. $)
@@ -208,83 +204,64 @@ ${
       cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co
       cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt
       cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul
-      co cmul co cmin co cdiv co c2 cexp co cmul co cmin co cdiv co cR cR cC
-      cW cmul co cmin co c1 cR cC cW cmul co cmul co cmin co cdiv co cmin co
-      c1 cR cR cC cW cmul co cmin co c1 cR cC cW cmul co cmul co cmin co cdiv
-      co cmul co cmin co cdiv co wph cC cR cC ccj cfv cR csqrt cfv cY cmin co
-      c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co rmmbroot.1 rmmbroot.2
-      rmmbroot.3 rmmbroot.4 rmmbroot.5 wph cC cR cW cY rmmbroot.1 rmmbroot.2
-      rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8
-      rmmbroot.9 rmmbqcl wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3
+      co cmul co cmin co cdiv co c2 cexp co cmul co cmin co cdiv cR cR cC cW
+      cmul co cmin co c1 cR cC cW cmul co cmul co cmin co cdiv co cmin co c1
+      cR cR cC cW cmul co cmin co c1 cR cC cW cmul co cmul co cmin co cdiv co
+      cmul co cmin co wph cC cR cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt
+      cfv cY cmul co cmin co cdiv co cmul co rmmbroot.1 rmmbroot.2 rmmbroot.3
+      rmmbroot.4 rmmbroot.5 wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3
       rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9
-      rmmbqlt rmblfac wph cR cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin
-      co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmin co c1
-      cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY
-      cmul co cmin co cdiv co cmul co cmul co cmul co cmin co cdiv co c2 cexp
-      co cmin co cR cR cC cW cmul co cmin co c1 cR cC cW cmul co cmul co cmin
-      co cdiv co cmin co c1 cR cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin
-      co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmin co c1
-      cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY
-      cmul co cmin co cdiv co cmul co cmul co cmul co cmin co cdiv co c2 cexp
-      co cmul co cmin co c1 cR cR cC cW cmul co cmin co c1 cR cC cW cmul co
-      cmul co cmin co cdiv co cmul co cmin co cdiv wph cR csqrt cfv cC cC ccj
-      cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co
-      cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY
-      cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul
-      co cmin co cdiv co c2 cexp co cR cC cW cmul co cmin co c1 cR cC cW cmul
-      co cmul co cmin co cdiv co cR cmin wph cR csqrt cfv cC cC ccj cfv cR
+      rmmbqcl wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3 rmmbroot.4
+      rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9 rmmbqlt rmblfac
+      wph cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv
+      cY cmul co cmin co cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC
+      ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv
+      co cmul co cmul co cmul co cmin co cdiv co c2 cexp co cR cC cW cmul co
+      cmin co c1 cR cC cW cmul co cmul co cmin co cdiv co cR cmin wph cR csqrt
+      cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co
+      cmin co cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR
       csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co
-      cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1
-      cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul co cmin co
-      cdiv co c2 cexp co cY c2 cexp co cR cC cW cmul co cmin co c1 cR cC cW
-      cmul co cmul co cmin co cdiv co wph cR csqrt cfv cC cC ccj cfv cR csqrt
-      cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul
-      co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR
-      csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul co cmin co
-      cdiv co cY c2 cexp wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3
-      rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9
-      rmmbstrip oveq1d rmmbroot.9 eqtrd oveq2d wph cR cR csqrt cfv cC cC ccj
-      cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co
-      cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY
-      cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul
-      co cmin co cdiv co c2 cexp co cmul co cR cR cC cW cmul co cmin co c1 cR
-      cC cW cmul co cmul co cmin co cdiv co cmul co c1 cmin wph cR csqrt cfv
-      cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co
-      cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt
-      cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul
-      co cmul co cmin co cdiv co c2 cexp co cR cC cW cmul co cmin co c1 cR cC
-      cW cmul co cmul co cmin co cdiv co cR cmul wph cR csqrt cfv cC cC ccj
-      cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co
-      cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY
-      cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul
-      co cmin co cdiv co c2 cexp co cY c2 cexp co cR cC cW cmul co cmin co c1
-      cR cC cW cmul co cmul co cmin co cdiv co wph cR csqrt cfv cC cC ccj cfv
-      cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul
-      co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co
-      c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul co cmul co cmin
-      co cdiv co cY c2 cexp wph cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3
-      rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9
-      rmmbstrip oveq1d rmmbroot.9 eqtrd oveq2d oveq2d oveq12d eqtrd wph cR cC
-      cW cmul co rmmbroot.1 wph cc0 cR wph 0red rmmbroot.1 rmmbroot.2 ltled
-      rmmbroot.3 wph cC cW rmmbroot.4 rmmbroot.6 mulcld wph cC cW rmmbroot.4
-      rmmbroot.5 rmmbroot.6 rmmbroot.7 rmblrtlt rmmbinv eqtrd wph cC ccj cfv
-      cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul
-      co c2 cR csqrt cfv cmul co c1 cR caddc co cdiv co cC cC ccj cfv cR csqrt
-      cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co cmul
-      co cmin co c1 c2 cR csqrt cfv cmul co c1 cR caddc co cdiv co cC cC ccj
-      cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co
-      cmul co cmul co cmul co cmin co cdiv co cmul co cW cC wph cC c2 cR csqrt
-      cfv cmul co c1 cR caddc co cdiv co cC ccj cfv cR csqrt cfv cY cmin co c1
-      cR csqrt cfv cY cmul co cmin co cdiv co cmul co wph cR rmmbroot.1
-      rmmbroot.2 rmmbroot.3 rmrtre wph cc0 c2 cR csqrt cfv cmul co c1 cR caddc
-      co cdiv co wph 0red wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtre wph
-      cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtpos ltled wph cR rmmbroot.1
-      rmmbroot.2 rmmbroot.3 rmrate rmmbroot.4 rmmbroot.5 wph cC cR cW cY
-      rmmbroot.1 rmmbroot.2 rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6
-      rmmbroot.7 rmmbroot.8 rmmbroot.9 rmmbqcl wph cC cR cW cY rmmbroot.1
+      cmul co cmul co cmin co cdiv co c2 cexp cY cR cC cW cmul co cmin co c1
+      cR cC cW cmul co cmul co cmin co cdiv co wph cC cR cW cY rmmbroot.1
       rmmbroot.2 rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7
-      rmmbroot.8 rmmbroot.9 rmmbqlt rmblcl rmmbroot.6 rmmbroot.4 wph cC
-      rmmbroot.4 rmmbroot.5 rmmbunit mulcand mpbid $.
+      rmmbroot.8 rmmbroot.9 rmmbstrip rmmbroot.9 rmut248 oveq2d wph cR cR
+      csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul
+      co cmin co cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv
+      cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul
+      co cmul co cmul co cmin co cdiv co c2 cexp co cmul co cR cR cC cW cmul
+      co cmin co c1 cR cC cW cmul co cmul co cmin co cdiv co cmul co c1 cmin
+      wph cR csqrt cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv
+      cY cmul co cmin co cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC
+      ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv
+      co cmul co cmul co cmul co cmin co cdiv co c2 cexp co cR cC cW cmul co
+      cmin co c1 cR cC cW cmul co cmul co cmin co cdiv co cR cmul wph cR csqrt
+      cfv cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co
+      cmin co cdiv co cmul co cmul co cmin co c1 cR csqrt cfv cC cC ccj cfv cR
+      csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co
+      cmul co cmul co cmin co cdiv co c2 cexp cY cR cC cW cmul co cmin co c1
+      cR cC cW cmul co cmul co cmin co cdiv co wph cC cR cW cY rmmbroot.1
+      rmmbroot.2 rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7
+      rmmbroot.8 rmmbroot.9 rmmbstrip rmmbroot.9 rmut248 oveq2d oveq2d rmts267
+      wph cR cC cW cmul co rmmbroot.1 wph cc0 cR wph 0red rmmbroot.1
+      rmmbroot.2 ltled rmmbroot.3 wph cC cW rmmbroot.4 rmmbroot.6 mulcld wph
+      cC cW rmmbroot.4 rmmbroot.5 rmmbroot.6 rmmbroot.7 rmblrtlt rmmbinv eqtrd
+      wph cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin
+      co cdiv co cmul co c2 cR csqrt cfv cmul co c1 cR caddc co cdiv co cC cC
+      ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv
+      co cmul co cmul co cmin co c1 c2 cR csqrt cfv cmul co c1 cR caddc co
+      cdiv co cC cC ccj cfv cR csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co
+      cmin co cdiv co cmul co cmul co cmul co cmin co cdiv co cmul co cW cC
+      wph cC c2 cR csqrt cfv cmul co c1 cR caddc co cdiv co cC ccj cfv cR
+      csqrt cfv cY cmin co c1 cR csqrt cfv cY cmul co cmin co cdiv co cmul co
+      wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtre wph cc0 c2 cR csqrt cfv
+      cmul co c1 cR caddc co cdiv co wph 0red wph cR rmmbroot.1 rmmbroot.2
+      rmmbroot.3 rmrtre wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrtpos ltled
+      wph cR rmmbroot.1 rmmbroot.2 rmmbroot.3 rmrate rmmbroot.4 rmmbroot.5 wph
+      cC cR cW cY rmmbroot.1 rmmbroot.2 rmmbroot.3 rmmbroot.4 rmmbroot.5
+      rmmbroot.6 rmmbroot.7 rmmbroot.8 rmmbroot.9 rmmbqcl wph cC cR cW cY
+      rmmbroot.1 rmmbroot.2 rmmbroot.3 rmmbroot.4 rmmbroot.5 rmmbroot.6
+      rmmbroot.7 rmmbroot.8 rmmbroot.9 rmmbqlt rmblcl rmmbroot.6 rmmbroot.4
+      wph cC rmmbroot.4 rmmbroot.5 rmmbunit mulcand mpbid $.
 ${
   rmmbgain.1 $e |- ( ph -> W =/= 0 ) $.
   $( A lifted nonzero input increases strictly in absolute value. $)
@@ -443,13 +420,11 @@ ${
   rmmbq0 $p |- ( ph -> ( ( * ` C ) x. ( ( ( sqrt ` R ) - ( sqrt ` R ) ) / ( 1
     - ( ( sqrt ` R ) x. ( sqrt ` R ) ) ) ) ) = 0 ) $=
     wph cC ccj cfv cR csqrt cfv cR csqrt cfv cmin co c1 cR csqrt cfv cR csqrt
-      cfv cmul co cmin co cdiv co cmul co cC ccj cfv cc0 cmul co cc0 wph cR
-      csqrt cfv cR csqrt cfv cmin co c1 cR csqrt cfv cR csqrt cfv cmul co cmin
-      co cdiv co cc0 cC ccj cfv cmul wph cR csqrt cfv wph cR rmmbq0.1 rmmbq0.2
-      rmmbq0.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red wph cR rmmbq0.1 rmmbq0.2
-      rmmbq0.3 rmrtsqre wph cR rmmbq0.1 rmmbq0.2 rmmbq0.3 rmrtsqpos ltled wph
-      cR rmmbq0.1 rmmbq0.2 rmmbq0.3 rmrtsqlt rmmbt oveq2d wph cC ccj cfv wph
-      cC rmmbq0.4 cjcld mul01d eqtrd $.
+      cfv cmul co cmin co cdiv co cmul cc0 cc0 wph cR csqrt cfv wph cR
+      rmmbq0.1 rmmbq0.2 rmmbq0.3 rmrtsqre wph cc0 cR csqrt cfv wph 0red wph cR
+      rmmbq0.1 rmmbq0.2 rmmbq0.3 rmrtsqre wph cR rmmbq0.1 rmmbq0.2 rmmbq0.3
+      rmrtsqpos ltled wph cR rmmbq0.1 rmmbq0.2 rmmbq0.3 rmrtsqlt rmmbt wph cC
+      ccj cfv wph cC rmmbq0.4 cjcld mul01d rmcs300 $.
   $( The principal square root makes the required choice at the origin. $)
   rmmbqs0 $p |- ( ph -> ( ( * ` C ) x. ( ( ( sqrt ` R ) - ( sqrt ` ( ( R - ( C
     x. 0 ) ) / ( 1 - ( R x. ( C x. 0 ) ) ) ) ) ) / ( 1 - ( ( sqrt ` R ) x. (

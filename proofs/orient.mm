@@ -152,28 +152,22 @@ ${
     _i x. ( ( C - ( P x. G ) ) - ( D - ( P x. H ) ) ) ) ) = ( ( ( A - B ) + (
     _i x. ( C - D ) ) ) - ( P x. ( ( E - F ) + ( _i x. ( G - H ) ) ) ) ) ) $=
     wph cA cP cE cmul co cmin co cB cP cF cmul co cmin co cmin co ci cC cP cG
-      cmul co cmin co cD cP cH cmul co cmin co cmin co cmul co caddc co cA cB
+      cmul co cmin co cD cP cH cmul co cmin co cmin co cmul co caddc cA cB
       cmin co cP cE cF cmin co cmul co cmin co ci cC cD cmin co cmul co cP ci
-      cG cH cmin co cmul co cmul co cmin co caddc co cA cB cmin co ci cC cD
-      cmin co cmul co caddc co cP cE cF cmin co ci cG cH cmin co cmul co caddc
-      co cmul co cmin co wph cA cP cE cmul co cmin co cB cP cF cmul co cmin co
-      cmin co cA cB cmin co cP cE cF cmin co cmul co cmin co ci cC cP cG cmul
-      co cmin co cD cP cH cmul co cmin co cmin co cmul co ci cC cD cmin co
-      cmul co cP ci cG cH cmin co cmul co cmul co cmin co caddc wph cA cB cE
-      cF cP rmexorientl.1 rmexorientl.2 rmexorientl.5 rmexorientl.6
-      rmexorientl.9 rmexlinsub wph ci cC cP cG cmul co cmin co cD cP cH cmul
-      co cmin co cmin co cmul co ci cC cD cmin co cP cG cH cmin co cmul co
-      cmin co cmul co ci cC cD cmin co cmul co cP ci cG cH cmin co cmul co
-      cmul co cmin co wph cC cP cG cmul co cmin co cD cP cH cmul co cmin co
-      cmin co cC cD cmin co cP cG cH cmin co cmul co cmin co ci cmul wph cC cD
-      cG cH cP rmexorientl.3 rmexorientl.4 rmexorientl.7 rmexorientl.8
-      rmexorientl.9 rmexlinsub oveq2d wph cC cD cmin co cG cH cmin co cP wph
-      cC cD rmexorientl.3 rmexorientl.4 subcld wph cG cH rmexorientl.7
-      rmexorientl.8 subcld rmexorientl.9 rmexlini eqtrd oveq12d wph cA cB cmin
-      co ci cC cD cmin co cmul co cE cF cmin co ci cG cH cmin co cmul co cP
-      wph cA cB rmexorientl.1 rmexorientl.2 subcld wph ci cC cD cmin co ci cc
-      wcel wph ax-icn a1i wph cC cD rmexorientl.3 rmexorientl.4 subcld mulcld
-      wph cE cF rmexorientl.5 rmexorientl.6 subcld wph ci cG cH cmin co ci cc
-      wcel wph ax-icn a1i wph cG cH rmexorientl.7 rmexorientl.8 subcld mulcld
-      rmexorientl.9 rmexlinadd eqtrd $.
+      cG cH cmin co cmul co cmul co cmin co cA cB cmin co ci cC cD cmin co
+      cmul co caddc co cP cE cF cmin co ci cG cH cmin co cmul co caddc co cmul
+      co cmin co wph cA cB cE cF cP rmexorientl.1 rmexorientl.2 rmexorientl.5
+      rmexorientl.6 rmexorientl.9 rmexlinsub wph ci cC cP cG cmul co cmin co
+      cD cP cH cmul co cmin co cmin co cmul cC cD cmin co cP cG cH cmin co
+      cmul co cmin co ci cC cD cmin co cmul co cP ci cG cH cmin co cmul co
+      cmul co cmin co wph cC cD cG cH cP rmexorientl.3 rmexorientl.4
+      rmexorientl.7 rmexorientl.8 rmexorientl.9 rmexlinsub wph cC cD cmin co
+      cG cH cmin co cP wph cC cD rmexorientl.3 rmexorientl.4 subcld wph cG cH
+      rmexorientl.7 rmexorientl.8 subcld rmexorientl.9 rmexlini rmcs300 wph cA
+      cB cmin co ci cC cD cmin co cmul co cE cF cmin co ci cG cH cmin co cmul
+      co cP wph cA cB rmexorientl.1 rmexorientl.2 subcld wph ci cC cD cmin co
+      ci cc wcel wph ax-icn a1i wph cC cD rmexorientl.3 rmexorientl.4 subcld
+      mulcld wph cE cF rmexorientl.5 rmexorientl.6 subcld wph ci cG cH cmin co
+      ci cc wcel wph ax-icn a1i wph cG cH rmexorientl.7 rmexorientl.8 subcld
+      mulcld rmexorientl.9 rmexlinadd rmrg398 $.
 $}

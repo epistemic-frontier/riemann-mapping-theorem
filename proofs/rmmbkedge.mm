@@ -11,7 +11,7 @@ ${
   rmmbkside.1 $e |- ( ph -> R e. RR+ ) $.
   $( The side length of the centered square is positive. $)
   rmmbklen $p |- ( ph -> ( 2 x. R ) e. RR+ ) $=
-    wph c2 cR c2 crp wcel wph 2rp a1i rmmbkside.1 rpmulcld $.
+    wph cR 2rp rmmbkside.1 rmctrl086 $.
   $( The endpoints differ by the side length. $)
   rmmbkdiff $p |- ( ph -> ( R - -u R ) = ( 2 x. R ) ) $=
     wph cR cR cneg cmin co cR cR caddc co c2 cR cmul co wph cR cR wph cR
@@ -108,37 +108,29 @@ ${
       cdif c1 vx cv cdiv co cmpt cfv cim cfv cR vt cv c2 cexp co cR c2 cexp co
       caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc
       co wcel wa vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv
-      cdiv co cmpt cfv cim cfv vt cv ci cR cneg cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv cim cfv cR vt cv c2 cexp co cR c2 cexp co
-      caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc
-      co wcel wa vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv
-      cdiv co cmpt cfv vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1
-      vx cv cdiv co cmpt cfv cim wph vt cv cR cneg cR cneg c2 cR cmul co caddc
-      co cicc co wcel wa vt cv ci cR cneg cmul co caddc co vt cv ci cR cneg
-      cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt wph vt cv cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa vt cv ci cR cneg
-      cmul co caddc co eqidd fveq2d fveq2d wph vt cv cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co wcel wa vx cR vt cv wph cR crp wcel vt cv cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel rmmbkedge.1 adantr wph
-      cR cneg cR cneg c2 cR cmul co caddc co cicc co cr vt cv wph cR
-      rmmbkedge.1 rmmbkiss sselda rmmbkp1v eqtrd mpteq2dva wph vt cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre cfv cmpt cibl wcel vt cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim cfv cmpt cibl
-      wcel wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR
-      cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cmpt
-      cibl wcel vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR
-      cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre
-      cfv cmpt cibl wcel vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt
-      cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt
-      cfv cim cfv cmpt cibl wcel wa wph vx vt cR rmmbkedge.1 rmmbke1b wph vt
-      cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv wph vt cv cR cneg
-      cR cneg c2 cR cmul co caddc co cicc co wcel wa vx vt cv ci cR cneg cmul
-      co caddc co wph vt cv ci cR cneg cmul co caddc co cc cc0 csn cdif wcel
-      vt cR cneg cR cneg c2 cR cmul co caddc co cicc co wph vt cR rmmbkedge.1
-      rmmbke1 r19.21bi rmmbkercl iblcn mpbid simprd eqeltrrd $.
+      cdiv co cmpt cfv cim vt cv ci cR cneg cmul co caddc co vx cc cc0 csn
+      cdif c1 vx cv cdiv co cmpt cfv cR vt cv c2 cexp co cR c2 cexp co caddc
+      co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel
+      wa vt cv ci cR cneg cmul co caddc co vt cv ci cR cneg cmul co caddc co
+      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt wph vt cv cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co wcel wa vt cv ci cR cneg cmul co caddc co eqidd
+      fveq2d wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa
+      vx cR vt cv wph cR crp wcel vt cv cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co wcel rmmbkedge.1 adantr wph cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co cr vt cv wph cR rmmbkedge.1 rmmbkiss sselda rmmbkp1v
+      rmctrl217 mpteq2dva wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc
+      co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
+      cmpt cfv cre cfv cmpt cibl wcel vt cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv
+      cdiv co cmpt cfv cim cfv cmpt cibl wcel vt cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1
+      vx cv cdiv co cmpt cfv cmpt cibl wcel wph vx vt cR rmmbkedge.1 rmmbke1b
+      wph vt cR cneg cR cneg c2 cR cmul co caddc co cicc co vt cv ci cR cneg
+      cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv wph vt cv
+      cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa vx vt cv ci cR
+      cneg cmul co caddc co wph vt cv ci cR cneg cmul co caddc co cc cc0 csn
+      cdif wcel vt cR cneg cR cneg c2 cR cmul co caddc co cicc co wph vt cR
+      rmmbkedge.1 rmmbke1 r19.21bi rmmbkercl iblcn rmws363 eqeltrrd $.
   $( The relevant component of this edge integral is the integral of the
     signed common profile. $)
   rmmbke1p $p |- ( ph -> ( Im ` S. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( ( x e.
@@ -160,20 +152,17 @@ ${
       cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim cfv cR vt cv c2 cexp co cR c2
       cexp co caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co caddc
       co cicc co wcel wa vt cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif
-      c1 vx cv cdiv co cmpt cfv cim cfv vt cv ci cR cneg cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim cfv cR vt cv c2 cexp co cR
-      c2 cexp co caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co
-      caddc co cicc co wcel wa vt cv ci cR cneg cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv vt cv ci cR cneg cmul co caddc co vx cc
-      cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim wph vt cv cR cneg cR cneg c2
-      cR cmul co caddc co cicc co wcel wa vt cv ci cR cneg cmul co caddc co vt
-      cv ci cR cneg cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt
-      wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa vt cv
-      ci cR cneg cmul co caddc co eqidd fveq2d fveq2d wph vt cv cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co wcel wa vx cR vt cv wph cR crp wcel
-      vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel rmmbkedge.1
-      adantr wph cR cneg cR cneg c2 cR cmul co caddc co cicc co cr vt cv wph
-      cR rmmbkedge.1 rmmbkiss sselda rmmbkp1v eqtrd itgeq2dv eqtrd $.
+      c1 vx cv cdiv co cmpt cfv cim vt cv ci cR cneg cmul co caddc co vx cc
+      cc0 csn cdif c1 vx cv cdiv co cmpt cfv cR vt cv c2 cexp co cR c2 cexp co
+      caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc
+      co wcel wa vt cv ci cR cneg cmul co caddc co vt cv ci cR cneg cmul co
+      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt wph vt cv cR cneg cR
+      cneg c2 cR cmul co caddc co cicc co wcel wa vt cv ci cR cneg cmul co
+      caddc co eqidd fveq2d wph vt cv cR cneg cR cneg c2 cR cmul co caddc co
+      cicc co wcel wa vx cR vt cv wph cR crp wcel vt cv cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co wcel rmmbkedge.1 adantr wph cR cneg cR cneg c2
+      cR cmul co caddc co cicc co cr vt cv wph cR rmmbkedge.1 rmmbkiss sselda
+      rmmbkp1v rmctrl217 itgeq2dv eqtrd $.
   $( This entire edge avoids the pole, including its endpoints. $)
   rmmbke2 $p |- ( ph -> A. t e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( t + ( _i
     x. ( -u R + ( 2 x. R ) ) ) ) e. ( CC \ { 0 } ) ) $=
@@ -237,24 +226,21 @@ ${
       c1 vx cv cdiv co cmpt cfv cim cfv cR vt cv c2 cexp co cR c2 cexp co
       caddc co cdiv co cneg wph vt cv cR cneg cR cneg c2 cR cmul co caddc co
       cicc co wcel wa vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc co
-      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim cfv vt cv ci cR cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim cfv cR vt cv
-      c2 cexp co cR c2 cexp co caddc co cdiv co cneg wph vt cv cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co wcel wa vt cv ci cR cneg c2 cR cmul co
-      caddc co cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv
-      vt cv ci cR cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt
-      cfv cim wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa
-      vt cv ci cR cneg c2 cR cmul co caddc co cmul co caddc co vt cv ci cR
-      cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt wph vt cv ci
-      cR cneg c2 cR cmul co caddc co cmul co caddc co vt cv ci cR cmul co
-      caddc co wceq vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel
-      wph ci cR cneg c2 cR cmul co caddc co cmul co ci cR cmul co vt cv caddc
-      wph cR cneg c2 cR cmul co caddc co cR ci cmul wph cR rmmbkedge.1
-      rmmbkend oveq2d oveq2d adantr fveq2d fveq2d wph vt cv cR cneg cR cneg c2
-      cR cmul co caddc co cicc co wcel wa vx cR vt cv wph cR crp wcel vt cv cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel rmmbkedge.1 adantr wph
-      cR cneg cR cneg c2 cR cmul co caddc co cicc co cr vt cv wph cR
-      rmmbkedge.1 rmmbkiss sselda rmmbkp2v eqtrd itgeq2dv eqtrd $.
+      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cim vt cv ci cR cmul co
+      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cR vt cv c2 cexp
+      co cR c2 cexp co caddc co cdiv co cneg wph vt cv cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co wcel wa vt cv ci cR cneg c2 cR cmul co caddc co
+      cmul co caddc co vt cv ci cR cmul co caddc co vx cc cc0 csn cdif c1 vx
+      cv cdiv co cmpt wph vt cv ci cR cneg c2 cR cmul co caddc co cmul co
+      caddc co vt cv ci cR cmul co caddc co wceq vt cv cR cneg cR cneg c2 cR
+      cmul co caddc co cicc co wcel wph ci cR cneg c2 cR cmul co caddc co cmul
+      co ci cR cmul co vt cv caddc wph cR cneg c2 cR cmul co caddc co cR ci
+      cmul wph cR rmmbkedge.1 rmmbkend oveq2d oveq2d adantr fveq2d wph vt cv
+      cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa vx cR vt cv wph
+      cR crp wcel vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel
+      rmmbkedge.1 adantr wph cR cneg cR cneg c2 cR cmul co caddc co cicc co cr
+      vt cv wph cR rmmbkedge.1 rmmbkiss sselda rmmbkp2v rmctrl217 itgeq2dv
+      eqtrd $.
   $( This entire edge avoids the pole, including its endpoints. $)
   rmmbke3 $p |- ( ph -> A. t e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( ( -u R +
     ( 2 x. R ) ) + ( _i x. t ) ) e. ( CC \ { 0 } ) ) $=
@@ -317,23 +303,20 @@ ${
       c1 vx cv cdiv co cmpt cfv cre cfv cR vt cv c2 cexp co cR c2 cexp co
       caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc
       co wcel wa cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre cfv cR ci vt cv cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre cfv cR vt cv
-      c2 cexp co cR c2 cexp co caddc co cdiv co wph vt cv cR cneg cR cneg c2
-      cR cmul co caddc co cicc co wcel wa cR cneg c2 cR cmul co caddc co ci vt
-      cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cR ci
-      vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre
-      wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa cR cneg
-      c2 cR cmul co caddc co ci vt cv cmul co caddc co cR ci vt cv cmul co
-      caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt wph cR cneg c2 cR cmul
-      co caddc co ci vt cv cmul co caddc co cR ci vt cv cmul co caddc co wceq
-      vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wph cR cneg c2
-      cR cmul co caddc co cR ci vt cv cmul co caddc wph cR rmmbkedge.1
-      rmmbkend oveq1d adantr fveq2d fveq2d wph vt cv cR cneg cR cneg c2 cR
-      cmul co caddc co cicc co wcel wa vx cR vt cv wph cR crp wcel vt cv cR
-      cneg cR cneg c2 cR cmul co caddc co cicc co wcel rmmbkedge.1 adantr wph
-      cR cneg cR cneg c2 cR cmul co caddc co cicc co cr vt cv wph cR
-      rmmbkedge.1 rmmbkiss sselda rmmbkp3v eqtrd itgeq2dv eqtrd $.
+      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre cR ci vt cv cmul co caddc
+      co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cR vt cv c2 cexp co cR
+      c2 cexp co caddc co cdiv co wph vt cv cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co wcel wa cR cneg c2 cR cmul co caddc co ci vt cv cmul co
+      caddc co cR ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv
+      co cmpt wph cR cneg c2 cR cmul co caddc co ci vt cv cmul co caddc co cR
+      ci vt cv cmul co caddc co wceq vt cv cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co wcel wph cR cneg c2 cR cmul co caddc co cR ci vt cv cmul co
+      caddc wph cR rmmbkedge.1 rmmbkend oveq1d adantr fveq2d wph vt cv cR cneg
+      cR cneg c2 cR cmul co caddc co cicc co wcel wa vx cR vt cv wph cR crp
+      wcel vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel
+      rmmbkedge.1 adantr wph cR cneg cR cneg c2 cR cmul co caddc co cicc co cr
+      vt cv wph cR rmmbkedge.1 rmmbkiss sselda rmmbkp3v rmctrl217 itgeq2dv
+      eqtrd $.
   $( This entire edge avoids the pole, including its endpoints. $)
   rmmbke4 $p |- ( ph -> A. t e. ( -u R [,] ( -u R + ( 2 x. R ) ) ) ( -u R + (
     _i x. t ) ) e. ( CC \ { 0 } ) ) $=
@@ -387,18 +370,15 @@ ${
       cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre cfv cR vt cv c2 cexp co cR c2
       cexp co caddc co cdiv co cneg wph vt cv cR cneg cR cneg c2 cR cmul co
       caddc co cicc co wcel wa cR cneg ci vt cv cmul co caddc co vx cc cc0 csn
-      cdif c1 vx cv cdiv co cmpt cfv cre cfv cR cneg ci vt cv cmul co caddc co
-      vx cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre cfv cR vt cv c2 cexp co
-      cR c2 cexp co caddc co cdiv co cneg wph vt cv cR cneg cR cneg c2 cR cmul
-      co caddc co cicc co wcel wa cR cneg ci vt cv cmul co caddc co vx cc cc0
-      csn cdif c1 vx cv cdiv co cmpt cfv cR cneg ci vt cv cmul co caddc co vx
-      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cre wph vt cv cR cneg cR cneg
-      c2 cR cmul co caddc co cicc co wcel wa cR cneg ci vt cv cmul co caddc co
-      cR cneg ci vt cv cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co
-      cmpt wph vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa cR
-      cneg ci vt cv cmul co caddc co eqidd fveq2d fveq2d wph vt cv cR cneg cR
-      cneg c2 cR cmul co caddc co cicc co wcel wa vx cR vt cv wph cR crp wcel
-      vt cv cR cneg cR cneg c2 cR cmul co caddc co cicc co wcel rmmbkedge.1
-      adantr wph cR cneg cR cneg c2 cR cmul co caddc co cicc co cr vt cv wph
-      cR rmmbkedge.1 rmmbkiss sselda rmmbkp4v eqtrd itgeq2dv eqtrd $.
+      cdif c1 vx cv cdiv co cmpt cfv cre cR cneg ci vt cv cmul co caddc co vx
+      cc cc0 csn cdif c1 vx cv cdiv co cmpt cfv cR vt cv c2 cexp co cR c2 cexp
+      co caddc co cdiv co cneg wph vt cv cR cneg cR cneg c2 cR cmul co caddc
+      co cicc co wcel wa cR cneg ci vt cv cmul co caddc co cR cneg ci vt cv
+      cmul co caddc co vx cc cc0 csn cdif c1 vx cv cdiv co cmpt wph vt cv cR
+      cneg cR cneg c2 cR cmul co caddc co cicc co wcel wa cR cneg ci vt cv
+      cmul co caddc co eqidd fveq2d wph vt cv cR cneg cR cneg c2 cR cmul co
+      caddc co cicc co wcel wa vx cR vt cv wph cR crp wcel vt cv cR cneg cR
+      cneg c2 cR cmul co caddc co cicc co wcel rmmbkedge.1 adantr wph cR cneg
+      cR cneg c2 cR cmul co caddc co cicc co cr vt cv wph cR rmmbkedge.1
+      rmmbkiss sselda rmmbkp4v rmctrl217 itgeq2dv eqtrd $.
 $}

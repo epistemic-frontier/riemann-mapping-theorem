@@ -10,79 +10,67 @@ ${
   rmblnum $p |- ( ph -> ( ( R x. ( ( 1 - ( S x. Z ) ) ^ 2 ) ) - ( ( S - Z ) ^
     2 ) ) = ( ( ( 1 + R ) x. ( 1 - R ) ) x. ( Z x. ( T - Z ) ) ) ) $=
     wph cR c1 cS cZ cmul co cmin co c2 cexp co cmul co cS cZ cmin co c2 cexp
-      co cmin co cS cR cZ cmul co cmin co c2 cexp co cS cZ cmin co c2 cexp co
-      cmin co c1 cR caddc co c1 cR cmin co cmul co cZ cT cZ cmin co cmul co
-      cmul co wph cR c1 cS cZ cmul co cmin co c2 cexp co cmul co cS cR cZ cmul
-      co cmin co c2 cexp co cS cZ cmin co c2 cexp co cmin wph cR c1 cS cZ cmul
-      co cmin co c2 cexp co cmul co cS c1 cS cZ cmul co cmin co cmul co c2
-      cexp co cS cR cZ cmul co cmin co c2 cexp co wph cR c1 cS cZ cmul co cmin
-      co c2 cexp co cmul co cS c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co
-      cmul co cS c1 cS cZ cmul co cmin co cmul co c2 cexp co wph cS c2 cexp co
-      c1 cS cZ cmul co cmin co c2 cexp co cmul co cR c1 cS cZ cmul co cmin co
-      c2 cexp co cmul co wph cS c2 cexp co cR c1 cS cZ cmul co cmin co c2 cexp
-      co cmul rmblpol.5 oveq1d eqcomd wph cS c1 cS cZ cmul co cmin co cmul co
-      c2 cexp co cS c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul co wph
-      cS c1 cS cZ cmul co cmin co rmblpol.2 wph c1 cS cZ cmul co wph 1cnd wph
-      cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqmuld eqcomd eqtrd wph cS c1 cS
-      cZ cmul co cmin co cmul co cS cR cZ cmul co cmin co c2 cexp wph cS cS cZ
-      cmul co cR cZ cmul co rmblpol.2 wph cS cZ rmblpol.2 rmblpol.4 mulcld wph
-      cS cS cZ cmul co cmul co cS cS cmul co cZ cmul co cR cZ cmul co wph cS
-      cS cmul co cZ cmul co cS cS cZ cmul co cmul co wph cS cS cZ rmblpol.2
-      rmblpol.2 rmblpol.4 mulassd eqcomd wph cS cS cmul co cR cZ cmul wph cS
-      cS cmul co cS c2 cexp co cR wph cS c2 cexp co cS cS cmul co wph cS
-      rmblpol.2 sqvald eqcomd rmblpol.5 eqtrd oveq1d eqtrd mul1subeqd oveq1d
-      eqtrd oveq1d wph cS cR cZ cmul co cmin co c2 cexp co cS cZ cmin co c2
-      cexp co cmin co c1 cR caddc co c1 cR cmin co cmul co cT cZ cmin co cZ
-      cmul co cmul co c1 cR caddc co c1 cR cmin co cmul co cZ cT cZ cmin co
-      cmul co cmul co wph cS cR cZ cmul co cmin co c2 cexp co cS cZ cmin co c2
-      cexp co cmin co c1 cR caddc co cT cZ cmin co cmul co c1 cR cmin co cZ
-      cmul co cmul co c1 cR caddc co c1 cR cmin co cmul co cT cZ cmin co cZ
-      cmul co cmul co wph cS cR cZ cmul co cmin co c2 cexp co cS cZ cmin co c2
-      cexp co cmin co cS cR cZ cmul co cmin co cS cZ cmin co caddc co cS cR cZ
-      cmul co cmin co cS cZ cmin co cmin co cmul co c1 cR caddc co cT cZ cmin
-      co cmul co c1 cR cmin co cZ cmul co cmul co wph cS cR cZ cmul co cmin co
+      co cmin cS cR cZ cmul co cmin co c2 cexp co c1 cR caddc co c1 cR cmin co
+      cmul co cZ cT cZ cmin co cmul co cmul co wph cR c1 cS cZ cmul co cmin co
+      c2 cexp co cmul co cS c1 cS cZ cmul co cmin co cmul co c2 cexp co cS cR
+      cZ cmul co cmin co c2 cexp co wph cR c1 cS cZ cmul co cmin co c2 cexp co
+      cmul cS c2 cexp co c1 cS cZ cmul co cmin co c2 cexp cmul cS c1 cS cZ
+      cmul co cmin co cmul co c2 cexp wph cS c2 cexp co c1 cS cZ cmul co cmin
+      co c2 cexp co cmul co cR c1 cS cZ cmul co cmin co c2 cexp co cmul co wph
+      cS c2 cexp co cR c1 cS cZ cmul co cmin co c2 cexp co cmul rmblpol.5
+      oveq1d eqcomd wph cS c1 cS cZ cmul co cmin co rmblpol.2 wph c1 cS cZ
+      cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqmuld
+      rmrg319 wph cS c1 cS cZ cmul co cmin co cmul co cS cR cZ cmul co cmin co
+      c2 cexp wph cS cS cZ cmul co cR cZ cmul co rmblpol.2 wph cS cZ rmblpol.2
+      rmblpol.4 mulcld wph cS cS cZ cmul co cmul co cS cS cmul co cZ cmul co
+      cR cZ cmul co wph cS cS cmul co cZ cmul co cS cS cZ cmul co cmul co wph
+      cS cS cZ rmblpol.2 rmblpol.2 rmblpol.4 mulassd eqcomd wph cS cS cmul co
+      cR cZ cmul wph cS cS cmul co cS c2 cexp co cR wph cS c2 cexp co cS cS
+      cmul co wph cS rmblpol.2 sqvald eqcomd rmblpol.5 eqtrd oveq1d eqtrd
+      mul1subeqd oveq1d eqtrd wph cS cR cZ cmul co cmin co c2 cexp co cS cZ
+      cmin co c2 cexp co cmin co c1 cR caddc co c1 cR cmin co cmul co cT cZ
+      cmin co cZ cmul co cmul co c1 cR caddc co c1 cR cmin co cmul co cZ cT cZ
+      cmin co cmul co cmul co wph cS cR cZ cmul co cmin co c2 cexp co cS cZ
+      cmin co c2 cexp co cmin co c1 cR caddc co cT cZ cmin co cmul co c1 cR
+      cmin co cZ cmul co cmul co c1 cR caddc co c1 cR cmin co cmul co cT cZ
+      cmin co cZ cmul co cmul co wph cS cR cZ cmul co cmin co c2 cexp co cS cZ
+      cmin co c2 cexp co cmin co cS cR cZ cmul co cmin co cS cZ cmin co caddc
+      co cS cR cZ cmul co cmin co cS cZ cmin co cmin co cmul c1 cR caddc co cT
+      cZ cmin co cmul co c1 cR cmin co cZ cmul co wph cS cR cZ cmul co cmin co
       cc wcel cS cZ cmin co cc wcel cS cR cZ cmul co cmin co c2 cexp co cS cZ
       cmin co c2 cexp co cmin co cS cR cZ cmul co cmin co cS cZ cmin co caddc
       co cS cR cZ cmul co cmin co cS cZ cmin co cmin co cmul co wceq wph cS cR
       cZ cmul co rmblpol.2 wph cR cZ rmblpol.1 rmblpol.4 mulcld subcld wph cS
       cZ rmblpol.2 rmblpol.4 subcld cS cR cZ cmul co cmin co cS cZ cmin co
-      subsq syl2anc wph cS cR cZ cmul co cmin co cS cZ cmin co caddc co c1 cR
-      caddc co cT cZ cmin co cmul co cS cR cZ cmul co cmin co cS cZ cmin co
-      cmin co c1 cR cmin co cZ cmul co cmul wph cS cR cZ cmul co cmin co cS cZ
-      cmin co caddc co c1 cR caddc co cT cmul co c1 cR caddc co cZ cmul co
-      cmin co c1 cR caddc co cT cZ cmin co cmul co wph cS cR cZ cmul co cmin
-      co cS cZ cmin co caddc co cS cS caddc co cR cZ cmul co cZ caddc co cmin
-      co c1 cR caddc co cT cmul co c1 cR caddc co cZ cmul co cmin co wph cS cS
-      caddc co cR cZ cmul co cZ caddc co cmin co cS cR cZ cmul co cmin co cS
-      cZ cmin co caddc co wph cS cS cR cZ cmul co cZ rmblpol.2 rmblpol.2 wph
-      cR cZ rmblpol.1 rmblpol.4 mulcld rmblpol.4 addsub4d eqcomd wph c1 cR
-      caddc co cT cmul co c1 cR caddc co cZ cmul co cmin co cS cS caddc co cR
-      cZ cmul co cZ caddc co cmin co wph c1 cR caddc co cT cmul co cS cS caddc
-      co c1 cR caddc co cZ cmul co cR cZ cmul co cZ caddc co cmin wph c1 cR
-      caddc co cT cmul co c2 cS cmul co cS cS caddc co rmblpol.6 wph cS
-      rmblpol.2 2timesd eqtrd wph c1 cR caddc co cZ cmul co cZ cR cZ cmul co
-      caddc co cR cZ cmul co cZ caddc co wph c1 cR caddc co cZ cmul co c1 cZ
-      cmul co cR cZ cmul co caddc co cZ cR cZ cmul co caddc co wph c1 cR cZ
-      wph 1cnd rmblpol.1 rmblpol.4 adddird wph c1 cZ cmul co cZ cR cZ cmul co
-      caddc wph cZ rmblpol.4 mullidd oveq1d eqtrd wph cZ cR cZ cmul co
-      rmblpol.4 wph cR cZ rmblpol.1 rmblpol.4 mulcld addcomd eqtrd oveq12d
-      eqcomd eqtrd wph c1 cR caddc co cT cZ cmin co cmul co c1 cR caddc co cT
-      cmul co c1 cR caddc co cZ cmul co cmin co wph c1 cR caddc co cT cZ wph
-      c1 cR wph 1cnd rmblpol.1 addcld rmblpol.3 rmblpol.4 subdid eqcomd eqtrd
-      wph cS cR cZ cmul co cmin co cS cZ cmin co cmin co c1 cZ cmul co cR cZ
-      cmul co cmin co c1 cR cmin co cZ cmul co wph cS cR cZ cmul co cmin co cS
-      cZ cmin co cmin co cZ cR cZ cmul co cmin co c1 cZ cmul co cR cZ cmul co
-      cmin co wph cS cR cZ cmul co cZ rmblpol.2 wph cR cZ rmblpol.1 rmblpol.4
-      mulcld rmblpol.4 nnncan1d wph c1 cZ cmul co cR cZ cmul co cmin co cZ cR
-      cZ cmul co cmin co wph c1 cZ cmul co cZ cR cZ cmul co cmin wph cZ
-      rmblpol.4 mullidd oveq1d eqcomd eqtrd wph c1 cR cmin co cZ cmul co c1 cZ
-      cmul co cR cZ cmul co cmin co wph c1 cR cZ wph 1cnd rmblpol.1 rmblpol.4
-      subdird eqcomd eqtrd oveq12d eqtrd wph c1 cR caddc co cT cZ cmin co c1
-      cR cmin co cZ wph c1 cR wph 1cnd rmblpol.1 addcld wph cT cZ rmblpol.3
+      subsq syl2anc wph cS cR cZ cmul co cmin co cS cZ cmin co caddc c1 cR
+      caddc co cT cmul co c1 cR caddc co cZ cmul cmin c1 cR caddc co cT cZ
+      cmin co cmul wph cS cR cZ cmul co cmin co cS cZ cmin co caddc cS cS
+      caddc co cR cZ cmul co cZ caddc cmin c1 cR caddc co cT cmul co c1 cR
+      caddc co cZ cmul co cmin wph cS cS caddc co cR cZ cmul co cZ caddc co
+      cmin co cS cR cZ cmul co cmin co cS cZ cmin co caddc co wph cS cS cR cZ
+      cmul co cZ rmblpol.2 rmblpol.2 wph cR cZ rmblpol.1 rmblpol.4 mulcld
+      rmblpol.4 addsub4d eqcomd wph c1 cR caddc co cT cmul co cS cS caddc co
+      c1 cR caddc co cZ cmul co cR cZ cmul co cZ caddc co cmin wph c1 cR caddc
+      co cT cmul co c2 cS cmul co cS cS caddc co rmblpol.6 wph cS rmblpol.2
+      2timesd eqtrd wph c1 cR caddc co cZ cmul co cZ cR cZ cmul co caddc co cR
+      cZ cmul co cZ caddc co wph c1 cR caddc co cZ cmul co c1 cZ cmul co cR cZ
+      cmul co caddc co cZ cR cZ cmul co caddc co wph c1 cR cZ wph 1cnd
+      rmblpol.1 rmblpol.4 adddird wph c1 cZ cmul co cZ cR cZ cmul co caddc wph
+      cZ rmblpol.4 mullidd oveq1d eqtrd wph cZ cR cZ cmul co rmblpol.4 wph cR
+      cZ rmblpol.1 rmblpol.4 mulcld addcomd eqtrd oveq12d rmrg319 wph c1 cR
+      caddc co cT cZ wph c1 cR wph 1cnd rmblpol.1 addcld rmblpol.3 rmblpol.4
+      subdid rmrg319 wph cS cR cZ cmul co cmin co cS cZ cmin co cmin c1 cZ
+      cmul co cR cZ cmul cmin c1 cR cmin co cZ cmul wph cS cR cZ cmul co cmin
+      co cS cZ cmin co cmin cZ cR cZ cmul cmin c1 cZ cmul co cR cZ cmul co
+      cmin wph cS cR cZ cmul co cZ rmblpol.2 wph cR cZ rmblpol.1 rmblpol.4
+      mulcld rmblpol.4 nnncan1d wph c1 cZ cmul co cZ cR cZ cmul co cmin wph cZ
+      rmblpol.4 mullidd oveq1d rmrg319 wph c1 cR cZ wph 1cnd rmblpol.1
+      rmblpol.4 subdird rmrg319 rmts267 wph c1 cR caddc co cT cZ cmin co c1 cR
+      cmin co cZ wph c1 cR wph 1cnd rmblpol.1 addcld wph cT cZ rmblpol.3
       rmblpol.4 subcld wph c1 cR wph 1cnd rmblpol.1 subcld rmblpol.4 mul4d
       eqtrd wph cT cZ cmin co cZ cmul co cZ cT cZ cmin co cmul co c1 cR caddc
       co c1 cR cmin co cmul co cmul wph cT cZ cmin co cZ wph cT cZ rmblpol.3
-      rmblpol.4 subcld rmblpol.4 mulcomd oveq2d eqtrd eqtrd $.
+      rmblpol.4 subcld rmblpol.4 mulcomd oveq2d eqtrd rmut248 $.
   $( The denominator has the same common factor (1+R)(1-R) as the numerator.
     $)
   rmbldenom $p |- ( ph -> ( ( ( 1 - ( S x. Z ) ) ^ 2 ) - ( R x. ( ( S - Z ) ^
@@ -93,61 +81,52 @@ ${
       cmul co wph c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmin co c2 cexp
       co cmul co cmin co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co
       caddc co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co cmin co cmul
-      co c1 cR caddc co c1 cT cZ cmul co cmin co cmul co c1 cR cmin co cmul co
-      wph c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmin co c2 cexp co cmul
-      co cmin co c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmul co cmin co
+      c1 cR caddc co c1 cT cZ cmul co cmin co cmul co c1 cR cmin co wph c1 cS
+      cZ cmul co cmin co c2 cexp co cR cS cZ cmin co c2 cexp co cmul co cmin
+      cR cS cZ cmul co cmin co c2 cexp co c1 cS cZ cmul co cmin co cR cS cZ
+      cmul co cmin co caddc co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin
+      co cmin co cmul co wph cR cS cZ cmin co c2 cexp co cmul co cS cS cZ cmin
+      co cmul co c2 cexp co cR cS cZ cmul co cmin co c2 cexp co wph cR cS cZ
+      cmin co c2 cexp co cmul cS c2 cexp co cS cZ cmin co c2 cexp cmul cS cS
+      cZ cmin co cmul co c2 cexp wph cS c2 cexp co cS cZ cmin co c2 cexp co
+      cmul co cR cS cZ cmin co c2 cexp co cmul co wph cS c2 cexp co cR cS cZ
+      cmin co c2 cexp co cmul rmblpol.5 oveq1d eqcomd wph cS cS cZ cmin co
+      rmblpol.2 wph cS cZ rmblpol.2 rmblpol.4 subcld sqmuld rmrg319 wph cS cS
+      cZ cmin co cmul co cR cS cZ cmul co cmin co c2 cexp wph cS cS cZ cmin co
+      cmul co cS cS cmul co cS cZ cmul co cmin co cR cS cZ cmul co cmin co wph
+      cS cS cZ rmblpol.2 rmblpol.2 rmblpol.4 subdid wph cS cS cmul co cR cS cZ
+      cmul co cmin wph cS cS cmul co cS c2 cexp co cR wph cS c2 cexp co cS cS
+      cmul co wph cS rmblpol.2 sqvald eqcomd rmblpol.5 eqtrd oveq1d eqtrd
+      oveq1d eqtrd wph c1 cS cZ cmul co cmin co cc wcel cR cS cZ cmul co cmin
+      co cc wcel c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmul co cmin co
       c2 cexp co cmin co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co
       caddc co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co cmin co cmul
-      co wph cR cS cZ cmin co c2 cexp co cmul co cR cS cZ cmul co cmin co c2
-      cexp co c1 cS cZ cmul co cmin co c2 cexp co cmin wph cR cS cZ cmin co c2
-      cexp co cmul co cS cS cZ cmin co cmul co c2 cexp co cR cS cZ cmul co
-      cmin co c2 cexp co wph cR cS cZ cmin co c2 cexp co cmul co cS c2 cexp co
-      cS cZ cmin co c2 cexp co cmul co cS cS cZ cmin co cmul co c2 cexp co wph
-      cS c2 cexp co cS cZ cmin co c2 cexp co cmul co cR cS cZ cmin co c2 cexp
-      co cmul co wph cS c2 cexp co cR cS cZ cmin co c2 cexp co cmul rmblpol.5
-      oveq1d eqcomd wph cS cS cZ cmin co cmul co c2 cexp co cS c2 cexp co cS
-      cZ cmin co c2 cexp co cmul co wph cS cS cZ cmin co rmblpol.2 wph cS cZ
-      rmblpol.2 rmblpol.4 subcld sqmuld eqcomd eqtrd wph cS cS cZ cmin co cmul
-      co cR cS cZ cmul co cmin co c2 cexp wph cS cS cZ cmin co cmul co cS cS
-      cmul co cS cZ cmul co cmin co cR cS cZ cmul co cmin co wph cS cS cZ
-      rmblpol.2 rmblpol.2 rmblpol.4 subdid wph cS cS cmul co cR cS cZ cmul co
-      cmin wph cS cS cmul co cS c2 cexp co cR wph cS c2 cexp co cS cS cmul co
-      wph cS rmblpol.2 sqvald eqcomd rmblpol.5 eqtrd oveq1d eqtrd oveq1d eqtrd
-      oveq2d wph c1 cS cZ cmul co cmin co cc wcel cR cS cZ cmul co cmin co cc
-      wcel c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmul co cmin co c2
-      cexp co cmin co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co caddc
-      co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co cmin co cmul co
-      wceq wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld
-      subcld wph cR cS cZ cmul co rmblpol.1 wph cS cZ rmblpol.2 rmblpol.4
-      mulcld subcld c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co subsq
-      syl2anc eqtrd wph c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co
-      caddc co c1 cR caddc co c1 cT cZ cmul co cmin co cmul co c1 cS cZ cmul
-      co cmin co cR cS cZ cmul co cmin co cmin co c1 cR cmin co cmul wph c1 cS
-      cZ cmul co cmin co cR cS cZ cmul co cmin co caddc co c1 cR caddc co cS
-      cZ cmul co cS cZ cmul co caddc co cmin co c1 cR caddc co c1 cT cZ cmul
-      co cmin co cmul co wph c1 cR caddc co cS cZ cmul co cS cZ cmul co caddc
-      co cmin co c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin co caddc co
-      wph c1 cR cS cZ cmul co cS cZ cmul co wph 1cnd rmblpol.1 wph cS cZ
-      rmblpol.2 rmblpol.4 mulcld wph cS cZ rmblpol.2 rmblpol.4 mulcld addsub4d
-      eqcomd wph c1 cR caddc co c1 cT cZ cmul co cmin co cmul co c1 cR caddc
-      co cS cZ cmul co cS cZ cmul co caddc co cmin co wph c1 cR caddc co cT cZ
-      cmul co cS cZ cmul co cS cZ cmul co caddc co wph c1 cR wph 1cnd
-      rmblpol.1 addcld wph cT cZ rmblpol.3 rmblpol.4 mulcld wph c1 cR caddc co
-      cT cZ cmul co cmul co c2 cS cZ cmul co cmul co cS cZ cmul co cS cZ cmul
-      co caddc co wph c1 cR caddc co cT cZ cmul co cmul co c2 cS cmul co cZ
-      cmul co c2 cS cZ cmul co cmul co wph c1 cR caddc co cT cZ cmul co cmul
-      co c1 cR caddc co cT cmul co cZ cmul co c2 cS cmul co cZ cmul co wph c1
-      cR caddc co cT cmul co cZ cmul co c1 cR caddc co cT cZ cmul co cmul co
-      wph c1 cR caddc co cT cZ wph c1 cR wph 1cnd rmblpol.1 addcld rmblpol.3
-      rmblpol.4 mulassd eqcomd wph c1 cR caddc co cT cmul co c2 cS cmul co cZ
-      cmul rmblpol.6 oveq1d eqtrd wph c2 cS cZ wph 2cnd rmblpol.2 rmblpol.4
-      mulassd eqtrd wph cS cZ cmul co wph cS cZ rmblpol.2 rmblpol.4 mulcld
-      2timesd eqtrd mul1subeqd eqcomd eqtrd wph c1 cR cS cZ cmul co wph 1cnd
-      rmblpol.1 wph cS cZ rmblpol.2 rmblpol.4 mulcld nnncan2d oveq12d eqtrd
-      wph c1 cR caddc co c1 cT cZ cmul co cmin co c1 cR cmin co wph c1 cR wph
-      1cnd rmblpol.1 addcld wph c1 cT cZ cmul co wph 1cnd wph cT cZ rmblpol.3
-      rmblpol.4 mulcld subcld wph c1 cR wph 1cnd rmblpol.1 subcld mul32d eqtrd
-      $.
+      co wceq wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4
+      mulcld subcld wph cR cS cZ cmul co rmblpol.1 wph cS cZ rmblpol.2
+      rmblpol.4 mulcld subcld c1 cS cZ cmul co cmin co cR cS cZ cmul co cmin
+      co subsq syl2anc rmcs300 wph c1 cS cZ cmul co cmin co cR cS cZ cmul co
+      cmin co caddc c1 cR caddc co cS cZ cmul co cS cZ cmul co caddc cmin c1
+      cR caddc co c1 cT cZ cmul co cmin co cmul wph c1 cR caddc co cS cZ cmul
+      co cS cZ cmul co caddc co cmin co c1 cS cZ cmul co cmin co cR cS cZ cmul
+      co cmin co caddc co wph c1 cR cS cZ cmul co cS cZ cmul co wph 1cnd
+      rmblpol.1 wph cS cZ rmblpol.2 rmblpol.4 mulcld wph cS cZ rmblpol.2
+      rmblpol.4 mulcld addsub4d eqcomd wph c1 cR caddc co cT cZ cmul co cS cZ
+      cmul co cS cZ cmul co caddc co wph c1 cR wph 1cnd rmblpol.1 addcld wph
+      cT cZ rmblpol.3 rmblpol.4 mulcld wph c1 cR caddc co cT cZ cmul co cmul
+      co c2 cS cZ cmul co cmul co cS cZ cmul co cS cZ cmul co caddc co wph c1
+      cR caddc co cT cZ cmul co cmul co c2 cS cmul co cZ cmul co c2 cS cZ cmul
+      co cmul co wph c1 cR caddc co cT cZ cmul co cmul co c1 cR caddc co cT
+      cmul co cZ cmul co c2 cS cmul co cZ cmul co wph c1 cR caddc co cT cmul
+      co cZ cmul co c1 cR caddc co cT cZ cmul co cmul co wph c1 cR caddc co cT
+      cZ wph c1 cR wph 1cnd rmblpol.1 addcld rmblpol.3 rmblpol.4 mulassd
+      eqcomd wph c1 cR caddc co cT cmul co c2 cS cmul co cZ cmul rmblpol.6
+      oveq1d eqtrd wph c2 cS cZ wph 2cnd rmblpol.2 rmblpol.4 mulassd eqtrd wph
+      cS cZ cmul co wph cS cZ rmblpol.2 rmblpol.4 mulcld 2timesd eqtrd
+      mul1subeqd rmrg319 wph c1 cR cS cZ cmul co wph 1cnd rmblpol.1 wph cS cZ
+      rmblpol.2 rmblpol.4 mulcld nnncan2d rmts267 wph c1 cR caddc co c1 cT cZ
+      cmul co cmin co c1 cR cmin co wph c1 cR wph 1cnd rmblpol.1 addcld wph c1
+      cT cZ cmul co wph 1cnd wph cT cZ rmblpol.3 rmblpol.4 mulcld subcld wph
+      c1 cR wph 1cnd rmblpol.1 subcld mul32d eqtrd $.
   rmblrat.1 $e |- ( ph -> Y e. CC ) $.
   rmblrat.2 $e |- ( ph -> ( Y x. ( 1 - ( S x. Z ) ) ) = ( S - Z ) ) $.
   rmblrat.3 $e |- ( ph -> ( 1 - ( S x. Z ) ) =/= 0 ) $.
@@ -169,86 +148,77 @@ ${
       cmul co cmin co cdiv co wph cR cY c2 cexp co cmin co c1 cR cY c2 cexp co
       cmul co cmin co cdiv co cR cY c2 cexp co cmin co c1 cS cZ cmul co cmin
       co c2 cexp co cmul co c1 cR cY c2 cexp co cmul co cmin co c1 cS cZ cmul
-      co cmin co c2 cexp co cmul co cdiv co c1 cR caddc co c1 cR cmin co cmul
-      co cZ cT cZ cmin co cmul co cmul co c1 cR caddc co c1 cR cmin co cmul co
-      c1 cT cZ cmul co cmin co cmul co cdiv co wph cR cY c2 cexp co cmin co c1
-      cS cZ cmul co cmin co c2 cexp co cmul co c1 cR cY c2 cexp co cmul co
-      cmin co c1 cS cZ cmul co cmin co c2 cexp co cmul co cdiv co cR cY c2
-      cexp co cmin co c1 cR cY c2 cexp co cmul co cmin co cdiv co wph cR cY c2
-      cexp co cmin co c1 cR cY c2 cexp co cmul co cmin co c1 cS cZ cmul co
-      cmin co c2 cexp co wph cR cY c2 cexp co rmblpol.1 wph cY rmblrat.1 sqcld
-      subcld wph c1 cR cY c2 cexp co cmul co wph 1cnd wph cR cY c2 cexp co
-      rmblpol.1 wph cY rmblrat.1 sqcld mulcld subcld wph c1 cS cZ cmul co cmin
-      co wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld
-      subcld sqcld rmblrat.6 wph c1 cS cZ cmul co cmin co c2 cexp co cc0 wne
-      c1 cS cZ cmul co cmin co cc0 wne rmblrat.3 wph c1 cS cZ cmul co cmin co
-      cc wcel c1 cS cZ cmul co cmin co c2 cexp co cc0 wne c1 cS cZ cmul co
-      cmin co cc0 wne wb wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2
-      rmblpol.4 mulcld subcld c1 cS cZ cmul co cmin co sqne0 syl mpbird
-      divcan5rd eqcomd wph cR cY c2 cexp co cmin co c1 cS cZ cmul co cmin co
-      c2 cexp co cmul co c1 cR caddc co c1 cR cmin co cmul co cZ cT cZ cmin co
-      cmul co cmul co c1 cR cY c2 cexp co cmul co cmin co c1 cS cZ cmul co
-      cmin co c2 cexp co cmul co c1 cR caddc co c1 cR cmin co cmul co c1 cT cZ
-      cmul co cmin co cmul co cdiv wph cR cY c2 cexp co cmin co c1 cS cZ cmul
-      co cmin co c2 cexp co cmul co cR c1 cS cZ cmul co cmin co c2 cexp co
-      cmul co cS cZ cmin co c2 cexp co cmin co c1 cR caddc co c1 cR cmin co
-      cmul co cZ cT cZ cmin co cmul co cmul co wph cR cY c2 cexp co cmin co c1
-      cS cZ cmul co cmin co c2 cexp co cmul co cR c1 cS cZ cmul co cmin co c2
-      cexp co cmul co cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul
-      co cmin co cR c1 cS cZ cmul co cmin co c2 cexp co cmul co cS cZ cmin co
-      c2 cexp co cmin co wph cR cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp
-      co rmblpol.1 wph cY rmblrat.1 sqcld wph c1 cS cZ cmul co cmin co wph c1
-      cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld
-      subdird wph cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul co cS
-      cZ cmin co c2 cexp co cR c1 cS cZ cmul co cmin co c2 cexp co cmul co
-      cmin wph cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul co cY c1
-      cS cZ cmul co cmin co cmul co c2 cexp co cS cZ cmin co c2 cexp co wph cY
-      c1 cS cZ cmul co cmin co cmul co c2 cexp co cY c2 cexp co c1 cS cZ cmul
-      co cmin co c2 cexp co cmul co wph cY c1 cS cZ cmul co cmin co rmblrat.1
-      wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld
-      subcld sqmuld eqcomd wph cY c1 cS cZ cmul co cmin co cmul co cS cZ cmin
-      co c2 cexp rmblrat.2 oveq1d eqtrd oveq2d eqtrd wph cR cS cT cZ rmblpol.1
-      rmblpol.2 rmblpol.3 rmblpol.4 rmblpol.5 rmblpol.6 rmblnum eqtrd wph c1
-      cR cY c2 cexp co cmul co cmin co c1 cS cZ cmul co cmin co c2 cexp co
-      cmul co c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmin co c2 cexp co
-      cmul co cmin co c1 cR caddc co c1 cR cmin co cmul co c1 cT cZ cmul co
-      cmin co cmul co wph c1 cR cY c2 cexp co cmul co cmin co c1 cS cZ cmul co
-      cmin co c2 cexp co cmul co c1 c1 cS cZ cmul co cmin co c2 cexp co cmul
-      co cR cY c2 cexp co cmul co c1 cS cZ cmul co cmin co c2 cexp co cmul co
-      cmin co c1 cS cZ cmul co cmin co c2 cexp co cR cS cZ cmin co c2 cexp co
-      cmul co cmin co wph c1 cR cY c2 cexp co cmul co c1 cS cZ cmul co cmin co
-      c2 cexp co wph 1cnd wph cR cY c2 cexp co rmblpol.1 wph cY rmblrat.1
-      sqcld mulcld wph c1 cS cZ cmul co cmin co wph c1 cS cZ cmul co wph 1cnd
-      wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld subdird wph c1 c1 cS
-      cZ cmul co cmin co c2 cexp co cmul co c1 cS cZ cmul co cmin co c2 cexp
-      co cR cY c2 cexp co cmul co c1 cS cZ cmul co cmin co c2 cexp co cmul co
-      cR cS cZ cmin co c2 cexp co cmul co cmin wph c1 cS cZ cmul co cmin co c2
-      cexp co wph c1 cS cZ cmul co cmin co wph c1 cS cZ cmul co wph 1cnd wph
-      cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld mullidd wph cR cY c2 cexp
-      co cmul co c1 cS cZ cmul co cmin co c2 cexp co cmul co cR cY c2 cexp co
-      c1 cS cZ cmul co cmin co c2 cexp co cmul co cmul co cR cS cZ cmin co c2
-      cexp co cmul co wph cR cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co
-      rmblpol.1 wph cY rmblrat.1 sqcld wph c1 cS cZ cmul co cmin co wph c1 cS
-      cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld
-      mulassd wph cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul co cS
-      cZ cmin co c2 cexp co cR cmul wph cY c2 cexp co c1 cS cZ cmul co cmin co
-      c2 cexp co cmul co cY c1 cS cZ cmul co cmin co cmul co c2 cexp co cS cZ
+      co cmin co c2 cexp co cmul co cdiv c1 cR caddc co c1 cR cmin co cmul co
+      cZ cT cZ cmin co cmul co cmul co c1 cR caddc co c1 cR cmin co cmul co c1
+      cT cZ cmul co cmin co cmul co wph cR cY c2 cexp co cmin co c1 cS cZ cmul
+      co cmin co c2 cexp co cmul co c1 cR cY c2 cexp co cmul co cmin co c1 cS
+      cZ cmul co cmin co c2 cexp co cmul co cdiv co cR cY c2 cexp co cmin co
+      c1 cR cY c2 cexp co cmul co cmin co cdiv co wph cR cY c2 cexp co cmin co
+      c1 cR cY c2 cexp co cmul co cmin co c1 cS cZ cmul co cmin co c2 cexp co
+      wph cR cY c2 cexp co rmblpol.1 wph cY rmblrat.1 sqcld subcld wph c1 cR
+      cY c2 cexp co cmul co wph 1cnd wph cR cY c2 cexp co rmblpol.1 wph cY
+      rmblrat.1 sqcld mulcld subcld wph c1 cS cZ cmul co cmin co wph c1 cS cZ
+      cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld
+      rmblrat.6 wph c1 cS cZ cmul co cmin co c2 cexp co cc0 wne c1 cS cZ cmul
+      co cmin co cc0 wne c1 cS cZ cmul co cmin co cc wcel rmblrat.3 wph c1 cS
+      cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld c1 cS cZ
+      cmul co cmin co sqne0 rmut134 divcan5rd eqcomd wph cR cY c2 cexp co cmin
+      co c1 cS cZ cmul co cmin co c2 cexp co cmul co cR c1 cS cZ cmul co cmin
+      co c2 cexp co cmul co cS cZ cmin co c2 cexp co cmin co c1 cR caddc co c1
+      cR cmin co cmul co cZ cT cZ cmin co cmul co cmul co wph cR cY c2 cexp co
+      cmin co c1 cS cZ cmul co cmin co c2 cexp co cmul co cR c1 cS cZ cmul co
+      cmin co c2 cexp co cmul co cY c2 cexp co c1 cS cZ cmul co cmin co c2
+      cexp co cmul co cmin co cR c1 cS cZ cmul co cmin co c2 cexp co cmul co
+      cS cZ cmin co c2 cexp co cmin co wph cR cY c2 cexp co c1 cS cZ cmul co
+      cmin co c2 cexp co rmblpol.1 wph cY rmblrat.1 sqcld wph c1 cS cZ cmul co
+      cmin co wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4
+      mulcld subcld sqcld subdird wph cY c2 cexp co c1 cS cZ cmul co cmin co
+      c2 cexp co cmul co cS cZ cmin co c2 cexp co cR c1 cS cZ cmul co cmin co
+      c2 cexp co cmul co cmin wph cY c2 cexp co c1 cS cZ cmul co cmin co c2
+      cexp co cmul co cY c1 cS cZ cmul co cmin co cmul co c2 cexp co cS cZ
       cmin co c2 cexp co wph cY c1 cS cZ cmul co cmin co cmul co c2 cexp co cY
       c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul co wph cY c1 cS cZ
       cmul co cmin co rmblrat.1 wph c1 cS cZ cmul co wph 1cnd wph cS cZ
       rmblpol.2 rmblpol.4 mulcld subcld sqmuld eqcomd wph cY c1 cS cZ cmul co
       cmin co cmul co cS cZ cmin co c2 cexp rmblrat.2 oveq1d eqtrd oveq2d
-      eqtrd oveq12d eqtrd wph cR cS cT cZ rmblpol.1 rmblpol.2 rmblpol.3
-      rmblpol.4 rmblpol.5 rmblpol.6 rmbldenom eqtrd oveq12d eqtrd wph cZ cT cZ
-      cmin co cmul co c1 cT cZ cmul co cmin co c1 cR caddc co c1 cR cmin co
-      cmul co wph cZ cT cZ cmin co rmblpol.4 wph cT cZ rmblpol.3 rmblpol.4
-      subcld mulcld wph c1 cT cZ cmul co wph 1cnd wph cT cZ rmblpol.3
-      rmblpol.4 mulcld subcld wph c1 cR caddc co c1 cR cmin co wph c1 cR wph
-      1cnd rmblpol.1 addcld wph c1 cR wph 1cnd rmblpol.1 subcld mulcld
-      rmblrat.5 rmblrat.4 divcan5d eqtrd wph cZ cT cZ cmin co c1 cT cZ cmul co
-      cmin co rmblpol.4 wph cT cZ rmblpol.3 rmblpol.4 subcld wph c1 cT cZ cmul
-      co wph 1cnd wph cT cZ rmblpol.3 rmblpol.4 mulcld subcld rmblrat.5
-      divassd eqtrd eqcomd $.
+      eqtrd wph cR cS cT cZ rmblpol.1 rmblpol.2 rmblpol.3 rmblpol.4 rmblpol.5
+      rmblpol.6 rmblnum eqtrd wph c1 cR cY c2 cexp co cmul co cmin co c1 cS cZ
+      cmul co cmin co c2 cexp co cmul co c1 cS cZ cmul co cmin co c2 cexp co
+      cR cS cZ cmin co c2 cexp co cmul co cmin co c1 cR caddc co c1 cR cmin co
+      cmul co c1 cT cZ cmul co cmin co cmul co wph c1 cR cY c2 cexp co cmul co
+      cmin co c1 cS cZ cmul co cmin co c2 cexp co cmul co c1 c1 cS cZ cmul co
+      cmin co c2 cexp co cmul co cR cY c2 cexp co cmul co c1 cS cZ cmul co
+      cmin co c2 cexp co cmul co cmin c1 cS cZ cmul co cmin co c2 cexp co cR
+      cS cZ cmin co c2 cexp co cmul co wph c1 cR cY c2 cexp co cmul co c1 cS
+      cZ cmul co cmin co c2 cexp co wph 1cnd wph cR cY c2 cexp co rmblpol.1
+      wph cY rmblrat.1 sqcld mulcld wph c1 cS cZ cmul co cmin co wph c1 cS cZ
+      cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld
+      subdird wph c1 cS cZ cmul co cmin co c2 cexp co wph c1 cS cZ cmul co
+      cmin co wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4
+      mulcld subcld sqcld mullidd wph cR cY c2 cexp co cmul co c1 cS cZ cmul
+      co cmin co c2 cexp co cmul co cR cY c2 cexp co c1 cS cZ cmul co cmin co
+      c2 cexp co cmul co cmul co cR cS cZ cmin co c2 cexp co cmul co wph cR cY
+      c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co rmblpol.1 wph cY
+      rmblrat.1 sqcld wph c1 cS cZ cmul co cmin co wph c1 cS cZ cmul co wph
+      1cnd wph cS cZ rmblpol.2 rmblpol.4 mulcld subcld sqcld mulassd wph cY c2
+      cexp co c1 cS cZ cmul co cmin co c2 cexp co cmul co cS cZ cmin co c2
+      cexp co cR cmul wph cY c2 cexp co c1 cS cZ cmul co cmin co c2 cexp co
+      cmul co cY c1 cS cZ cmul co cmin co cmul co c2 cexp co cS cZ cmin co c2
+      cexp co wph cY c1 cS cZ cmul co cmin co cmul co c2 cexp co cY c2 cexp co
+      c1 cS cZ cmul co cmin co c2 cexp co cmul co wph cY c1 cS cZ cmul co cmin
+      co rmblrat.1 wph c1 cS cZ cmul co wph 1cnd wph cS cZ rmblpol.2 rmblpol.4
+      mulcld subcld sqmuld eqcomd wph cY c1 cS cZ cmul co cmin co cmul co cS
+      cZ cmin co c2 cexp rmblrat.2 oveq1d eqtrd oveq2d eqtrd rmts267 wph cR cS
+      cT cZ rmblpol.1 rmblpol.2 rmblpol.3 rmblpol.4 rmblpol.5 rmblpol.6
+      rmbldenom eqtrd rmts267 wph cZ cT cZ cmin co cmul co c1 cT cZ cmul co
+      cmin co c1 cR caddc co c1 cR cmin co cmul co wph cZ cT cZ cmin co
+      rmblpol.4 wph cT cZ rmblpol.3 rmblpol.4 subcld mulcld wph c1 cT cZ cmul
+      co wph 1cnd wph cT cZ rmblpol.3 rmblpol.4 mulcld subcld wph c1 cR caddc
+      co c1 cR cmin co wph c1 cR wph 1cnd rmblpol.1 addcld wph c1 cR wph 1cnd
+      rmblpol.1 subcld mulcld rmblrat.5 rmblrat.4 divcan5d eqtrd wph cZ cT cZ
+      cmin co c1 cT cZ cmul co cmin co rmblpol.4 wph cT cZ rmblpol.3 rmblpol.4
+      subcld wph c1 cT cZ cmul co wph 1cnd wph cT cZ rmblpol.3 rmblpol.4
+      mulcld subcld rmblrat.5 divassd eqtrd eqcomd $.
 $}
 
 ${

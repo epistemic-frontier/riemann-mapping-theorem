@@ -169,16 +169,13 @@ ${
       cK cfv cP ccnv cV cima wcel wa cV cW vm cv cK cfv cP cfv cn cB cP wf cV
       cW wss wa cV cW wss vm cv cK cfv cP ccnv cV cima wcel cn cB cP wf cV cW
       wss simpr adantr cn cB cP wf cV cW wss wa vm cv cK cfv cP ccnv cV cima
-      wcel wa vm cv cK cfv cn wcel vm cv cK cfv cP cfv cV wcel cn cB cP wf cV
-      cW wss wa vm cv cK cfv cP ccnv cV cima wcel wa vm cv cK cfv cP ccnv cV
-      cima wcel vm cv cK cfv cn wcel vm cv cK cfv cP cfv cV wcel wa cn cB cP
-      wf cV cW wss wa vm cv cK cfv cP ccnv cV cima wcel simpr cn cB cP wf cV
-      cW wss wa vm cv cK cfv cP ccnv cV cima wcel vm cv cK cfv cn wcel vm cv
-      cK cfv cP cfv cV wcel wa wb vm cv cK cfv cP ccnv cV cima wcel cn cB cP
-      wf cV cW wss wa cP cn wfn vm cv cK cfv cP ccnv cV cima wcel vm cv cK cfv
-      cn wcel vm cv cK cfv cP cfv cV wcel wa wb cn cB cP wf cV cW wss wa cn cB
-      cP cn cB cP wf cV cW wss simpl ffnd cn vm cv cK cfv cV cP elpreima syl
-      adantr mpbid simprd sseldd ex ralimdv reximdv syl mpd $.
+      wcel wa vm cv cK cfv cn wcel vm cv cK cfv cP cfv cV wcel vm cv cK cfv cP
+      ccnv cV cima wcel cn cB cP wf cV cW wss wa vm cv cK cfv cP ccnv cV cima
+      wcel simpr cn cB cP wf cV cW wss wa vm cv cK cfv cP ccnv cV cima wcel vm
+      cv cK cfv cn wcel vm cv cK cfv cP cfv cV wcel wa wb vm cv cK cfv cP ccnv
+      cV cima wcel cP cn wfn cn cB cP wf cV cW wss wa cn cB cP cn cB cP wf cV
+      cW wss simpl ffnd cn vm cv cK cfv cV cP elpreima rmctrl088 rmws363
+      sseldd ex ralimdv reximdv syl mpd $.
 $}
 
 ${
@@ -434,13 +431,11 @@ ${
     all neighborhoods. $)
   rmdiagtop $p |- ( ph -> ( P o. K ) ( ~~>t ` J ) Z ) $=
     wph cP cK ccom cZ cJ clm cfv wbr cZ cB wcel cZ vu cv wcel vm cv cK cfv cP
-      cfv vu cv wcel vm vt cv cuz cfv wral vt cn wrex wi vu cJ wral wa wph cZ
-      cB wcel cZ vu cv wcel vm cv cK cfv cP cfv vu cv wcel vm vt cv cuz cfv
-      wral vt cn wrex wi vu cJ wral rmdiagtop.4 rmdiagtop.5 jca wph cJ cB
-      ctopon cfv wcel cn cB cP wf cn cn cK wf w3a cP cK ccom cZ cJ clm cfv wbr
-      cZ cB wcel cZ vu cv wcel vm cv cK cfv cP cfv vu cv wcel vm vt cv cuz cfv
-      wral vt cn wrex wi vu cJ wral wa wb wph cJ cB ctopon cfv wcel cn cB cP
-      wf cn cn cK wf rmdiagtop.1 rmdiagtop.2 rmdiagtop.3 3jca cJ cB ctopon cfv
+      cfv vu cv wcel vm vt cv cuz cfv wral vt cn wrex wi vu cJ wral wa cJ cB
+      ctopon cfv wcel cn cB cP wf cn cn cK wf w3a wph cZ cB wcel cZ vu cv wcel
+      vm cv cK cfv cP cfv vu cv wcel vm vt cv cuz cfv wral vt cn wrex wi vu cJ
+      wral rmdiagtop.4 rmdiagtop.5 jca wph cJ cB ctopon cfv wcel cn cB cP wf
+      cn cn cK wf rmdiagtop.1 rmdiagtop.2 rmdiagtop.3 3jca cJ cB ctopon cfv
       wcel cn cB cP wf cn cn cK wf w3a vu vm cv cK cfv cP cfv cZ vt vm cP cK
       ccom cJ c1 cB cn cJ cB ctopon cfv wcel cn cB cP wf cn cn cK wf w3a cJ cB
       ctopon cfv wcel cn cB cP wf cn cn cK wf cJ cB ctopon cfv wcel cn cB cP
@@ -456,7 +451,7 @@ ${
       cJ cB ctopon cfv wcel cn cB cP wf cn cn cK wf w3a cJ cB ctopon cfv wcel
       cn cB cP wf cn cn cK wf cJ cB ctopon cfv wcel cn cB cP wf cn cn cK wf
       w3a id simp3d adantr cJ cB ctopon cfv wcel cn cB cP wf cn cn cK wf w3a
-      vm cv cn wcel simpr fvco3d lmbrf syl mpbird $.
+      vm cv cn wcel simpr fvco3d lmbrf rmut134 $.
 $}
 
 ${
@@ -477,6 +472,15 @@ ${
       wcel wph 1z a1i wph cn cB cc cP rmdiagcc.3 rmdiagcc.2 fssd cZ cP ccnfld
       ctopn cfv c1 cn ccnfld ctopn cfv eqid nnuz lmclimf syl2anc mpbid $.
 $}
+${
+  $d ph x $.
+  rmrg384.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
+  $( Shared derivation using ralrimiva, ex. $)
+  rmrg384 $p |- ( ph -> A. x e. A ( ps -> ch ) ) $=
+    wph wps wch wi vx cA wph vx cv cA wcel wa wps wch rmrg384.1 ex ralrimiva
+      $.
+$}
+
 
 ${
   $d a b n s t m u $.
@@ -566,45 +570,43 @@ ${
       vn cv cF cfv cfv cmpt vm ccnfld ctopn cfv cB crest co cK cZ
       rmdiaglimit.2 rmdiaglimit.5 rmdiaglimit.12 rmdiaglimit.13 wph cZ vu cv
       wcel vm cv cK cfv vn cn cX vn cv cF cfv cfv cmpt cfv vu cv wcel vm vt cv
-      cuz cfv wral vt cn wrex wi vu ccnfld ctopn cfv cB crest co wph vu cv
-      ccnfld ctopn cfv cB crest co wcel wa cZ vu cv wcel vm cv cK cfv vn cn cX
-      vn cv cF cfv cfv cmpt cfv vu cv wcel vm vt cv cuz cfv wral vt cn wrex
-      wph vu cv ccnfld ctopn cfv cB crest co wcel wa cZ vu cv wcel wa vt cB cC
-      cD cU vm vn cF ccnfld ctopn cfv cB crest co cK vu cv cX cZ vs va vb wph
-      vu cv ccnfld ctopn cfv cB crest co wcel wa cB cvv wcel cZ vu cv wcel wph
-      cB cvv wcel vu cv ccnfld ctopn cfv cB crest co wcel rmdiaglimit.1 adantr
-      adantr wph vu cv ccnfld ctopn cfv cB crest co wcel wa ccnfld ctopn cfv
-      cB crest co cB ctopon cfv wcel cZ vu cv wcel wph ccnfld ctopn cfv cB
-      crest co cB ctopon cfv wcel vu cv ccnfld ctopn cfv cB crest co wcel
-      rmdiaglimit.2 adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel
-      wa ccnfld ctopn cfv cB crest co ccmp wcel cZ vu cv wcel wph ccnfld ctopn
-      cfv cB crest co ccmp wcel vu cv ccnfld ctopn cfv cB crest co wcel
-      rmdiaglimit.3 adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel
-      wa cU cn cufil cfv wcel cZ vu cv wcel wph cU cn cufil cfv wcel vu cv
-      ccnfld ctopn cfv cB crest co wcel rmdiaglimit.4 adantr adantr wph vu cv
-      ccnfld ctopn cfv cB crest co wcel wa cn cB vn cn cX vn cv cF cfv cfv
-      cmpt wf cZ vu cv wcel wph cn cB vn cn cX vn cv cF cfv cfv cmpt wf vu cv
-      ccnfld ctopn cfv cB crest co wcel rmdiaglimit.5 adantr adantr wph vu cv
-      ccnfld ctopn cfv cB crest co wcel wa cZ ccnfld ctopn cfv cB crest co cU
-      cB vn cn cX vn cv cF cfv cfv cmpt cfm co cfv cflim co wcel cZ vu cv wcel
-      wph cZ ccnfld ctopn cfv cB crest co cU cB vn cn cX vn cv cF cfv cfv cmpt
-      cfm co cfv cflim co wcel vu cv ccnfld ctopn cfv cB crest co wcel
-      rmdiaglimit.6 adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel
-      wa cC ctb wcel cZ vu cv wcel wph cC ctb wcel vu cv ccnfld ctopn cfv cB
-      crest co wcel rmdiaglimit.7 adantr adantr wph vu cv ccnfld ctopn cfv cB
-      crest co wcel wa cC ctg cfv ccnfld ctopn cfv cB crest co wceq cZ vu cv
-      wcel wph cC ctg cfv ccnfld ctopn cfv cB crest co wceq vu cv ccnfld ctopn
-      cfv cB crest co wcel rmdiaglimit.8 adantr adantr wph vu cv ccnfld ctopn
-      cfv cB crest co wcel wa cX cD wcel cZ vu cv wcel wph cX cD wcel vu cv
-      ccnfld ctopn cfv cB crest co wcel rmdiaglimit.9 adantr adantr wph vu cv
-      ccnfld ctopn cfv cB crest co wcel wa vm cv cK cfv vs cv wcel vm vt cv
+      cuz cfv wral vt cn wrex vu ccnfld ctopn cfv cB crest co wph vu cv ccnfld
+      ctopn cfv cB crest co wcel wa cZ vu cv wcel wa vt cB cC cD cU vm vn cF
+      ccnfld ctopn cfv cB crest co cK vu cv cX cZ vs va vb wph vu cv ccnfld
+      ctopn cfv cB crest co wcel wa cB cvv wcel cZ vu cv wcel wph cB cvv wcel
+      vu cv ccnfld ctopn cfv cB crest co wcel rmdiaglimit.1 adantr adantr wph
+      vu cv ccnfld ctopn cfv cB crest co wcel wa ccnfld ctopn cfv cB crest co
+      cB ctopon cfv wcel cZ vu cv wcel wph ccnfld ctopn cfv cB crest co cB
+      ctopon cfv wcel vu cv ccnfld ctopn cfv cB crest co wcel rmdiaglimit.2
+      adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel wa ccnfld
+      ctopn cfv cB crest co ccmp wcel cZ vu cv wcel wph ccnfld ctopn cfv cB
+      crest co ccmp wcel vu cv ccnfld ctopn cfv cB crest co wcel rmdiaglimit.3
+      adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel wa cU cn cufil
+      cfv wcel cZ vu cv wcel wph cU cn cufil cfv wcel vu cv ccnfld ctopn cfv
+      cB crest co wcel rmdiaglimit.4 adantr adantr wph vu cv ccnfld ctopn cfv
+      cB crest co wcel wa cn cB vn cn cX vn cv cF cfv cfv cmpt wf cZ vu cv
+      wcel wph cn cB vn cn cX vn cv cF cfv cfv cmpt wf vu cv ccnfld ctopn cfv
+      cB crest co wcel rmdiaglimit.5 adantr adantr wph vu cv ccnfld ctopn cfv
+      cB crest co wcel wa cZ ccnfld ctopn cfv cB crest co cU cB vn cn cX vn cv
+      cF cfv cfv cmpt cfm co cfv cflim co wcel cZ vu cv wcel wph cZ ccnfld
+      ctopn cfv cB crest co cU cB vn cn cX vn cv cF cfv cfv cmpt cfm co cfv
+      cflim co wcel vu cv ccnfld ctopn cfv cB crest co wcel rmdiaglimit.6
+      adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel wa cC ctb wcel
+      cZ vu cv wcel wph cC ctb wcel vu cv ccnfld ctopn cfv cB crest co wcel
+      rmdiaglimit.7 adantr adantr wph vu cv ccnfld ctopn cfv cB crest co wcel
+      wa cC ctg cfv ccnfld ctopn cfv cB crest co wceq cZ vu cv wcel wph cC ctg
+      cfv ccnfld ctopn cfv cB crest co wceq vu cv ccnfld ctopn cfv cB crest co
+      wcel rmdiaglimit.8 adantr adantr wph vu cv ccnfld ctopn cfv cB crest co
+      wcel wa cX cD wcel cZ vu cv wcel wph cX cD wcel vu cv ccnfld ctopn cfv
+      cB crest co wcel rmdiaglimit.9 adantr adantr wph vu cv ccnfld ctopn cfv
+      cB crest co wcel wa vm cv cK cfv vs cv wcel vm vt cv cuz cfv wral vt cn
+      wrex vs va vb cD cC vn cn va cv vn cv cF cfv cfv cmpt ccnv vb cv cima
+      cmpo crn cU cin wral cZ vu cv wcel wph vm cv cK cfv vs cv wcel vm vt cv
       cuz cfv wral vt cn wrex vs va vb cD cC vn cn va cv vn cv cF cfv cfv cmpt
-      ccnv vb cv cima cmpo crn cU cin wral cZ vu cv wcel wph vm cv cK cfv vs
-      cv wcel vm vt cv cuz cfv wral vt cn wrex vs va vb cD cC vn cn va cv vn
-      cv cF cfv cfv cmpt ccnv vb cv cima cmpo crn cU cin wral vu cv ccnfld
-      ctopn cfv cB crest co wcel rmdiaglimit.10 adantr adantr wph vu cv ccnfld
-      ctopn cfv cB crest co wcel wa vu cv ccnfld ctopn cfv cB crest co wcel cZ
-      vu cv wcel wph vu cv ccnfld ctopn cfv cB crest co wcel simpr adantr wph
-      vu cv ccnfld ctopn cfv cB crest co wcel wa cZ vu cv wcel simpr
-      rmdiagopen ex ralrimiva rmdiagtop rmdiagcc $.
+      ccnv vb cv cima cmpo crn cU cin wral vu cv ccnfld ctopn cfv cB crest co
+      wcel rmdiaglimit.10 adantr adantr wph vu cv ccnfld ctopn cfv cB crest co
+      wcel wa vu cv ccnfld ctopn cfv cB crest co wcel cZ vu cv wcel wph vu cv
+      ccnfld ctopn cfv cB crest co wcel simpr adantr wph vu cv ccnfld ctopn
+      cfv cB crest co wcel wa cZ vu cv wcel simpr rmdiagopen rmrg384 rmdiagtop
+      rmdiagcc $.
 $}
