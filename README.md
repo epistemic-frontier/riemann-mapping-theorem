@@ -27,11 +27,11 @@ The [four-reading levels](proofs/levels.mm) and [conditional stopping estimate](
 
 ## ProofScaffold package
 
-Install the 400-proof distribution from the root of the [matching parallel-postulate checkout](https://github.com/epistemic-frontier/parallel-postulate/tree/74a90551751b2e6643961a302740aee695c3cfcc). The seven-proof application with the same name in the Cayley repository omits `ppf1fd`.
+Install the 400-proof distribution from the root of the [matching parallel-postulate checkout](https://github.com/epistemic-frontier/parallel-postulate/tree/07374260fa9b2b2cfc6a27b770e8696504e87ac7). The seven-proof application with the same name in the Cayley repository omits `ppf1fd`.
 
 The package imports the same pinned `setmm` foundation as [parallel-postulate](https://github.com/epistemic-frontier/parallel-postulate) and imports its deduction `ppf1fd`. The theorem turns an injection into a function under a hypothesis. The four callers are `rmrtnormal`, `rmmbembed`, `rmmbembbh` and `rmext`, all reachable from `rmfinal`. Each call takes six proof steps in place of fifteen. No Tarski geometry result occurs in that dependency path.
 
-Use ProofScaffold 0.1.0 with the [pinned database](sources.json) saved as `../set.mm`. Run from this checkout using a fresh proof path. Place the matching parallel-postulate checkout next to this one.
+Use ProofScaffold 0.3.1 with the [pinned database](sources.json) saved as `../set.mm`. Run from this checkout using a fresh proof path. Place the matching parallel-postulate checkout next to this one.
 
 ```sh
 export SKFD_PATH="$PWD/.skfd-packages"
@@ -40,10 +40,13 @@ skfd install ../parallel-postulate
 python3 tools/package.py
 skfd install .
 skfd lint riemann-mapping-theorem
+skfd lint --review --json riemann-mapping-theorem
 skfd format --check .
 skfd verify riemann-mapping-theorem --level 1 --compressed
 skfd index build riemann-mapping-theorem
 ```
+
+The optional `--review` pass reports built-in findings and any rules inherited from installed dependencies. The pinned parallel-postulate package ships no custom rule. The four calls to `ppf1fd` remain valid.
 
 [pyproject.toml](pyproject.toml) declares the [entry](package.mm), direct imports and expected payload hashes. `uv build` also produces a wheel for `skfd install`. The three package variants under `linked/` are derived from the original files. The generator checks that undoing the four substitutions recovers their exact token streams. [compare_packages.py](tools/compare_packages.py) compares indexes of the concatenated originals and the linked package, including every mandatory frame and the dependency path from `rmfinal`. Run `python3 tools/package.py --write` to regenerate the package sources after reviewing a change. Keep the archived sources and evidence for the original replay unchanged.
 

@@ -27,11 +27,11 @@
 
 ## ProofScaffold 证明包
 
-这里需要 [parallel-postulate 固定版本](https://github.com/epistemic-frontier/parallel-postulate/tree/74a90551751b2e6643961a302740aee695c3cfcc) 仓库根目录的 400 条证明完整版。Cayley 仓库的同名七条证明应用包不提供 `ppf1fd`。
+这里需要 [parallel-postulate 固定版本](https://github.com/epistemic-frontier/parallel-postulate/tree/07374260fa9b2b2cfc6a27b770e8696504e87ac7) 仓库根目录的 400 条证明完整版。Cayley 仓库的同名七条证明应用包不提供 `ppf1fd`。
 
 本包与[平行公设包](https://github.com/epistemic-frontier/parallel-postulate)共用一份固定的 `setmm`，并调用其中的 `ppf1fd`，在给定假设下从单射推出映射。四个调用者 `rmrtnormal`、`rmmbembed`、`rmmbembbh`、`rmext` 都在 `rmfinal` 的依赖链上。每处从 15 步减到 6 步。这条引用没有用到 Tarski 几何的结论。
 
-使用 ProofScaffold 0.1.0，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。平行公设包应放在同级目录。
+使用 ProofScaffold 0.3.1，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。平行公设包应放在同级目录。
 
 ```sh
 export SKFD_PATH="$PWD/.skfd-packages"
@@ -40,10 +40,13 @@ skfd install ../parallel-postulate
 python3 tools/package.py
 skfd install .
 skfd lint riemann-mapping-theorem
+skfd lint --review --json riemann-mapping-theorem
 skfd format --check .
 skfd verify riemann-mapping-theorem --level 1 --compressed
 skfd index build riemann-mapping-theorem
 ```
+
+可选的 `--review` 会报告内置审查结果和从已安装依赖继承的规则提示。这里固定的平行公设包没有附加规则，四处 `ppf1fd` 调用均有效。
 
 [pyproject.toml](pyproject.toml) 声明[入口](package.mm)、直接依赖和所需的内容摘要。`uv build` 可生成供 `skfd install` 使用的 wheel。`linked/` 下的三个包版本由原文件生成。生成器反向恢复四处推导，要求逐词一致。[compare_packages.py](tools/compare_packages.py) 比较原始合卷与包链接结果的索引，核对所有断言的必要假设、互异条件以及 `rmfinal` 的实际引用路径。修改后可用 `python3 tools/package.py --write` 重新生成入口及包文件。原始证明和验收记录另行保留，仍可按下节独立重放。
 
